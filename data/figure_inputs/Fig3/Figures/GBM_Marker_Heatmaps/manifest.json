@@ -1,0 +1,46 @@
+{
+  "written": "2026-10-05T19:58:38.175308+00:00",
+  "script": "Figures/GBM_Marker_Heatmaps/scripts/make_marker_heatmaps.py",
+  "script_sha256": "adfaa8a611a36c08993f499c8911e39981d0c18ee874878d17d239f9a44b07ba",
+  "inputs": {
+    "gbm/pipeline/state/output/v1/manifest.json": "c9b62dd847db3e429b21ba84ba0450994bb248bb587bb73b48902600dd0d822f",
+    "State/GENE_SET_v1.1.json": "bf75a006028bcc77d5a41144c12d4c6b65cfac84a0f32e413573f3123637e8b7",
+    "gbm/pipeline/review/frozen/v1/review_evidence.tsv": "90b3f2b3793763e08464589f1bc147b8773e76297299cd11542fbf0c5351225c",
+    "gbm/pipeline/annotate/output/v1/gbm_annotated.h5ad": "688644ba717c45f34b0055fdf557365b58e0ee185e275a62b21750216f7b6803",
+    "gbm/pipeline/annotate/output/v1/manifest.json": "b78e2dd01cefcc82a708cba8ad617c67c1885a69d6134c63fa9bc5914436d9f6"
+  },
+  "outputs": {
+    "data/category_counts.tsv": "cdf90820750b670fe23e80c895ae1c7af214c2c7decc585f8c8d4998abaed21b",
+    "data/expression_logcp10k.tsv": "4278f99a5326e4106d37f920d7281f671020b22bf9401873e9d91b5a25d894da",
+    "data/gene_panel_membership.tsv": "8e695f12d27d461b586bf0e80d2d1fa2e1da9cbd70ed0c78123521f6ec34561b",
+    "data/heatmap_c_unclipped_z.tsv": "2b31ae5bfbb6864c23ea0033f53fb4e3c402ad35c7c9e814e59ec390b332c518",
+    "data/heatmap_d_unclipped_z.tsv": "00ef49cdae70d8b2e472ebf8f784b5048f6e659ae7cb3d5df1e6aa74cbc211f5",
+    "data/immune_display_mapping.tsv": "d124963c154a2fa13297824bef123a792dfcbfad34eff36090134df3cf687c56",
+    "panels/GBM_marker_heatmaps_cd.pdf": "8dc3561e5e4dbbf8883184dd1cb58232e0c66ee3fb65b171ed7db4e80075cf6e",
+    "panels/GBM_marker_heatmaps_cd.png": "794bc1e4dbc302b3a2719a8b891182bcf3fdb31233d05ef2f001a57b67748545",
+    "panels/GBM_marker_heatmaps_cd.svg": "c13e61b2da95d5627098b4e0125245395be45e0532cd39a09ac87350d0ea5b13",
+    "panels/GBM_panel_c_markers.pdf": "6c9dd118b16d5e79b28374560b273a48bdd10685465954d7e9cfcd0bfa74894e",
+    "panels/GBM_panel_c_markers.png": "e725bc4b03318d4a252afeef7ed90324f2d8378a20f59868506714d4d9da0040",
+    "panels/GBM_panel_c_markers.svg": "70497519ff5a7ad82dd2848aad74e286461759e1e940cdf0b25033da7734b2d3",
+    "panels/GBM_panel_d_markers.pdf": "319b7ae590628219661f660772e7d136df26b6327465d4164711b2a17c5ba073",
+    "panels/GBM_panel_d_markers.png": "df0832d98cc7c355c32d630d7cb7b02d584dff73869cec060129e9bcf23a22bf",
+    "panels/GBM_panel_d_markers.svg": "b192dfbb95507be7c2b203225b96967ac798fb2ccc4f9345e3b48f3b16bfc0a4"
+  },
+  "method": "pooled counts; CP10k over 361 genes; log1p; within-cohort and within-panel row z (ddof=1)",
+  "gene_rows": {
+    "c": 44,
+    "d": 13
+  },
+  "source_state_versions": {
+    "GBM": "v1"
+  },
+  "no_label_or_panel_changes": true,
+  "packages": {
+    "python": "3.14.1",
+    "anndata": "0.12.10",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.8"
+  }
+}

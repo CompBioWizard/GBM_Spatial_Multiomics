@@ -1,0 +1,76 @@
+roi	patient	region	niche	niche_name	n_centers	n_eligible	share	substantial
+GBM10_Core	GBM10	Core	1	S1 OPC-rich	821	1406	0.583926	True
+GBM10_Core	GBM10	Core	2	S2 AC-rich	0	1406	0	False
+GBM10_Core	GBM10	Core	3	S3 NPC / microglia	73	1406	0.0519203	True
+GBM10_Core	GBM10	Core	4	S4 MES / macrophage / stroma	512	1406	0.364154	True
+GBM10_Core	GBM10	Core	5	S5 Brain / vascular	0	1406	0	False
+GBM10_Edge	GBM10	Edge	1	S1 OPC-rich	0	1255	0	False
+GBM10_Edge	GBM10	Edge	2	S2 AC-rich	0	1255	0	False
+GBM10_Edge	GBM10	Edge	3	S3 NPC / microglia	2	1255	0.00159363	False
+GBM10_Edge	GBM10	Edge	4	S4 MES / macrophage / stroma	0	1255	0	False
+GBM10_Edge	GBM10	Edge	5	S5 Brain / vascular	1253	1255	0.998406	True
+GBM1_Core	GBM1	Core	1	S1 OPC-rich	973	1490	0.65302	True
+GBM1_Core	GBM1	Core	2	S2 AC-rich	0	1490	0	False
+GBM1_Core	GBM1	Core	3	S3 NPC / microglia	2	1490	0.00134228	False
+GBM1_Core	GBM1	Core	4	S4 MES / macrophage / stroma	515	1490	0.345638	True
+GBM1_Core	GBM1	Core	5	S5 Brain / vascular	0	1490	0	False
+GBM1_Edge	GBM1	Edge	1	S1 OPC-rich	855	1199	0.713094	True
+GBM1_Edge	GBM1	Edge	2	S2 AC-rich	168	1199	0.140117	True
+GBM1_Edge	GBM1	Edge	3	S3 NPC / microglia	103	1199	0.0859049	True
+GBM1_Edge	GBM1	Edge	4	S4 MES / macrophage / stroma	51	1199	0.0425354	False
+GBM1_Edge	GBM1	Edge	5	S5 Brain / vascular	22	1199	0.0183486	False
+GBM2_Core	GBM2	Core	1	S1 OPC-rich	0	1027	0	False
+GBM2_Core	GBM2	Core	2	S2 AC-rich	0	1027	0	False
+GBM2_Core	GBM2	Core	3	S3 NPC / microglia	0	1027	0	False
+GBM2_Core	GBM2	Core	4	S4 MES / macrophage / stroma	1020	1027	0.993184	True
+GBM2_Core	GBM2	Core	5	S5 Brain / vascular	7	1027	0.00681597	False
+GBM3_Core	GBM3	Core	1	S1 OPC-rich	0	1269	0	False
+GBM3_Core	GBM3	Core	2	S2 AC-rich	1269	1269	1	True
+GBM3_Core	GBM3	Core	3	S3 NPC / microglia	0	1269	0	False
+GBM3_Core	GBM3	Core	4	S4 MES / macrophage / stroma	0	1269	0	False
+GBM3_Core	GBM3	Core	5	S5 Brain / vascular	0	1269	0	False
+GBM3_Edge	GBM3	Edge	1	S1 OPC-rich	0	1253	0	False
+GBM3_Edge	GBM3	Edge	2	S2 AC-rich	1253	1253	1	True
+GBM3_Edge	GBM3	Edge	3	S3 NPC / microglia	0	1253	0	False
+GBM3_Edge	GBM3	Edge	4	S4 MES / macrophage / stroma	0	1253	0	False
+GBM3_Edge	GBM3	Edge	5	S5 Brain / vascular	0	1253	0	False
+GBM4_Edge	GBM4	Edge	1	S1 OPC-rich	5	1282	0.00390016	False
+GBM4_Edge	GBM4	Edge	2	S2 AC-rich	61	1282	0.0475819	False
+GBM4_Edge	GBM4	Edge	3	S3 NPC / microglia	1215	1282	0.947738	True
+GBM4_Edge	GBM4	Edge	4	S4 MES / macrophage / stroma	0	1282	0	False
+GBM4_Edge	GBM4	Edge	5	S5 Brain / vascular	1	1282	0.000780031	False
+GBM5_Core	GBM5	Core	1	S1 OPC-rich	6	1091	0.00549954	False
+GBM5_Core	GBM5	Core	2	S2 AC-rich	1085	1091	0.9945	True
+GBM5_Core	GBM5	Core	3	S3 NPC / microglia	0	1091	0	False
+GBM5_Core	GBM5	Core	4	S4 MES / macrophage / stroma	0	1091	0	False
+GBM5_Core	GBM5	Core	5	S5 Brain / vascular	0	1091	0	False
+GBM5_Edge	GBM5	Edge	1	S1 OPC-rich	864	1086	0.79558	True
+GBM5_Edge	GBM5	Edge	2	S2 AC-rich	2	1086	0.00184162	False
+GBM5_Edge	GBM5	Edge	3	S3 NPC / microglia	36	1086	0.0331492	False
+GBM5_Edge	GBM5	Edge	4	S4 MES / macrophage / stroma	0	1086	0	False
+GBM5_Edge	GBM5	Edge	5	S5 Brain / vascular	184	1086	0.169429	True
+GBM6_Edge	GBM6	Edge	1	S1 OPC-rich	71	794	0.0894207	True
+GBM6_Edge	GBM6	Edge	2	S2 AC-rich	168	794	0.211587	True
+GBM6_Edge	GBM6	Edge	3	S3 NPC / microglia	0	794	0	False
+GBM6_Edge	GBM6	Edge	4	S4 MES / macrophage / stroma	0	794	0	False
+GBM6_Edge	GBM6	Edge	5	S5 Brain / vascular	555	794	0.698992	True
+GBM7_Core	GBM7	Core	1	S1 OPC-rich	16	1913	0.00836383	False
+GBM7_Core	GBM7	Core	2	S2 AC-rich	1423	1913	0.743858	True
+GBM7_Core	GBM7	Core	3	S3 NPC / microglia	0	1913	0	False
+GBM7_Core	GBM7	Core	4	S4 MES / macrophage / stroma	438	1913	0.22896	True
+GBM7_Core	GBM7	Core	5	S5 Brain / vascular	36	1913	0.0188186	False
+GBM7_Edge	GBM7	Edge	1	S1 OPC-rich	0	1203	0	False
+GBM7_Edge	GBM7	Edge	2	S2 AC-rich	1023	1203	0.850374	True
+GBM7_Edge	GBM7	Edge	3	S3 NPC / microglia	25	1203	0.0207814	False
+GBM7_Edge	GBM7	Edge	4	S4 MES / macrophage / stroma	1	1203	0.000831255	False
+GBM7_Edge	GBM7	Edge	5	S5 Brain / vascular	154	1203	0.128013	True
+GBM9_Core	GBM9	Core	1	S1 OPC-rich	495	1317	0.375854	True
+GBM9_Core	GBM9	Core	2	S2 AC-rich	277	1317	0.210326	True
+GBM9_Core	GBM9	Core	3	S3 NPC / microglia	0	1317	0	False
+GBM9_Core	GBM9	Core	4	S4 MES / macrophage / stroma	199	1317	0.151101	True
+GBM9_Core	GBM9	Core	5	S5 Brain / vascular	346	1317	0.262718	True
+GBM9_Edge	GBM9	Edge	1	S1 OPC-rich	0	1368	0	False
+GBM9_Edge	GBM9	Edge	2	S2 AC-rich	0	1368	0	False
+GBM9_Edge	GBM9	Edge	3	S3 NPC / microglia	1366	1368	0.998538	True
+GBM9_Edge	GBM9	Edge	4	S4 MES / macrophage / stroma	0	1368	0	False
+GBM9_Edge	GBM9	Edge	5	S5 Brain / vascular	2	1368	0.00146199	False

@@ -1,0 +1,29 @@
+patient	key	label	target_mz	role	intensity	log10_intensity	detected	matched_ref_mz	tc_mean_mid	n_specimens
+P2	GSH	Glutathione	306.077	candidate	320.106	2.50529	True	306.077	82.5	2
+P2	Gln	Glutamine	145.062	candidate	711.501	2.85218	True	145.062	82.5	2
+P2	Tau	Taurine	124.008	candidate	39.639	1.59812	True	124.008	82.5	2
+P2	mz221	m/z 221.067	221.067	candidate			False	221.066	82.5	2
+P2	mz102	m/z 102.021	102.021	candidate			False	102.02	82.5	2
+P2	mz136	m/z 136.008	136.008	candidate			False		82.5	2
+P2	Glu	Glutamate (pen control)	146.046	control	136.162	2.13406	True	146.046	82.5	2
+P1	GSH	Glutathione	306.077	candidate	156.319	2.19401	True	306.077	18.75	4
+P1	Gln	Glutamine	145.062	candidate	1471.02	3.16762	True	145.062	18.75	4
+P1	Tau	Taurine	124.008	candidate	83.3187	1.92074	True	124.008	18.75	4
+P1	mz221	m/z 221.067	221.067	candidate			False	221.066	18.75	4
+P1	mz102	m/z 102.021	102.021	candidate			False	102.02	18.75	4
+P1	mz136	m/z 136.008	136.008	candidate			False		18.75	4
+P1	Glu	Glutamate (pen control)	146.046	control	542.238	2.73419	True	146.046	18.75	4
+P22	GSH	Glutathione	306.077	candidate	75.4251	1.87752	True	306.077	8.33333	3
+P22	Gln	Glutamine	145.062	candidate	296.415	2.4719	True	145.062	8.33333	3
+P22	Tau	Taurine	124.008	candidate	25.9178	1.4136	True	124.008	8.33333	3
+P22	mz221	m/z 221.067	221.067	candidate	0.338826	-0.470024	True	221.066	8.33333	3
+P22	mz102	m/z 102.021	102.021	candidate			False	102.02	8.33333	3
+P22	mz136	m/z 136.008	136.008	candidate			False		8.33333	3
+P22	Glu	Glutamate (pen control)	146.046	control	69.935	1.84469	True	146.046	8.33333	3
+P35	GSH	Glutathione	306.077	candidate	152.161	2.1823	True	306.077	2.5	2
+P35	Gln	Glutamine	145.062	candidate	1129.68	3.05295	True	145.062	2.5	2
+P35	Tau	Taurine	124.008	candidate			False	124.008	2.5	2
+P35	mz221	m/z 221.067	221.067	candidate			False	221.066	2.5	2
+P35	mz102	m/z 102.021	102.021	candidate			False	102.02	2.5	2
+P35	mz136	m/z 136.008	136.008	candidate			False		2.5	2
+P35	Glu	Glutamate (pen control)	146.046	control	1954.04	3.29093	True	146.046	2.5	2

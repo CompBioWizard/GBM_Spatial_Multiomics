@@ -1,0 +1,113 @@
+{
+  "overall_chi_squared": 70.29455374792568,
+  "overall_p": 8.898817574014151e-14,
+  "Prism_KM_values_verified": 42,
+  "max_KM_error": 1.4210854715202004e-14,
+  "risk_times": [
+    0,
+    20,
+    40,
+    80,
+    120,
+    166
+  ],
+  "groups": [
+    {
+      "group": "Untreated Control",
+      "n": 6,
+      "events": 6,
+      "censored": 0,
+      "last_day": 21.0,
+      "last_KM_percent": 0.0,
+      "at_risk": [
+        6,
+        3,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group": "10Gy RT",
+      "n": 8,
+      "events": 8,
+      "censored": 0,
+      "last_day": 68.0,
+      "last_KM_percent": 0.0,
+      "at_risk": [
+        8,
+        8,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group": "GEMs only",
+      "n": 10,
+      "events": 10,
+      "censored": 0,
+      "last_day": 26.0,
+      "last_KM_percent": 0.0,
+      "at_risk": [
+        10,
+        6,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group": "IL-12 GEMs",
+      "n": 11,
+      "events": 11,
+      "censored": 0,
+      "last_day": 26.0,
+      "last_KM_percent": 0.0,
+      "at_risk": [
+        11,
+        7,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "group": "10Gy RT+ GEMs",
+      "n": 9,
+      "events": 6,
+      "censored": 3,
+      "last_day": 166.0,
+      "last_KM_percent": 33.333333333333336,
+      "at_risk": [
+        9,
+        9,
+        4,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "group": "10Gy RT+IL-12 GEMs",
+      "n": 10,
+      "events": 5,
+      "censored": 5,
+      "last_day": 166.0,
+      "last_KM_percent": 50.0,
+      "at_risk": [
+        10,
+        10,
+        6,
+        5,
+        5,
+        5
+      ]
+    }
+  ],
+  "old_four_treated_groups_records_identical": true
+}

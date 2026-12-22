@@ -1,0 +1,15 @@
+# conda environment for redrawing the main figures:  conda env create -f env/environment.yml
+name: glioma-spatial-multiomics
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - matplotlib-base
+  - numpy
+  - pandas
+  - pillow
+  - scipy
+  - h5py
+  - anndata
+  - lifelines          # Figure 4
+  - pypdf              # optional, vector PDF assembly
+  - pip

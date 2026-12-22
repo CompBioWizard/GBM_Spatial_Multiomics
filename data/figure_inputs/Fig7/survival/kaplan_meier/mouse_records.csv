@@ -1,0 +1,55 @@
+group_index,group,source_row,time,event
+0,Untreated Control,1,20.0,1
+0,Untreated Control,2,21.0,1
+0,Untreated Control,3,20.0,1
+0,Untreated Control,4,14.0,1
+0,Untreated Control,5,15.0,1
+0,Untreated Control,6,16.0,1
+1,10Gy RT,7,33.0,1
+1,10Gy RT,8,27.0,1
+1,10Gy RT,9,68.0,1
+1,10Gy RT,10,26.0,1
+1,10Gy RT,11,38.0,1
+1,10Gy RT,12,34.0,1
+1,10Gy RT,13,30.0,1
+1,10Gy RT,14,30.0,1
+2,GEMs only,15,20.0,1
+2,GEMs only,16,20.0,1
+2,GEMs only,17,19.0,1
+2,GEMs only,18,18.0,1
+2,GEMs only,19,18.0,1
+2,GEMs only,20,22.0,1
+2,GEMs only,21,22.0,1
+2,GEMs only,22,22.0,1
+2,GEMs only,23,26.0,1
+2,GEMs only,24,13.0,1
+3,IL-12 GEMs,25,25.0,1
+3,IL-12 GEMs,26,19.0,1
+3,IL-12 GEMs,27,20.0,1
+3,IL-12 GEMs,28,18.0,1
+3,IL-12 GEMs,29,26.0,1
+3,IL-12 GEMs,30,18.0,1
+3,IL-12 GEMs,31,13.0,1
+3,IL-12 GEMs,32,25.0,1
+3,IL-12 GEMs,33,25.0,1
+3,IL-12 GEMs,34,24.0,1
+3,IL-12 GEMs,35,25.0,1
+4,10Gy RT+ GEMs,36,27.0,1
+4,10Gy RT+ GEMs,37,35.0,1
+4,10Gy RT+ GEMs,38,47.0,1
+4,10Gy RT+ GEMs,39,35.0,1
+4,10Gy RT+ GEMs,40,32.0,1
+4,10Gy RT+ GEMs,41,32.0,1
+4,10Gy RT+ GEMs,42,166.0,0
+4,10Gy RT+ GEMs,43,166.0,0
+4,10Gy RT+ GEMs,44,166.0,0
+5,10Gy RT+IL-12 GEMs,45,31.0,1
+5,10Gy RT+IL-12 GEMs,46,28.0,1
+5,10Gy RT+IL-12 GEMs,47,36.0,1
+5,10Gy RT+IL-12 GEMs,48,35.0,1
+5,10Gy RT+IL-12 GEMs,49,73.0,1
+5,10Gy RT+IL-12 GEMs,50,166.0,0
+5,10Gy RT+IL-12 GEMs,51,166.0,0
+5,10Gy RT+IL-12 GEMs,52,166.0,0
+5,10Gy RT+IL-12 GEMs,53,166.0,0
+5,10Gy RT+IL-12 GEMs,54,166.0,0

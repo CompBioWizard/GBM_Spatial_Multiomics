@@ -1,0 +1,361 @@
+gene	prefiltered_out	tested	baseMean	log2FC	lfcSE	stat	pvalue	padj	log2FC_shrunk_normal	n_patients	n_concordant	de_gene
+ABCC9	True	False								8		False
+ACTA2	False	True	80.61	-0.1705	0.181	-0.9419	0.3462	0.5187	-0.1426	8	6	False
+ADAMTS12	True	False								8		False
+ADAMTS16	True	False								8		False
+ADAMTS3	True	False								8		False
+ADRA1A	False	True	15.73	-0.4775	0.2371	-2.014	0.04404		-0.3492	8	6	False
+ADRA1B	True	False								8		False
+AGER	True	False								8		False
+AIF1	False	True	239	0.3971	0.1407	2.821	0.004785	0.03629	0.352	8	8	False
+ALK	True	False								8		False
+ANGPT1	False	True	14.45	-0.3001	0.2807	-1.069	0.2849		-0.1968	8	4	False
+ANK1	True	False								8		False
+ANKRD18A	True	False								8		False
+ANO3	True	False								8		False
+ANPEP	True	False								8		False
+ANXA1	False	True	376.8	-0.0615	0.1354	-0.4542	0.6497	0.807	-0.05697	8	5	False
+APOE	False	True	756.1	0.3808	0.1446	2.633	0.008454	0.04903	0.336	8	6	False
+APP	False	True	274.4	-0.1337	0.1404	-0.952	0.3411	0.5161	-0.1185	8	6	False
+AQP4	False	True	524	-0.2974	0.2343	-1.269	0.2043	0.3642	-0.2356	8	6	False
+ARHGAP24	False	True	29.91	0.01378	0.2021	0.0682	0.9456	0.9679	0.01128	8	4	False
+ATP2C2	True	False								8		False
+AXL	False	True	61.49	0.2723	0.162	1.68	0.09289	0.2184	0.233	8	7	False
+B4GALNT1	False	True	15.98	-0.2792	0.245	-1.139	0.2545		-0.1951	8	6	False
+BCAN	False	True	98.09	-0.7841	0.1882	-4.167	3.089e-05	0.001018	-0.6367	8	8	True
+BGN	False	True	17.58	0.07008	0.3999	0.1752	0.8609	0.9311	0.05081	8	4	False
+BMI1	False	True	68.92	-0.2022	0.163	-1.241	0.2147	0.3773	-0.1736	8	6	False
+BRINP3	False	True	19.25	-0.5655	0.2303	-2.455	0.01407	0.06444	-0.4263	8	6	False
+BTBD11	True	False								8		False
+C1QL3	True	False								8		False
+C1orf162	False	True	124.2	0.539	0.1652	3.263	0.001101	0.01197	0.4572	8	7	True
+CALCRL	False	True	15.94	-0.1208	0.2355	-0.5129	0.6081		-0.09344	8	5	False
+CAMK2A	True	False								8		False
+CAMK2D	False	True	63.63	-0.19	0.1814	-1.047	0.2949	0.4733	-0.156	8	6	False
+CAPG	False	True	65.33	0.291	0.2172	1.339	0.1804	0.3488	0.2264	8	6	False
+CAPN3	True	False								8		False
+CAV1	False	True	68.17	-0.1757	0.2532	-0.694	0.4877	0.6578	-0.1515	8	5	False
+CCK	True	False								8		False
+CCKBR	True	False								8		False
+CCL4	False	True	64.56	0.005084	0.3238	0.0157	0.9875	0.9875	-0.01277	8	4	False
+CCL5	True	False								8		False
+CCNA1	True	False								8		False
+CCNB2	False	True	13.92	0.3717	0.2628	1.414	0.1573		0.2565	8	6	False
+CCND1	False	True	33.91	-0.2296	0.1812	-1.267	0.2051	0.3642	-0.1902	8	5	False
+CCND2	False	True	298.1	-0.2667	0.1384	-1.927	0.05394	0.1444	-0.2394	8	7	False
+CCNE1	True	False								8		False
+CD14	False	True	53.57	0.8199	0.2204	3.721	0.0001984	0.002876	0.6229	8	8	True
+CD163	False	True	238.3	0.9674	0.2199	4.4	1.085e-05	0.0004718	0.7296	8	8	True
+CD2	True	False								8		False
+CD24	False	True	47.49	-0.5841	0.2001	-2.92	0.003505	0.02904	-0.4607	8	8	True
+CD36	True	False								8		False
+CD3G	True	False								8		False
+CD4	False	True	81.48	0.5804	0.162	3.582	0.0003409	0.004236	0.4964	8	8	True
+CD44	False	True	385.8	0.1416	0.1449	0.9772	0.3285	0.5149	0.1216	8	5	False
+CD47	False	True	95.93	0.03005	0.1372	0.2191	0.8266	0.922	0.02615	8	4	False
+CD48	False	True	36.11	0.7122	0.2092	3.404	0.0006633	0.007695	0.554	8	7	True
+CD52	True	False								8		False
+CD68	False	True	205.6	0.1964	0.1341	1.464	0.1431	0.293	0.1749	8	6	False
+CD83	False	True	29.61	-0.4397	0.2407	-1.827	0.06777	0.1661	-0.3135	8	4	False
+CD86	False	True	55.75	0.3196	0.1506	2.123	0.03375	0.106	0.279	8	8	False
+CDH1	True	False								8		False
+CDH12	True	False								8		False
+CDH4	False	True	9.92	-0.5691	0.2715	-2.096	0.03609		-0.3923	8	6	False
+CDH6	False	True	9.597	-0.5801	0.3272	-1.773	0.07627		-0.3437	8	6	False
+CDK1	False	True	14.87	0.464	0.2322	1.998	0.04573		0.3468	8	6	False
+CDK6	False	True	45.59	-0.2258	0.1774	-1.272	0.2032	0.3642	-0.1893	8	6	False
+CEMIP	False	True	11.89	-0.4655	0.3568	-1.305	0.192		-0.1773	8	6	False
+CEMIP2	False	True	35.77	0.902	0.2314	3.898	9.703e-05	0.001876	0.6746	8	8	True
+CENPF	False	True	37.62	0.2962	0.2243	1.32	0.1867	0.3532	0.2237	8	6	False
+CHODL	True	False								8		False
+CLDN11	False	True	24.06	-0.08145	0.2722	-0.2992	0.7648	0.8992	-0.07023	8	3	False
+CNDP1	True	False								8		False
+CNTN2	True	False								8		False
+CNTNAP3B	False	True	22.95	-0.4875	0.2295	-2.124	0.03363	0.106	-0.3659	8	7	False
+COL12A1	False	True	11.51	-0.5689	0.2888	-1.97	0.04888		-0.369	8	5	False
+COL1A1	False	True	158.1	-0.4861	0.4656	-1.044	0.2965	0.4733	-0.1052	8	4	False
+COL25A1	True	False								8		False
+COL3A1	False	True	120.9	-0.06255	0.658	-0.09506	0.9243	0.9573	-0.007072	8	3	False
+COL4A1	False	True	67.88	-0.04006	0.2489	-0.1609	0.8721	0.9367	-0.02334	8	3	False
+CORO1A	False	True	35.19	0.2338	0.1992	1.174	0.2406	0.4144	0.186	8	6	False
+CRHBP	True	False								8		False
+CRYM	True	False								8		False
+CSPG4	True	False								8		False
+CTNNA3	True	False								8		False
+CTSH	False	True	90.23	0.4736	0.1679	2.82	0.004797	0.03629	0.4007	8	7	False
+CTSS	False	True	124.3	0.4475	0.1221	3.665	0.0002469	0.003304	0.4075	8	8	False
+CUX2	True	False								8		False
+CX3CR1	False	True	48.95	-0.3003	0.2355	-1.275	0.2022	0.3642	-0.2132	8	4	False
+CXCL14	False	True	57.62	0.00645	0.2269	0.02842	0.9773	0.9875	-0.008279	8	3	False
+CXCR4	False	True	77.94	0.3756	0.2533	1.483	0.1381	0.2926	0.2628	8	6	False
+CYTIP	False	True	38.61	0.06568	0.2506	0.2621	0.7932	0.9171	0.04404	8	4	False
+DCN	False	True	185.5	-0.6435	0.3944	-1.632	0.1027	0.2352	-0.2428	8	6	False
+DDR2	False	True	23.93	0.04537	0.2397	0.1893	0.8499	0.9301	0.0284	8	3	False
+DNER	False	True	77.27	-0.4788	0.1829	-2.618	0.008849	0.04967	-0.3911	8	6	False
+EFHD1	False	True	28.93	-0.02843	0.1957	-0.1453	0.8845	0.9384	-0.02186	8	4	False
+EGFR	False	True	228.6	-0.5092	0.1601	-3.181	0.001466	0.01501	-0.4332	8	8	True
+ELOVL2	False	True	68.25	-0.5822	0.2264	-2.571	0.01014	0.05228	-0.4409	8	6	False
+ENG	False	True	80.13	0.601	0.2848	2.11	0.03482	0.1063	0.3924	8	6	False
+ERBB2	False	True	22.87	-0.322	0.2074	-1.552	0.1206	0.269	-0.2519	8	7	False
+ERBB3	False	True	14.8	-0.3285	0.277	-1.186	0.2357		-0.2232	8	4	False
+ERMN	False	True	16.04	-0.3329	0.2905	-1.146	0.2517		-0.212	8	5	False
+ESAM	True	False								8		False
+EYA4	False	True	10.48	-0.4067	0.2702	-1.505	0.1322		-0.2797	8	4	False
+EZH2	False	True	44.6	-0.3538	0.18	-1.965	0.04936	0.1342	-0.2943	8	5	False
+FASLG	True	False								8		False
+FBLN1	False	True	32.92	-0.5738	0.3844	-1.493	0.1355	0.2911	-0.2315	8	6	False
+FCER1G	False	True	333.6	0.6352	0.1597	3.978	6.937e-05	0.001509	0.5456	8	8	True
+FCGR1A	False	True	106.7	0.03718	0.1449	0.2565	0.7976	0.9171	0.03209	8	6	False
+FCGR3A	False	True	236.9	0.5111	0.2202	2.321	0.0203	0.07967	0.387	8	8	False
+FGF13	True	False								8		False
+FGFR1	False	True	48.2	-0.3153	0.2143	-1.471	0.1413	0.2926	-0.2446	8	6	False
+FGFR2	False	True	18.85	-0.6279	0.2435	-2.579	0.00992	0.05228	-0.4509	8	6	False
+FGFR3	False	True	28.62	-0.6649	0.2652	-2.507	0.01217	0.05881	-0.4566	8	7	False
+FGFR4	True	False								8		False
+FILIP1	True	False								8		False
+FLT1	False	True	28.4	-0.02882	0.2276	-0.1266	0.8992	0.9426	-0.02388	8	3	False
+FLT4	True	False								8		False
+FRAS1	True	False								8		False
+FREM1	True	False								8		False
+FREM2	False	True	16.76	-0.4259	0.2886	-1.476	0.14	0.2926	-0.2743	8	6	False
+FRZB	True	False								8		False
+FSTL4	True	False								8		False
+GAD1	True	False								8		False
+GAD2	True	False								8		False
+GAS2L3	False	True	17.5	-0.06315	0.2051	-0.3079	0.7582	0.8974	-0.04977	8	5	False
+GATA4	True	False								8		False
+GATA6	True	False								8		False
+GJA1	False	True	196.8	-0.1845	0.2074	-0.8897	0.3737	0.5373	-0.1551	8	5	False
+GLI1	True	False								8		False
+GNLY	True	False								8		False
+GPNMB	False	True	237.6	0.5981	0.2019	2.962	0.003057	0.02673	0.4621	8	7	True
+GPR183	False	True	66.95	0.4278	0.2047	2.089	0.03668	0.1089	0.3402	8	7	False
+GPR34	False	True	162.3	0.4218	0.1991	2.119	0.03412	0.106	0.3325	8	7	False
+GPR37L1	False	True	65.76	-0.5015	0.2277	-2.203	0.02759	0.09599	-0.3928	8	6	False
+GRAP	True	False								8		False
+GRAPL	True	False								8		False
+GZMA	True	False								8		False
+HEPACAM	False	True	149.5	-0.4276	0.1838	-2.326	0.02001	0.07967	-0.3537	8	7	False
+HES1	False	True	33.3	-0.4703	0.1769	-2.658	0.00786	0.04849	-0.3918	8	7	False
+HHATL	True	False								8		False
+HHIP	True	False								8		False
+HIF1A	False	True	417.6	0.04976	0.1456	0.3418	0.7325	0.8759	0.04296	8	4	False
+HIGD1B	True	False								8		False
+HILPDA	False	True	134.1	-0.08518	0.2516	-0.3385	0.735	0.8759	-0.07129	8	5	False
+HLA-DMB	False	True	102.8	0.1338	0.1761	0.7599	0.4473	0.6226	0.1115	8	6	False
+HLA-DQA1	False	True	63.37	-0.2913	0.3269	-0.8913	0.3728	0.5373	-0.1674	8	4	False
+HS3ST2	True	False								8		False
+HS3ST4	True	False								8		False
+HTR2A	True	False								8		False
+HTR2C	True	False								8		False
+HTRA1	False	True	379.9	0.06971	0.1408	0.495	0.6206	0.8015	0.06047	8	4	False
+IDH1	False	True	156.8	-0.06309	0.1625	-0.3882	0.6979	0.8432	-0.05237	8	5	False
+IDH2	False	True	107.8	-0.07331	0.1789	-0.4098	0.6819	0.8356	-0.06327	8	4	False
+IDO1	True	False								8		False
+IFITM3	False	True	105.9	0.1144	0.1997	0.5732	0.5665	0.7525	0.09255	8	5	False
+IGFBP3	False	True	139.6	-0.5411	0.2202	-2.458	0.01397	0.06444	-0.4136	8	6	False
+IGFBP4	False	True	59.67	-0.005336	0.2676	-0.01994	0.9841	0.9875	0.006538	8	5	False
+IGFBP5	False	True	773.1	-0.3075	0.1644	-1.871	0.0614	0.1619	-0.254	8	5	False
+IL7R	False	True	25.46	1.084	0.2902	3.736	0.0001872	0.002876	0.7081	8	8	True
+ITGA5	False	True	67.27	0.2775	0.1728	1.606	0.1084	0.2449	0.2319	8	6	False
+ITGA7	False	True	24.44	-0.6722	0.2528	-2.659	0.007834	0.04849	-0.4739	8	7	True
+ITGA8	True	False								8		False
+ITGAM	False	True	79.08	0.4898	0.1608	3.046	0.002317	0.0224	0.4193	8	8	False
+ITGAX	False	True	116.7	-0.04027	0.1933	-0.2084	0.8349	0.9253	-0.0308	8	4	False
+ITGB2	False	True	140.1	0.6304	0.1198	5.261	1.431e-07	2.49e-05	0.5769	8	8	True
+KCNH5	True	False								8		False
+KCNJ16	False	True	36.3	-0.6426	0.2927	-2.195	0.02813	0.09599	-0.414	8	7	False
+KDR	True	False								8		False
+KIT	True	False								8		False
+KLF2	False	True	13.96	0.1416	0.2822	0.5019	0.6157		0.09773	8	5	False
+KLF4	False	True	15.8	0.2009	0.36	0.558	0.5768		0.1032	8	4	False
+KLK6	True	False								8		False
+KLRB1	True	False								8		False
+KRAS	False	True	56.91	0.02618	0.15	0.1745	0.8615	0.9311	0.02272	8	5	False
+LAMA2	False	True	24.4	-0.6305	0.3191	-1.976	0.04817	0.133	-0.333	8	6	False
+LAMP5	False	True	9.381	-0.5812	0.3284	-1.77	0.07675		-0.3298	8	5	False
+LEF1	False	True	16.49	0.1127	0.2096	0.5377	0.5908		0.08555	8	6	False
+LHX6	True	False								8		False
+LOX	False	True	133.6	-0.2934	0.2128	-1.379	0.168	0.3322	-0.2365	8	5	False
+LRRK1	False	True	11.85	0.463	0.2889	1.603	0.109		0.3002	8	7	False
+LRRK2	False	True	38.31	-0.03195	0.1686	-0.1895	0.8497	0.9301	-0.02714	8	3	False
+LXN	True	False								8		False
+LY86	False	True	45.78	0.3005	0.1958	1.534	0.125	0.2752	0.2412	8	6	False
+LYPD6	False	True	11.41	-0.6549	0.3064	-2.137	0.03259		-0.4047	8	5	False
+LYPD6B	True	False								8		False
+LYVE1	False	True	103.8	0.9845	0.4062	2.424	0.01536	0.06801	0.5734	8	6	False
+MAG	True	False								8		False
+MAL	True	False								8		False
+MARCO	True	False								8		False
+MCTP2	False	True	15.67	-0.03621	0.3195	-0.1133	0.9098		-0.03853	8	2	False
+MDM4	False	True	183.9	-0.1411	0.1506	-0.9369	0.3488	0.5187	-0.1269	8	4	False
+MEIS2	False	True	19.99	-0.5714	0.2888	-1.979	0.04786	0.133	-0.3748	8	5	False
+MEPE	True	False								8		False
+MFSD2A	True	False								8		False
+MGMT	True	False								8		False
+MGP	False	True	90.15	-0.583	0.3412	-1.709	0.08751	0.2086	-0.2271	8	5	False
+MGST1	False	True	59.4	-0.1098	0.2259	-0.4862	0.6268	0.8015	-0.08166	8	3	False
+MKI67	False	True	25.27	0.6004	0.2593	2.315	0.0206	0.07967	0.4298	8	7	False
+MLC1	False	True	112.6	-0.2544	0.2338	-1.088	0.2766	0.4502	-0.1964	8	6	False
+MOBP	True	False								8		False
+MOG	True	False								8		False
+MPO	True	False								8		False
+MS4A6A	False	True	198.1	0.2586	0.1791	1.443	0.149	0.3014	0.2143	8	6	False
+MSH6	False	True	30.43	-0.3578	0.192	-1.863	0.06248	0.1622	-0.2863	8	6	False
+MYC	False	True	39.88	-0.2716	0.2456	-1.106	0.2686	0.4452	-0.1952	8	6	False
+MYCN	True	False								8		False
+MYL9	False	True	21.85	-0.0769	0.3104	-0.2477	0.8043	0.9171	-0.04122	8	2	False
+MYO16	True	False								8		False
+MYO5B	False	True	18.79	-0.1205	0.2571	-0.4687	0.6393	0.8015	-0.09427	8	4	False
+MYRF	True	False								8		False
+NCAM1	False	True	89.13	-0.2965	0.1597	-1.856	0.06344	0.1623	-0.2546	8	5	False
+NCSTN	False	True	39.41	-0.1528	0.1679	-0.9097	0.363	0.5307	-0.1291	8	6	False
+NDST4	True	False								8		False
+NES	False	True	187.6	-0.1281	0.197	-0.6501	0.5156	0.6901	-0.1002	8	5	False
+NEUROG1	True	False								8		False
+NKG7	True	False								8		False
+NNAT	True	False								8		False
+NODAL	True	False								8		False
+NOTCH1	False	True	66.9	-0.3493	0.1689	-2.068	0.0386	0.1119	-0.2966	8	7	False
+NPFFR2	True	False								8		False
+NPNT	False	True	27.17	-0.4372	0.2449	-1.786	0.07416	0.1792	-0.3195	8	6	False
+NPY1R	True	False								8		False
+NR2F2	True	False								8		False
+NR4A2	False	True	19.69	0.04911	0.3565	0.1377	0.8904	0.939	0.03308	8	3	False
+NRP1	False	True	92.44	0.4883	0.1901	2.568	0.01022	0.05228	0.3935	8	7	False
+NT5E	False	True	47	-0.1697	0.1978	-0.8582	0.3908	0.5574	-0.1363	8	6	False
+NTNG1	False	True	14.73	-0.4954	0.2408	-2.057	0.03969		-0.36	8	7	False
+NTNG2	True	False								8		False
+NWD2	True	False								8		False
+NXPH2	True	False								8		False
+OLIG1	False	True	135.1	-0.7279	0.1547	-4.707	2.516e-06	0.0001459	-0.6273	8	8	True
+OLIG2	False	True	65.75	-0.7328	0.1771	-4.137	3.512e-05	0.001018	-0.6074	8	8	True
+OPALIN	True	False								8		False
+OTOGL	True	False								8		False
+P2RY12	False	True	34.58	-0.7967	0.2691	-2.96	0.003072	0.02673	-0.5322	8	7	True
+P2RY13	False	True	23.3	-0.01483	0.2042	-0.07261	0.9421	0.9679	-0.01008	8	4	False
+PAX6	False	True	26.41	-0.469	0.2189	-2.142	0.03216	0.1056	-0.3564	8	7	False
+PBRM1	False	True	39.54	-0.162	0.1697	-0.9551	0.3395	0.5161	-0.1368	8	5	False
+PCNA	False	True	87.7	-0.09164	0.1961	-0.4673	0.6403	0.8015	-0.07227	8	6	False
+PCSK1	False	True	15.2	0.1586	0.2947	0.5383	0.5904		0.09219	8	5	False
+PCSK6	True	False								8		False
+PDGFD	False	True	11.99	-0.6051	0.2312	-2.618	0.008855		-0.4507	8	6	False
+PDGFRA	False	True	20.96	-0.4318	0.207	-2.087	0.03693	0.1089	-0.3341	8	6	False
+PDGFRB	False	True	13.44	-0.1049	0.3095	-0.339	0.7346		-0.05058	8	5	False
+PECAM1	False	True	50.02	0.3772	0.1568	2.405	0.01617	0.06801	0.325	8	7	False
+PHLDB2	False	True	14.76	0.006528	0.3149	0.02073	0.9835		-0.006366	8	3	False
+PLAC9	True	False								8		False
+PLCE1	False	True	17	-0.2269	0.2378	-0.9542	0.34	0.5161	-0.1664	8	5	False
+PLCH1	True	False								8		False
+PLD5	True	False								8		False
+PON2	False	True	258.3	-0.228	0.1966	-1.16	0.246	0.4156	-0.1864	8	6	False
+POSTN	False	True	77.2	-0.1233	0.3131	-0.3937	0.6938	0.8432	-0.06635	8	3	False
+POU6F2	True	False								8		False
+PRND	True	False								8		False
+PROX1	False	True	23.16	-0.231	0.2388	-0.9672	0.3334	0.5161	-0.1648	8	4	False
+PSEN1	False	True	52.88	-0.1539	0.151	-1.019	0.3081	0.4874	-0.1345	8	7	False
+PSEN2	False	True	7.618	-0.4647	0.2817	-1.649	0.09905		-0.3101	8	6	False
+PSENEN	False	True	40.38	-0.02766	0.188	-0.1472	0.883	0.9384	-0.02112	8	4	False
+PTCH1	False	True	20.61	-0.4322	0.2344	-1.844	0.06523	0.1645	-0.3147	8	5	False
+PTCHD4	True	False								8		False
+PTPN12	False	True	233.1	-0.03413	0.1281	-0.2663	0.79	0.9171	-0.03212	8	4	False
+PTPRC	False	True	122.2	0.2747	0.1262	2.177	0.02947	0.09861	0.249	8	7	False
+PTPRZ1	False	True	924.3	-0.2239	0.2455	-0.9119	0.3618	0.5307	-0.1734	8	6	False
+PVALB	True	False								8		False
+RASGRP1	False	True	11.96	-0.3202	0.2735	-1.171	0.2416		-0.2221	8	5	False
+RELN	True	False								8		False
+RFTN1	False	True	38.86	-0.04575	0.1938	-0.2361	0.8134	0.919	-0.04117	8	4	False
+RGS10	False	True	63.79	0.1665	0.1362	1.222	0.2216	0.3856	0.1488	8	7	False
+RGS16	False	True	35.14	-0.4367	0.1958	-2.231	0.0257	0.09128	-0.3477	8	7	False
+RGS5	False	True	27.54	0.02642	0.2352	0.1123	0.9106	0.9487	0.01882	8	3	False
+RIT2	True	False								8		False
+RNASET2	False	True	342.3	0.1635	0.1197	1.366	0.1721	0.3364	0.1492	8	5	False
+RNF144B	False	True	21.22	0.01467	0.3037	0.0483	0.9615	0.9783	0.017	8	5	False
+RORB	False	True	30.19	-0.461	0.2054	-2.245	0.02478	0.08983	-0.36	8	7	False
+ROS1	True	False								8		False
+RSPO2	True	False								8		False
+RXFP1	True	False								8		False
+RYK	False	True	29.51	-0.198	0.1699	-1.165	0.2439	0.4156	-0.167	8	7	False
+RYR1	False	True	10.9	-0.337	0.2943	-1.145	0.2523		-0.2155	8	5	False
+RYR2	True	False								8		False
+RYR3	False	True	18.12	-0.8098	0.3057	-2.649	0.008082	0.04849	-0.508	8	7	True
+S100A1	True	False								8		False
+S100A4	False	True	42.38	0.9671	0.2415	4.005	6.206e-05	0.001509	0.7005	8	7	True
+SAMD5	True	False								8		False
+SCN5A	True	False								8		False
+SCN8A	True	False								8		False
+SDK1	True	False								8		False
+SEMA5A	False	True	88.6	-0.4623	0.1726	-2.678	0.007399	0.04849	-0.3872	8	7	False
+SERPINA3	False	True	255.2	0.1152	0.2383	0.4834	0.6288	0.8015	0.08089	8	5	False
+SETD2	False	True	58.45	-0.1805	0.1415	-1.275	0.2022	0.3642	-0.1597	8	6	False
+SFRP2	True	False								8		False
+SLC17A6	True	False								8		False
+SLC17A7	True	False								8		False
+SLC24A3	False	True	11.23	-0.4079	0.303	-1.346	0.1783		-0.2712	8	6	False
+SLC26A4	True	False								8		False
+SLIT3	True	False								8		False
+SMARCB1	False	True	45.65	-0.3528	0.1774	-1.989	0.04676	0.133	-0.2924	8	6	False
+SNAI1	True	False								8		False
+SNCG	True	False								8		False
+SNTB2	False	True	17.68	-0.3417	0.2276	-1.501	0.1334	0.2901	-0.2557	8	6	False
+SORCS1	True	False								8		False
+SOX10	True	False								8		False
+SOX11	False	True	87.97	-0.6123	0.1612	-3.797	0.0001464	0.002547	-0.5253	8	8	True
+SOX2	False	True	77.77	-0.4775	0.1877	-2.544	0.01096	0.0545	-0.3879	8	7	False
+SOX4	False	True	89.68	-0.1723	0.2032	-0.8479	0.3965	0.5609	-0.1418	8	3	False
+SOX9	False	True	161.1	-0.1599	0.2245	-0.7121	0.4764	0.6476	-0.1229	8	6	False
+SPHKAP	True	False								8		False
+SPI1	False	True	66.2	0.3859	0.1408	2.742	0.006115	0.04256	0.3422	8	8	False
+SPON1	False	True	26.13	-0.6548	0.2849	-2.298	0.02155	0.08153	-0.4397	8	7	False
+SST	True	False								8		False
+ST18	True	False								8		False
+STAT3	False	True	116.2	0.07073	0.148	0.4779	0.6327	0.8015	0.06144	8	4	False
+STK32B	False	True	15.56	-0.2335	0.2301	-1.015	0.3102		-0.1773	8	4	False
+STXBP2	False	True	59.4	0.3271	0.1438	2.276	0.02287	0.08467	0.2888	8	7	False
+SULF1	False	True	22.11	-0.3342	0.2401	-1.392	0.1639	0.3278	-0.2429	8	6	False
+SYNPR	True	False								8		False
+TAC1	True	False								8		False
+TACR1	True	False								8		False
+TACR2	True	False								8		False
+TACR3	True	False								8		False
+TAGLN	False	True	63.12	-0.08116	0.3312	-0.2451	0.8064	0.9171	-0.01887	8	4	False
+TBXT	True	False								8		False
+TENM1	False	True	10.29	-0.3422	0.3203	-1.068	0.2854		-0.2046	8	6	False
+TERT	True	False								8		False
+TESPA1	True	False								8		False
+TGFB1	False	True	144.2	0.08748	0.1586	0.5515	0.5813	0.7662	0.07409	8	6	False
+TGFB2	False	True	66.06	-0.1153	0.2572	-0.4483	0.6539	0.807	-0.08202	8	6	False
+THBS1	False	True	233.9	1.186	0.246	4.819	1.441e-06	0.0001253	0.8878	8	8	True
+THEMIS	True	False								8		False
+THSD4	True	False								8		False
+THSD7B	True	False								8		False
+THY1	False	True	31.19	-0.04393	0.192	-0.2288	0.819	0.9194	-0.03548	8	3	False
+TLR4	False	True	63.12	0.4371	0.158	2.766	0.005679	0.04117	0.3754	8	7	False
+TMEM132C	True	False								8		False
+TMIGD3	False	True	110.4	-0.1702	0.2262	-0.7526	0.4517	0.6238	-0.1175	8	5	False
+TOP2A	False	True	43.03	0.2929	0.2214	1.323	0.1859	0.3532	0.2261	8	6	False
+TP53	False	True	63.51	-0.2491	0.1506	-1.654	0.09807	0.2275	-0.2176	8	7	False
+TPH1	True	False								8		False
+TPH2	True	False								8		False
+TPM2	False	True	69.82	-0.24	0.1867	-1.286	0.1986	0.3642	-0.196	8	7	False
+TRAC	True	False								8		False
+TREM2	False	True	55.27	0.4917	0.2044	2.405	0.01616	0.06801	0.3837	8	8	False
+TRHDE	True	False								8		False
+TRIL	False	True	43.59	-0.6029	0.2513	-2.4	0.01642	0.06801	-0.4236	8	7	False
+TRPC5	True	False								8		False
+TRPC6	True	False								8		False
+TSHZ2	False	True	22.63	-0.1561	0.2125	-0.7346	0.4626	0.6338	-0.1236	8	5	False
+TSPAN7	False	True	112.8	-0.2023	0.186	-1.087	0.2769	0.4502	-0.1717	8	4	False
+TTYH1	False	True	79.07	-0.4678	0.2559	-1.828	0.06753	0.1661	-0.3426	8	6	False
+TWIST1	True	False								8		False
+UGT8	True	False								8		False
+UNC5B	False	True	13.55	0.2245	0.2618	0.8574	0.3912		0.1558	8	4	False
+VCAM1	True	False								8		False
+VCAN	False	True	191.4	0.1131	0.2348	0.4815	0.6301	0.8015	0.09459	8	4	False
+VCP	False	True	123.3	-0.131	0.1155	-1.134	0.257	0.4299	-0.1205	8	5	False
+VIM	False	True	1810	0.09752	0.1199	0.8132	0.4161	0.5839	0.08631	8	5	False
+VIP	True	False								8		False
+VWC2L	True	False								8		False
+WIF1	True	False								8		False
+ZBBX	True	False								8		False
+ZDHHC23	True	False								8		False

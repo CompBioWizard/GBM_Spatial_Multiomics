@@ -1,0 +1,9 @@
+group	n_cells
+GEM	14
+Macrophage	1799
+Microglia	609
+T cell	992
+DC	528
+NK cell	112
+B cell	91
+Tumour	201

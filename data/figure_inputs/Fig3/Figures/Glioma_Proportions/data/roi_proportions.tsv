@@ -1,0 +1,631 @@
+cohort	patient	region	sample	category	n_cells	fraction	denominator_cells	kind
+AA	AA1	Core	AA1_Core	MES-like	1173	0.31617250673854447	3710	cell_composition
+AA	AA1	Edge	AA1_Edge	MES-like	1292	0.48976497346474601	2638	cell_composition
+AA	AA2	Core	AA2_Core	MES-like	13	0.012183692596063731	1067	cell_composition
+AA	AA2	Edge	AA2_Edge	MES-like	10	0.012642225031605562	791	cell_composition
+AA	AA3	Core	AA3_Core	MES-like	300	0.080000000000000002	3750	cell_composition
+AA	AA3	Edge	AA3_Edge	MES-like	5	0.0023020257826887663	2172	cell_composition
+GBM	GBM1	Core	GBM1_Core	MES-like	2484	0.35204081632653061	7056	cell_composition
+GBM	GBM1	Edge	GBM1_Edge	MES-like	32	0.00734113328745125	4359	cell_composition
+GBM	GBM10	Core	GBM10_Core	MES-like	3356	0.27742415474911136	12097	cell_composition
+GBM	GBM10	Edge	GBM10_Edge	MES-like	1	0.00051813471502590671	1930	cell_composition
+GBM	GBM2	Core	GBM2_Core	MES-like	2983	0.6261544920235097	4764	cell_composition
+GBM	GBM3	Core	GBM3_Core	MES-like	1	0.00018142235123367199	5512	cell_composition
+GBM	GBM3	Edge	GBM3_Edge	MES-like	2	0.00047225501770956318	4235	cell_composition
+GBM	GBM4	Core	GBM4_Core	MES-like	254	0.69972451790633605	363	cell_composition
+GBM	GBM4	Edge	GBM4_Edge	MES-like	9	0.001856052794390596	4849	cell_composition
+GBM	GBM5	Core	GBM5_Core	MES-like	15	0.0018527667984189723	8096	cell_composition
+GBM	GBM5	Edge	GBM5_Edge	MES-like	12	0.0027366020524515395	4385	cell_composition
+GBM	GBM6	Core	GBM6_Core	MES-like	1070	0.66212871287128716	1616	cell_composition
+GBM	GBM6	Edge	GBM6_Edge	MES-like	5	0.0025933609958506223	1928	cell_composition
+GBM	GBM7	Core	GBM7_Core	MES-like	1431	0.19767923746373808	7239	cell_composition
+GBM	GBM7	Edge	GBM7_Edge	MES-like	101	0.025086934923000497	4026	cell_composition
+GBM	GBM9	Core	GBM9_Core	MES-like	638	0.15223097112860892	4191	cell_composition
+GBM	GBM9	Edge	GBM9_Edge	MES-like	54	0.010671936758893281	5060	cell_composition
+Oligo	AA4	Core	AA4_Core	MES-like	38	0.0048975383425699185	7759	cell_composition
+Oligo	AA4	Edge	AA4_Edge	MES-like	143	0.03750327825858904	3813	cell_composition
+Oligo	Oligo1	Core	Oligo1_Core	MES-like	101	0.024191616766467066	4175	cell_composition
+Oligo	Oligo1	Edge	Oligo1_Edge	MES-like	185	0.05722239406124343	3233	cell_composition
+Oligo	Oligo2	Core	Oligo2_Core	MES-like	1431	0.33544303797468356	4266	cell_composition
+Oligo	Oligo2	Edge	Oligo2_Edge	MES-like	2056	0.53154084798345402	3868	cell_composition
+Oligo	Oligo3	Core	Oligo3_Core	MES-like	13	0.0021848739495798318	5950	cell_composition
+Oligo	Oligo3	Edge	Oligo3_Edge	MES-like	278	0.053175210405508801	5228	cell_composition
+Oligo	Oligo4	Core	Oligo4_Core	MES-like	10	0.005136106831022085	1947	cell_composition
+Oligo	Oligo4	Edge	Oligo4_Edge	MES-like	52	0.011807447774750226	4404	cell_composition
+Oligo	Oligo5	Core	Oligo5_Core	MES-like	1337	0.4752932811944543	2813	cell_composition
+Oligo	Oligo5	Edge	Oligo5_Edge	MES-like	380	0.16190881976991905	2347	cell_composition
+AA	AA1	Core	AA1_Core	AC-like	1038	0.27978436657681943	3710	cell_composition
+AA	AA1	Edge	AA1_Edge	AC-like	107	0.04056103108415466	2638	cell_composition
+AA	AA2	Core	AA2_Core	AC-like	51	0.04779756326148079	1067	cell_composition
+AA	AA2	Edge	AA2_Edge	AC-like	58	0.073324905183312264	791	cell_composition
+AA	AA3	Core	AA3_Core	AC-like	382	0.10186666666666666	3750	cell_composition
+AA	AA3	Edge	AA3_Edge	AC-like	163	0.075046040515653778	2172	cell_composition
+GBM	GBM1	Core	GBM1_Core	AC-like	117	0.016581632653061226	7056	cell_composition
+GBM	GBM1	Edge	GBM1_Edge	AC-like	729	0.1672401927047488	4359	cell_composition
+GBM	GBM10	Core	GBM10_Core	AC-like	223	0.018434322559312225	12097	cell_composition
+GBM	GBM10	Edge	GBM10_Edge	AC-like	20	0.010362694300518135	1930	cell_composition
+GBM	GBM2	Core	GBM2_Core	AC-like	3	0.00062972292191435767	4764	cell_composition
+GBM	GBM3	Core	GBM3_Core	AC-like	4560	0.82728592162554426	5512	cell_composition
+GBM	GBM3	Edge	GBM3_Edge	AC-like	3346	0.79008264462809918	4235	cell_composition
+GBM	GBM4	Core	GBM4_Core	AC-like	20	0.055096418732782371	363	cell_composition
+GBM	GBM4	Edge	GBM4_Edge	AC-like	123	0.025366054856671479	4849	cell_composition
+GBM	GBM5	Core	GBM5_Core	AC-like	6947	0.85807806324110669	8096	cell_composition
+GBM	GBM5	Edge	GBM5_Edge	AC-like	527	0.1201824401368301	4385	cell_composition
+GBM	GBM6	Core	GBM6_Core	AC-like	4	0.0024752475247524753	1616	cell_composition
+GBM	GBM6	Edge	GBM6_Edge	AC-like	801	0.41545643153526973	1928	cell_composition
+GBM	GBM7	Core	GBM7_Core	AC-like	3397	0.46926371045724546	7239	cell_composition
+GBM	GBM7	Edge	GBM7_Edge	AC-like	1824	0.45305514157973176	4026	cell_composition
+GBM	GBM9	Core	GBM9_Core	AC-like	1005	0.23979957050823192	4191	cell_composition
+GBM	GBM9	Edge	GBM9_Edge	AC-like	47	0.0092885375494071148	5060	cell_composition
+Oligo	AA4	Core	AA4_Core	AC-like	659	0.084933625467199375	7759	cell_composition
+Oligo	AA4	Edge	AA4_Edge	AC-like	1976	0.51822711775504848	3813	cell_composition
+Oligo	Oligo1	Core	Oligo1_Core	AC-like	2239	0.53628742514970063	4175	cell_composition
+Oligo	Oligo1	Edge	Oligo1_Edge	AC-like	1154	0.35694401484689142	3233	cell_composition
+Oligo	Oligo2	Core	Oligo2_Core	AC-like	304	0.071261134552273786	4266	cell_composition
+Oligo	Oligo2	Edge	Oligo2_Edge	AC-like	318	0.082213029989658737	3868	cell_composition
+Oligo	Oligo3	Core	Oligo3_Core	AC-like	28	0.0047058823529411761	5950	cell_composition
+Oligo	Oligo3	Edge	Oligo3_Edge	AC-like	654	0.12509563886763581	5228	cell_composition
+Oligo	Oligo4	Core	Oligo4_Core	AC-like	11	0.0056497175141242938	1947	cell_composition
+Oligo	Oligo4	Edge	Oligo4_Edge	AC-like	82	0.018619436875567667	4404	cell_composition
+Oligo	Oligo5	Core	Oligo5_Core	AC-like	156	0.055456807678634909	2813	cell_composition
+Oligo	Oligo5	Edge	Oligo5_Edge	AC-like	804	0.34256497656582874	2347	cell_composition
+AA	AA1	Core	AA1_Core	OPC-like	348	0.093800539083557954	3710	cell_composition
+AA	AA1	Edge	AA1_Edge	OPC-like	16	0.0060652009097801364	2638	cell_composition
+AA	AA2	Core	AA2_Core	OPC-like	7	0.0065604498594189313	1067	cell_composition
+AA	AA2	Edge	AA2_Edge	OPC-like	6	0.0075853350189633373	791	cell_composition
+AA	AA3	Core	AA3_Core	OPC-like	303	0.080799999999999997	3750	cell_composition
+AA	AA3	Edge	AA3_Edge	OPC-like	26	0.011970534069981584	2172	cell_composition
+GBM	GBM1	Core	GBM1_Core	OPC-like	3671	0.52026643990929711	7056	cell_composition
+GBM	GBM1	Edge	GBM1_Edge	OPC-like	1474	0.33815095205322321	4359	cell_composition
+GBM	GBM10	Core	GBM10_Core	OPC-like	4258	0.35198809622220384	12097	cell_composition
+GBM	GBM10	Edge	GBM10_Edge	OPC-like	30	0.015544041450777202	1930	cell_composition
+GBM	GBM2	Core	GBM2_Core	OPC-like	1	0.00020990764063811922	4764	cell_composition
+GBM	GBM3	Core	GBM3_Core	OPC-like	17	0.0030841799709724238	5512	cell_composition
+GBM	GBM3	Edge	GBM3_Edge	OPC-like	3	0.00070838252656434478	4235	cell_composition
+GBM	GBM4	Core	GBM4_Core	OPC-like	2	0.0055096418732782371	363	cell_composition
+GBM	GBM4	Edge	GBM4_Edge	OPC-like	1002	0.20664054444215302	4849	cell_composition
+GBM	GBM5	Core	GBM5_Core	OPC-like	369	0.04557806324110672	8096	cell_composition
+GBM	GBM5	Edge	GBM5_Edge	OPC-like	1991	0.45404789053591788	4385	cell_composition
+GBM	GBM6	Core	GBM6_Core	OPC-like	3	0.0018564356435643563	1616	cell_composition
+GBM	GBM6	Edge	GBM6_Edge	OPC-like	274	0.1421161825726141	1928	cell_composition
+GBM	GBM7	Core	GBM7_Core	OPC-like	142	0.019615969056499517	7239	cell_composition
+GBM	GBM7	Edge	GBM7_Edge	OPC-like	53	0.013164431197218083	4026	cell_composition
+GBM	GBM9	Core	GBM9_Core	OPC-like	712	0.169887854927225	4191	cell_composition
+GBM	GBM9	Edge	GBM9_Edge	OPC-like	132	0.026086956521739129	5060	cell_composition
+Oligo	AA4	Core	AA4_Core	OPC-like	181	0.023327748421188298	7759	cell_composition
+Oligo	AA4	Edge	AA4_Edge	OPC-like	138	0.036191974822974038	3813	cell_composition
+Oligo	Oligo1	Core	Oligo1_Core	OPC-like	944	0.22610778443113771	4175	cell_composition
+Oligo	Oligo1	Edge	Oligo1_Edge	OPC-like	305	0.094339622641509441	3233	cell_composition
+Oligo	Oligo2	Core	Oligo2_Core	OPC-like	336	0.078762306610407881	4266	cell_composition
+Oligo	Oligo2	Edge	Oligo2_Edge	OPC-like	304	0.078593588417786964	3868	cell_composition
+Oligo	Oligo3	Core	Oligo3_Core	OPC-like	995	0.16722689075630251	5950	cell_composition
+Oligo	Oligo3	Edge	Oligo3_Edge	OPC-like	389	0.074407039020657997	5228	cell_composition
+Oligo	Oligo4	Core	Oligo4_Core	OPC-like	20	0.01027221366204417	1947	cell_composition
+Oligo	Oligo4	Edge	Oligo4_Edge	OPC-like	193	0.043823796548592191	4404	cell_composition
+Oligo	Oligo5	Core	Oligo5_Core	OPC-like	536	0.19054390330607893	2813	cell_composition
+Oligo	Oligo5	Edge	Oligo5_Edge	OPC-like	526	0.22411589262888795	2347	cell_composition
+AA	AA1	Core	AA1_Core	NPC-like	117	0.031536388140161728	3710	cell_composition
+AA	AA1	Edge	AA1_Edge	NPC-like	305	0.11561789234268385	2638	cell_composition
+AA	AA2	Core	AA2_Core	NPC-like	30	0.028116213683223992	1067	cell_composition
+AA	AA2	Edge	AA2_Edge	NPC-like	56	0.070796460176991149	791	cell_composition
+AA	AA3	Core	AA3_Core	NPC-like	142	0.037866666666666667	3750	cell_composition
+AA	AA3	Edge	AA3_Edge	NPC-like	76	0.034990791896869246	2172	cell_composition
+GBM	GBM1	Core	GBM1_Core	NPC-like	230	0.032596371882086167	7056	cell_composition
+GBM	GBM1	Edge	GBM1_Edge	NPC-like	501	0.11493461803165864	4359	cell_composition
+GBM	GBM10	Core	GBM10_Core	NPC-like	3349	0.27684549888402082	12097	cell_composition
+GBM	GBM10	Edge	GBM10_Edge	NPC-like	25	0.012953367875647668	1930	cell_composition
+GBM	GBM2	Core	GBM2_Core	NPC-like	36	0.007556675062972292	4764	cell_composition
+GBM	GBM3	Core	GBM3_Core	NPC-like	37	0.0067126269956458637	5512	cell_composition
+GBM	GBM3	Edge	GBM3_Edge	NPC-like	7	0.001652892561983471	4235	cell_composition
+GBM	GBM4	Core	GBM4_Core	NPC-like	19	0.052341597796143252	363	cell_composition
+GBM	GBM4	Edge	GBM4_Edge	NPC-like	2169	0.44730872344813366	4849	cell_composition
+GBM	GBM5	Core	GBM5_Core	NPC-like	102	0.012598814229249012	8096	cell_composition
+GBM	GBM5	Edge	GBM5_Edge	NPC-like	182	0.041505131128848349	4385	cell_composition
+GBM	GBM6	Core	GBM6_Core	NPC-like	6	0.0037128712871287127	1616	cell_composition
+GBM	GBM6	Edge	GBM6_Edge	NPC-like	38	0.01970954356846473	1928	cell_composition
+GBM	GBM7	Core	GBM7_Core	NPC-like	41	0.0056637657134963396	7239	cell_composition
+GBM	GBM7	Edge	GBM7_Edge	NPC-like	215	0.053402881271733732	4026	cell_composition
+GBM	GBM9	Core	GBM9_Core	NPC-like	129	0.030780243378668574	4191	cell_composition
+GBM	GBM9	Edge	GBM9_Edge	NPC-like	3614	0.71422924901185769	5060	cell_composition
+Oligo	AA4	Core	AA4_Core	NPC-like	6368	0.82072432014434848	7759	cell_composition
+Oligo	AA4	Edge	AA4_Edge	NPC-like	641	0.16810910044584318	3813	cell_composition
+Oligo	Oligo1	Core	Oligo1_Core	NPC-like	321	0.076886227544910174	4175	cell_composition
+Oligo	Oligo1	Edge	Oligo1_Edge	NPC-like	195	0.060315496442932263	3233	cell_composition
+Oligo	Oligo2	Core	Oligo2_Core	NPC-like	459	0.10759493670886076	4266	cell_composition
+Oligo	Oligo2	Edge	Oligo2_Edge	NPC-like	201	0.051964839710444674	3868	cell_composition
+Oligo	Oligo3	Core	Oligo3_Core	NPC-like	4529	0.76117647058823534	5950	cell_composition
+Oligo	Oligo3	Edge	Oligo3_Edge	NPC-like	809	0.15474368783473605	5228	cell_composition
+Oligo	Oligo4	Core	Oligo4_Core	NPC-like	13	0.0066769388803287104	1947	cell_composition
+Oligo	Oligo4	Edge	Oligo4_Edge	NPC-like	24	0.0054495912806539508	4404	cell_composition
+Oligo	Oligo5	Core	Oligo5_Core	NPC-like	110	0.039104159260575901	2813	cell_composition
+Oligo	Oligo5	Edge	Oligo5_Edge	NPC-like	247	0.10524073285044738	2347	cell_composition
+AA	AA1	Core	AA1_Core	Macrophage-like	129	0.034770889487870618	3710	cell_composition
+AA	AA1	Edge	AA1_Edge	Macrophage-like	65	0.024639878695981804	2638	cell_composition
+AA	AA2	Core	AA2_Core	Macrophage-like	0	0	1067	cell_composition
+AA	AA2	Edge	AA2_Edge	Macrophage-like	2	0.0025284450063211127	791	cell_composition
+AA	AA3	Core	AA3_Core	Macrophage-like	580	0.15466666666666667	3750	cell_composition
+AA	AA3	Edge	AA3_Edge	Macrophage-like	12	0.0055248618784530384	2172	cell_composition
+GBM	GBM1	Core	GBM1_Core	Macrophage-like	287	0.040674603174603176	7056	cell_composition
+GBM	GBM1	Edge	GBM1_Edge	Macrophage-like	755	0.17320486350080294	4359	cell_composition
+GBM	GBM10	Core	GBM10_Core	Macrophage-like	422	0.034884682152599815	12097	cell_composition
+GBM	GBM10	Edge	GBM10_Edge	Macrophage-like	24	0.012435233160621761	1930	cell_composition
+GBM	GBM2	Core	GBM2_Core	Macrophage-like	982	0.20612930310663308	4764	cell_composition
+GBM	GBM3	Core	GBM3_Core	Macrophage-like	462	0.083817126269956452	5512	cell_composition
+GBM	GBM3	Edge	GBM3_Edge	Macrophage-like	467	0.110271546635183	4235	cell_composition
+GBM	GBM4	Core	GBM4_Core	Macrophage-like	52	0.14325068870523416	363	cell_composition
+GBM	GBM4	Edge	GBM4_Edge	Macrophage-like	40	0.008249123530624871	4849	cell_composition
+GBM	GBM5	Core	GBM5_Core	Macrophage-like	13	0.0016057312252964427	8096	cell_composition
+GBM	GBM5	Edge	GBM5_Edge	Macrophage-like	32	0.0072976054732041048	4385	cell_composition
+GBM	GBM6	Core	GBM6_Core	Macrophage-like	296	0.18316831683168316	1616	cell_composition
+GBM	GBM6	Edge	GBM6_Edge	Macrophage-like	24	0.012448132780082987	1928	cell_composition
+GBM	GBM7	Core	GBM7_Core	Macrophage-like	1431	0.19767923746373808	7239	cell_composition
+GBM	GBM7	Edge	GBM7_Edge	Macrophage-like	786	0.19523099850968703	4026	cell_composition
+GBM	GBM9	Core	GBM9_Core	Macrophage-like	231	0.055118110236220472	4191	cell_composition
+GBM	GBM9	Edge	GBM9_Edge	Macrophage-like	70	0.01383399209486166	5060	cell_composition
+Oligo	AA4	Core	AA4_Core	Macrophage-like	1	0.0001288825879623663	7759	cell_composition
+Oligo	AA4	Edge	AA4_Edge	Macrophage-like	6	0.0015735641227380016	3813	cell_composition
+Oligo	Oligo1	Core	Oligo1_Core	Macrophage-like	2	0.00047904191616766467	4175	cell_composition
+Oligo	Oligo1	Edge	Oligo1_Edge	Macrophage-like	1	0.00030931023816888341	3233	cell_composition
+Oligo	Oligo2	Core	Oligo2_Core	Macrophage-like	1	0.00023441162681669012	4266	cell_composition
+Oligo	Oligo2	Edge	Oligo2_Edge	Macrophage-like	2	0.00051706308169596695	3868	cell_composition
+Oligo	Oligo3	Core	Oligo3_Core	Macrophage-like	0	0	5950	cell_composition
+Oligo	Oligo3	Edge	Oligo3_Edge	Macrophage-like	16	0.00306044376434583	5228	cell_composition
+Oligo	Oligo4	Core	Oligo4_Core	Macrophage-like	13	0.0066769388803287104	1947	cell_composition
+Oligo	Oligo4	Edge	Oligo4_Edge	Macrophage-like	20	0.0045413260672116261	4404	cell_composition
+Oligo	Oligo5	Core	Oligo5_Core	Macrophage-like	0	0	2813	cell_composition
+Oligo	Oligo5	Edge	Oligo5_Edge	Macrophage-like	0	0	2347	cell_composition
+AA	AA1	Core	AA1_Core	Microglia-like	345	0.092991913746630725	3710	cell_composition
+AA	AA1	Edge	AA1_Edge	Microglia-like	228	0.08642911296436695	2638	cell_composition
+AA	AA2	Core	AA2_Core	Microglia-like	92	0.086223055295220244	1067	cell_composition
+AA	AA2	Edge	AA2_Edge	Microglia-like	68	0.085967130214917822	791	cell_composition
+AA	AA3	Core	AA3_Core	Microglia-like	605	0.16133333333333333	3750	cell_composition
+AA	AA3	Edge	AA3_Edge	Microglia-like	181	0.083333333333333329	2172	cell_composition
+GBM	GBM1	Core	GBM1_Core	Microglia-like	4	0.00056689342403628119	7056	cell_composition
+GBM	GBM1	Edge	GBM1_Edge	Microglia-like	5	0.0011470520761642578	4359	cell_composition
+GBM	GBM10	Core	GBM10_Core	Microglia-like	15	0.0012399768537653963	12097	cell_composition
+GBM	GBM10	Edge	GBM10_Edge	Microglia-like	223	0.11554404145077721	1930	cell_composition
+GBM	GBM2	Core	GBM2_Core	Microglia-like	0	0	4764	cell_composition
+GBM	GBM3	Core	GBM3_Core	Microglia-like	0	0	5512	cell_composition
+GBM	GBM3	Edge	GBM3_Edge	Microglia-like	0	0	4235	cell_composition
+GBM	GBM4	Core	GBM4_Core	Microglia-like	0	0	363	cell_composition
+GBM	GBM4	Edge	GBM4_Edge	Microglia-like	573	0.11816869457620127	4849	cell_composition
+GBM	GBM5	Core	GBM5_Core	Microglia-like	49	0.006052371541501976	8096	cell_composition
+GBM	GBM5	Edge	GBM5_Edge	Microglia-like	573	0.130672748004561	4385	cell_composition
+GBM	GBM6	Core	GBM6_Core	Microglia-like	0	0	1616	cell_composition
+GBM	GBM6	Edge	GBM6_Edge	Microglia-like	163	0.084543568464730295	1928	cell_composition
+GBM	GBM7	Core	GBM7_Core	Microglia-like	3	0.00041442188147534188	7239	cell_composition
+GBM	GBM7	Edge	GBM7_Edge	Microglia-like	36	0.0089418777943368107	4026	cell_composition
+GBM	GBM9	Core	GBM9_Core	Microglia-like	8	0.0019088523025530899	4191	cell_composition
+GBM	GBM9	Edge	GBM9_Edge	Microglia-like	824	0.16284584980237155	5060	cell_composition
+Oligo	AA4	Core	AA4_Core	Microglia-like	196	0.02526098724062379	7759	cell_composition
+Oligo	AA4	Edge	AA4_Edge	Microglia-like	263	0.068974560713349065	3813	cell_composition
+Oligo	Oligo1	Core	Oligo1_Core	Microglia-like	218	0.052215568862275449	4175	cell_composition
+Oligo	Oligo1	Edge	Oligo1_Edge	Microglia-like	89	0.027528611197030622	3233	cell_composition
+Oligo	Oligo2	Core	Oligo2_Core	Microglia-like	478	0.11204875761837788	4266	cell_composition
+Oligo	Oligo2	Edge	Oligo2_Edge	Microglia-like	158	0.040847983453981385	3868	cell_composition
+Oligo	Oligo3	Core	Oligo3_Core	Microglia-like	77	0.012941176470588235	5950	cell_composition
+Oligo	Oligo3	Edge	Oligo3_Edge	Microglia-like	401	0.076702371843917372	5228	cell_composition
+Oligo	Oligo4	Core	Oligo4_Core	Microglia-like	291	0.14946070878274267	1947	cell_composition
+Oligo	Oligo4	Edge	Oligo4_Edge	Microglia-like	844	0.19164396003633061	4404	cell_composition
+Oligo	Oligo5	Core	Oligo5_Core	Microglia-like	173	0.061500177746178455	2813	cell_composition
+Oligo	Oligo5	Edge	Oligo5_Edge	Microglia-like	96	0.040903280783979548	2347	cell_composition
+AA	AA1	Core	AA1_Core	Other myeloid	82	0.022102425876010783	3710	cell_composition
+AA	AA1	Edge	AA1_Edge	Other myeloid	61	0.023123578468536771	2638	cell_composition
+AA	AA2	Core	AA2_Core	Other myeloid	39	0.036551077788191187	1067	cell_composition
+AA	AA2	Edge	AA2_Edge	Other myeloid	8	0.010113780025284451	791	cell_composition
+AA	AA3	Core	AA3_Core	Other myeloid	12	0.0032000000000000002	3750	cell_composition
+AA	AA3	Edge	AA3_Edge	Other myeloid	17	0.0078268876611418056	2172	cell_composition
+GBM	GBM1	Core	GBM1_Core	Other myeloid	0	0	7056	cell_composition
+GBM	GBM1	Edge	GBM1_Edge	Other myeloid	0	0	4359	cell_composition
+GBM	GBM10	Core	GBM10_Core	Other myeloid	0	0	12097	cell_composition
+GBM	GBM10	Edge	GBM10_Edge	Other myeloid	0	0	1930	cell_composition
+GBM	GBM2	Core	GBM2_Core	Other myeloid	0	0	4764	cell_composition
+GBM	GBM3	Core	GBM3_Core	Other myeloid	0	0	5512	cell_composition
+GBM	GBM3	Edge	GBM3_Edge	Other myeloid	0	0	4235	cell_composition
+GBM	GBM4	Core	GBM4_Core	Other myeloid	0	0	363	cell_composition
+GBM	GBM4	Edge	GBM4_Edge	Other myeloid	0	0	4849	cell_composition
+GBM	GBM5	Core	GBM5_Core	Other myeloid	0	0	8096	cell_composition
+GBM	GBM5	Edge	GBM5_Edge	Other myeloid	0	0	4385	cell_composition
+GBM	GBM6	Core	GBM6_Core	Other myeloid	0	0	1616	cell_composition
+GBM	GBM6	Edge	GBM6_Edge	Other myeloid	0	0	1928	cell_composition
+GBM	GBM7	Core	GBM7_Core	Other myeloid	0	0	7239	cell_composition
+GBM	GBM7	Edge	GBM7_Edge	Other myeloid	0	0	4026	cell_composition
+GBM	GBM9	Core	GBM9_Core	Other myeloid	0	0	4191	cell_composition
+GBM	GBM9	Edge	GBM9_Edge	Other myeloid	0	0	5060	cell_composition
+Oligo	AA4	Core	AA4_Core	Other myeloid	0	0	7759	cell_composition
+Oligo	AA4	Edge	AA4_Edge	Other myeloid	0	0	3813	cell_composition
+Oligo	Oligo1	Core	Oligo1_Core	Other myeloid	0	0	4175	cell_composition
+Oligo	Oligo1	Edge	Oligo1_Edge	Other myeloid	0	0	3233	cell_composition
+Oligo	Oligo2	Core	Oligo2_Core	Other myeloid	0	0	4266	cell_composition
+Oligo	Oligo2	Edge	Oligo2_Edge	Other myeloid	0	0	3868	cell_composition
+Oligo	Oligo3	Core	Oligo3_Core	Other myeloid	0	0	5950	cell_composition
+Oligo	Oligo3	Edge	Oligo3_Edge	Other myeloid	0	0	5228	cell_composition
+Oligo	Oligo4	Core	Oligo4_Core	Other myeloid	0	0	1947	cell_composition
+Oligo	Oligo4	Edge	Oligo4_Edge	Other myeloid	0	0	4404	cell_composition
+Oligo	Oligo5	Core	Oligo5_Core	Other myeloid	0	0	2813	cell_composition
+Oligo	Oligo5	Edge	Oligo5_Edge	Other myeloid	0	0	2347	cell_composition
+AA	AA1	Core	AA1_Core	T-like	14	0.0037735849056603774	3710	cell_composition
+AA	AA1	Edge	AA1_Edge	T-like	4	0.0015163002274450341	2638	cell_composition
+AA	AA2	Core	AA2_Core	T-like	0	0	1067	cell_composition
+AA	AA2	Edge	AA2_Edge	T-like	1	0.0012642225031605564	791	cell_composition
+AA	AA3	Core	AA3_Core	T-like	54	0.0144	3750	cell_composition
+AA	AA3	Edge	AA3_Edge	T-like	0	0	2172	cell_composition
+GBM	GBM1	Core	GBM1_Core	T-like	2	0.0002834467120181406	7056	cell_composition
+GBM	GBM1	Edge	GBM1_Edge	T-like	44	0.01009405827024547	4359	cell_composition
+GBM	GBM10	Core	GBM10_Core	T-like	9	0.0007439861122592378	12097	cell_composition
+GBM	GBM10	Edge	GBM10_Edge	T-like	3	0.0015544041450777201	1930	cell_composition
+GBM	GBM2	Core	GBM2_Core	T-like	70	0.014693534844668345	4764	cell_composition
+GBM	GBM3	Core	GBM3_Core	T-like	3	0.00054426705370101594	5512	cell_composition
+GBM	GBM3	Edge	GBM3_Edge	T-like	23	0.0054309327036599761	4235	cell_composition
+GBM	GBM4	Core	GBM4_Core	T-like	0	0	363	cell_composition
+GBM	GBM4	Edge	GBM4_Edge	T-like	18	0.003712105588781192	4849	cell_composition
+GBM	GBM5	Core	GBM5_Core	T-like	29	0.00358201581027668	8096	cell_composition
+GBM	GBM5	Edge	GBM5_Edge	T-like	8	0.0018244013683010262	4385	cell_composition
+GBM	GBM6	Core	GBM6_Core	T-like	106	0.065594059405940597	1616	cell_composition
+GBM	GBM6	Edge	GBM6_Edge	T-like	7	0.0036307053941908715	1928	cell_composition
+GBM	GBM7	Core	GBM7_Core	T-like	115	0.01588617212322144	7239	cell_composition
+GBM	GBM7	Edge	GBM7_Edge	T-like	43	0.010680576254346746	4026	cell_composition
+GBM	GBM9	Core	GBM9_Core	T-like	111	0.026485325697924122	4191	cell_composition
+GBM	GBM9	Edge	GBM9_Edge	T-like	25	0.004940711462450593	5060	cell_composition
+Oligo	AA4	Core	AA4_Core	T-like	2	0.0002577651759247326	7759	cell_composition
+Oligo	AA4	Edge	AA4_Edge	T-like	2	0.00052452137424600052	3813	cell_composition
+Oligo	Oligo1	Core	Oligo1_Core	T-like	0	0	4175	cell_composition
+Oligo	Oligo1	Edge	Oligo1_Edge	T-like	1	0.00030931023816888341	3233	cell_composition
+Oligo	Oligo2	Core	Oligo2_Core	T-like	0	0	4266	cell_composition
+Oligo	Oligo2	Edge	Oligo2_Edge	T-like	1	0.00025853154084798347	3868	cell_composition
+Oligo	Oligo3	Core	Oligo3_Core	T-like	2	0.00033613445378151261	5950	cell_composition
+Oligo	Oligo3	Edge	Oligo3_Edge	T-like	2	0.00038255547054322876	5228	cell_composition
+Oligo	Oligo4	Core	Oligo4_Core	T-like	9	0.0046224961479198771	1947	cell_composition
+Oligo	Oligo4	Edge	Oligo4_Edge	T-like	28	0.0063578564940962763	4404	cell_composition
+Oligo	Oligo5	Core	Oligo5_Core	T-like	0	0	2813	cell_composition
+Oligo	Oligo5	Edge	Oligo5_Edge	T-like	0	0	2347	cell_composition
+AA	AA1	Core	AA1_Core	Oligodendrocyte	254	0.068463611859838278	3710	cell_composition
+AA	AA1	Edge	AA1_Edge	Oligodendrocyte	124	0.047005307050796058	2638	cell_composition
+AA	AA2	Core	AA2_Core	Oligodendrocyte	814	0.76288659793814428	1067	cell_composition
+AA	AA2	Edge	AA2_Edge	Oligodendrocyte	500	0.63211125158027814	791	cell_composition
+AA	AA3	Core	AA3_Core	Oligodendrocyte	88	0.023466666666666667	3750	cell_composition
+AA	AA3	Edge	AA3_Edge	Oligodendrocyte	48	0.022099447513812154	2172	cell_composition
+GBM	GBM1	Core	GBM1_Core	Oligodendrocyte	0	0	7056	cell_composition
+GBM	GBM1	Edge	GBM1_Edge	Oligodendrocyte	0	0	4359	cell_composition
+GBM	GBM10	Core	GBM10_Core	Oligodendrocyte	0	0	12097	cell_composition
+GBM	GBM10	Edge	GBM10_Edge	Oligodendrocyte	96	0.049740932642487044	1930	cell_composition
+GBM	GBM2	Core	GBM2_Core	Oligodendrocyte	15	0.0031486146095717885	4764	cell_composition
+GBM	GBM3	Core	GBM3_Core	Oligodendrocyte	4	0.00072568940493468795	5512	cell_composition
+GBM	GBM3	Edge	GBM3_Edge	Oligodendrocyte	0	0	4235	cell_composition
+GBM	GBM4	Core	GBM4_Core	Oligodendrocyte	1	0.0027548209366391185	363	cell_composition
+GBM	GBM4	Edge	GBM4_Edge	Oligodendrocyte	698	0.14394720560940399	4849	cell_composition
+GBM	GBM5	Core	GBM5_Core	Oligodendrocyte	2	0.00024703557312252963	8096	cell_composition
+GBM	GBM5	Edge	GBM5_Edge	Oligodendrocyte	219	0.049942987457240594	4385	cell_composition
+GBM	GBM6	Core	GBM6_Core	Oligodendrocyte	0	0	1616	cell_composition
+GBM	GBM6	Edge	GBM6_Edge	Oligodendrocyte	16	0.0082987551867219917	1928	cell_composition
+GBM	GBM7	Core	GBM7_Core	Oligodendrocyte	160	0.022102500345351567	7239	cell_composition
+GBM	GBM7	Edge	GBM7_Edge	Oligodendrocyte	251	0.062344759066070544	4026	cell_composition
+GBM	GBM9	Core	GBM9_Core	Oligodendrocyte	0	0	4191	cell_composition
+GBM	GBM9	Edge	GBM9_Edge	Oligodendrocyte	69	0.013636363636363636	5060	cell_composition
+Oligo	AA4	Core	AA4_Core	Oligodendrocyte	1	0.0001288825879623663	7759	cell_composition
+Oligo	AA4	Edge	AA4_Edge	Oligodendrocyte	9	0.0023603461841070024	3813	cell_composition
+Oligo	Oligo1	Core	Oligo1_Core	Oligodendrocyte	92	0.022035928143712576	4175	cell_composition
+Oligo	Oligo1	Edge	Oligo1_Edge	Oligodendrocyte	751	0.23229198886483143	3233	cell_composition
+Oligo	Oligo2	Core	Oligo2_Core	Oligodendrocyte	407	0.095405532114392871	4266	cell_composition
+Oligo	Oligo2	Edge	Oligo2_Edge	Oligodendrocyte	431	0.11142709410548086	3868	cell_composition
+Oligo	Oligo3	Core	Oligo3_Core	Oligodendrocyte	2	0.00033613445378151261	5950	cell_composition
+Oligo	Oligo3	Edge	Oligo3_Edge	Oligodendrocyte	510	0.097551644988523339	5228	cell_composition
+Oligo	Oligo4	Core	Oligo4_Core	Oligodendrocyte	249	0.12788906009244994	1947	cell_composition
+Oligo	Oligo4	Edge	Oligo4_Edge	Oligodendrocyte	420	0.095367847411444148	4404	cell_composition
+Oligo	Oligo5	Core	Oligo5_Core	Oligodendrocyte	311	0.11055812300035549	2813	cell_composition
+Oligo	Oligo5	Edge	Oligo5_Edge	Oligodendrocyte	100	0.042607584149978693	2347	cell_composition
+AA	AA1	Core	AA1_Core	OPC (non-malignant)	0	0	3710	cell_composition
+AA	AA1	Edge	AA1_Edge	OPC (non-malignant)	0	0	2638	cell_composition
+AA	AA2	Core	AA2_Core	OPC (non-malignant)	0	0	1067	cell_composition
+AA	AA2	Edge	AA2_Edge	OPC (non-malignant)	0	0	791	cell_composition
+AA	AA3	Core	AA3_Core	OPC (non-malignant)	0	0	3750	cell_composition
+AA	AA3	Edge	AA3_Edge	OPC (non-malignant)	0	0	2172	cell_composition
+GBM	GBM1	Core	GBM1_Core	OPC (non-malignant)	0	0	7056	cell_composition
+GBM	GBM1	Edge	GBM1_Edge	OPC (non-malignant)	0	0	4359	cell_composition
+GBM	GBM10	Core	GBM10_Core	OPC (non-malignant)	0	0	12097	cell_composition
+GBM	GBM10	Edge	GBM10_Edge	OPC (non-malignant)	65	0.03367875647668394	1930	cell_composition
+GBM	GBM2	Core	GBM2_Core	OPC (non-malignant)	0	0	4764	cell_composition
+GBM	GBM3	Core	GBM3_Core	OPC (non-malignant)	0	0	5512	cell_composition
+GBM	GBM3	Edge	GBM3_Edge	OPC (non-malignant)	0	0	4235	cell_composition
+GBM	GBM4	Core	GBM4_Core	OPC (non-malignant)	0	0	363	cell_composition
+GBM	GBM4	Edge	GBM4_Edge	OPC (non-malignant)	0	0	4849	cell_composition
+GBM	GBM5	Core	GBM5_Core	OPC (non-malignant)	0	0	8096	cell_composition
+GBM	GBM5	Edge	GBM5_Edge	OPC (non-malignant)	8	0.0018244013683010262	4385	cell_composition
+GBM	GBM6	Core	GBM6_Core	OPC (non-malignant)	0	0	1616	cell_composition
+GBM	GBM6	Edge	GBM6_Edge	OPC (non-malignant)	4	0.0020746887966804979	1928	cell_composition
+GBM	GBM7	Core	GBM7_Core	OPC (non-malignant)	0	0	7239	cell_composition
+GBM	GBM7	Edge	GBM7_Edge	OPC (non-malignant)	1	0.00024838549428713363	4026	cell_composition
+GBM	GBM9	Core	GBM9_Core	OPC (non-malignant)	0	0	4191	cell_composition
+GBM	GBM9	Edge	GBM9_Edge	OPC (non-malignant)	0	0	5060	cell_composition
+Oligo	AA4	Core	AA4_Core	OPC (non-malignant)	0	0	7759	cell_composition
+Oligo	AA4	Edge	AA4_Edge	OPC (non-malignant)	0	0	3813	cell_composition
+Oligo	Oligo1	Core	Oligo1_Core	OPC (non-malignant)	0	0	4175	cell_composition
+Oligo	Oligo1	Edge	Oligo1_Edge	OPC (non-malignant)	0	0	3233	cell_composition
+Oligo	Oligo2	Core	Oligo2_Core	OPC (non-malignant)	0	0	4266	cell_composition
+Oligo	Oligo2	Edge	Oligo2_Edge	OPC (non-malignant)	0	0	3868	cell_composition
+Oligo	Oligo3	Core	Oligo3_Core	OPC (non-malignant)	0	0	5950	cell_composition
+Oligo	Oligo3	Edge	Oligo3_Edge	OPC (non-malignant)	0	0	5228	cell_composition
+Oligo	Oligo4	Core	Oligo4_Core	OPC (non-malignant)	0	0	1947	cell_composition
+Oligo	Oligo4	Edge	Oligo4_Edge	OPC (non-malignant)	0	0	4404	cell_composition
+Oligo	Oligo5	Core	Oligo5_Core	OPC (non-malignant)	0	0	2813	cell_composition
+Oligo	Oligo5	Edge	Oligo5_Edge	OPC (non-malignant)	0	0	2347	cell_composition
+AA	AA1	Core	AA1_Core	Astrocyte-lineage	3	0.00080862533692722374	3710	cell_composition
+AA	AA1	Edge	AA1_Edge	Astrocyte-lineage	96	0.036391205458680818	2638	cell_composition
+AA	AA2	Core	AA2_Core	Astrocyte-lineage	1	0.0009372071227741331	1067	cell_composition
+AA	AA2	Edge	AA2_Edge	Astrocyte-lineage	25	0.031605562579013903	791	cell_composition
+AA	AA3	Core	AA3_Core	Astrocyte-lineage	309	0.082400000000000001	3750	cell_composition
+AA	AA3	Edge	AA3_Edge	Astrocyte-lineage	310	0.1427255985267035	2172	cell_composition
+GBM	GBM1	Core	GBM1_Core	Astrocyte-lineage	0	0	7056	cell_composition
+GBM	GBM1	Edge	GBM1_Edge	Astrocyte-lineage	0	0	4359	cell_composition
+GBM	GBM10	Core	GBM10_Core	Astrocyte-lineage	0	0	12097	cell_composition
+GBM	GBM10	Edge	GBM10_Edge	Astrocyte-lineage	210	0.10880829015544041	1930	cell_composition
+GBM	GBM2	Core	GBM2_Core	Astrocyte-lineage	0	0	4764	cell_composition
+GBM	GBM3	Core	GBM3_Core	Astrocyte-lineage	0	0	5512	cell_composition
+GBM	GBM3	Edge	GBM3_Edge	Astrocyte-lineage	0	0	4235	cell_composition
+GBM	GBM4	Core	GBM4_Core	Astrocyte-lineage	0	0	363	cell_composition
+GBM	GBM4	Edge	GBM4_Edge	Astrocyte-lineage	0	0	4849	cell_composition
+GBM	GBM5	Core	GBM5_Core	Astrocyte-lineage	0	0	8096	cell_composition
+GBM	GBM5	Edge	GBM5_Edge	Astrocyte-lineage	1	0.00022805017103762827	4385	cell_composition
+GBM	GBM6	Core	GBM6_Core	Astrocyte-lineage	0	0	1616	cell_composition
+GBM	GBM6	Edge	GBM6_Edge	Astrocyte-lineage	21	0.010892116182572614	1928	cell_composition
+GBM	GBM7	Core	GBM7_Core	Astrocyte-lineage	0	0	7239	cell_composition
+GBM	GBM7	Edge	GBM7_Edge	Astrocyte-lineage	0	0	4026	cell_composition
+GBM	GBM9	Core	GBM9_Core	Astrocyte-lineage	0	0	4191	cell_composition
+GBM	GBM9	Edge	GBM9_Edge	Astrocyte-lineage	0	0	5060	cell_composition
+Oligo	AA4	Core	AA4_Core	Astrocyte-lineage	39	0.0050264209305322851	7759	cell_composition
+Oligo	AA4	Edge	AA4_Edge	Astrocyte-lineage	133	0.034880671387359036	3813	cell_composition
+Oligo	Oligo1	Core	Oligo1_Core	Astrocyte-lineage	87	0.020838323353293414	4175	cell_composition
+Oligo	Oligo1	Edge	Oligo1_Edge	Astrocyte-lineage	88	0.027219300958861738	3233	cell_composition
+Oligo	Oligo2	Core	Oligo2_Core	Astrocyte-lineage	440	0.10314111579934365	4266	cell_composition
+Oligo	Oligo2	Edge	Oligo2_Edge	Astrocyte-lineage	206	0.053257497414684593	3868	cell_composition
+Oligo	Oligo3	Core	Oligo3_Core	Astrocyte-lineage	20	0.0033613445378151263	5950	cell_composition
+Oligo	Oligo3	Edge	Oligo3_Edge	Astrocyte-lineage	1665	0.31847742922723793	5228	cell_composition
+Oligo	Oligo4	Core	Oligo4_Core	Astrocyte-lineage	1223	0.62814586543400097	1947	cell_composition
+Oligo	Oligo4	Edge	Oligo4_Edge	Astrocyte-lineage	2308	0.52406902815622158	4404	cell_composition
+Oligo	Oligo5	Core	Oligo5_Core	Astrocyte-lineage	63	0.022396018485602558	2813	cell_composition
+Oligo	Oligo5	Edge	Oligo5_Edge	Astrocyte-lineage	57	0.024286322965487855	2347	cell_composition
+AA	AA1	Core	AA1_Core	Neuron	1	0.00026954177897574127	3710	cell_composition
+AA	AA1	Edge	AA1_Edge	Neuron	193	0.073161485974222895	2638	cell_composition
+AA	AA2	Core	AA2_Core	Neuron	0	0	1067	cell_composition
+AA	AA2	Edge	AA2_Edge	Neuron	1	0.0012642225031605564	791	cell_composition
+AA	AA3	Core	AA3_Core	Neuron	155	0.041333333333333333	3750	cell_composition
+AA	AA3	Edge	AA3_Edge	Neuron	979	0.45073664825046039	2172	cell_composition
+GBM	GBM1	Core	GBM1_Core	Neuron	1	0.0001417233560090703	7056	cell_composition
+GBM	GBM1	Edge	GBM1_Edge	Neuron	43	0.009864647855012617	4359	cell_composition
+GBM	GBM10	Core	GBM10_Core	Neuron	0	0	12097	cell_composition
+GBM	GBM10	Edge	GBM10_Edge	Neuron	1004	0.52020725388601041	1930	cell_composition
+GBM	GBM2	Core	GBM2_Core	Neuron	0	0	4764	cell_composition
+GBM	GBM3	Core	GBM3_Core	Neuron	0	0	5512	cell_composition
+GBM	GBM3	Edge	GBM3_Edge	Neuron	0	0	4235	cell_composition
+GBM	GBM4	Core	GBM4_Core	Neuron	0	0	363	cell_composition
+GBM	GBM4	Edge	GBM4_Edge	Neuron	4	0.00082491235306248714	4849	cell_composition
+GBM	GBM5	Core	GBM5_Core	Neuron	0	0	8096	cell_composition
+GBM	GBM5	Edge	GBM5_Edge	Neuron	58	0.013226909920182441	4385	cell_composition
+GBM	GBM6	Core	GBM6_Core	Neuron	1	0.00061881188118811882	1616	cell_composition
+GBM	GBM6	Edge	GBM6_Edge	Neuron	227	0.11773858921161826	1928	cell_composition
+GBM	GBM7	Core	GBM7_Core	Neuron	0	0	7239	cell_composition
+GBM	GBM7	Edge	GBM7_Edge	Neuron	20	0.0049677098857426726	4026	cell_composition
+GBM	GBM9	Core	GBM9_Core	Neuron	0	0	4191	cell_composition
+GBM	GBM9	Edge	GBM9_Edge	Neuron	1	0.00019762845849802371	5060	cell_composition
+Oligo	AA4	Core	AA4_Core	Neuron	10	0.0012888258796236629	7759	cell_composition
+Oligo	AA4	Edge	AA4_Edge	Neuron	185	0.048518227117755046	3813	cell_composition
+Oligo	Oligo1	Core	Oligo1_Core	Neuron	5	0.0011976047904191617	4175	cell_composition
+Oligo	Oligo1	Edge	Oligo1_Edge	Neuron	331	0.10238168883390041	3233	cell_composition
+Oligo	Oligo2	Core	Oligo2_Core	Neuron	217	0.050867323019221755	4266	cell_composition
+Oligo	Oligo2	Edge	Oligo2_Edge	Neuron	11	0.0028438469493278179	3868	cell_composition
+Oligo	Oligo3	Core	Oligo3_Core	Neuron	11	0.0018487394957983194	5950	cell_composition
+Oligo	Oligo3	Edge	Oligo3_Edge	Neuron	41	0.0078423871461361892	5228	cell_composition
+Oligo	Oligo4	Core	Oligo4_Core	Neuron	1	0.00051361068310220854	1947	cell_composition
+Oligo	Oligo4	Edge	Oligo4_Edge	Neuron	61	0.013851044504995459	4404	cell_composition
+Oligo	Oligo5	Core	Oligo5_Core	Neuron	27	0.0095982936366868117	2813	cell_composition
+Oligo	Oligo5	Edge	Oligo5_Edge	Neuron	68	0.028973157221985513	2347	cell_composition
+AA	AA1	Core	AA1_Core	Vascular	185	0.049865229110512131	3710	cell_composition
+AA	AA1	Edge	AA1_Edge	Vascular	92	0.034874905231235785	2638	cell_composition
+AA	AA2	Core	AA2_Core	Vascular	20	0.01874414245548266	1067	cell_composition
+AA	AA2	Edge	AA2_Edge	Vascular	56	0.070796460176991149	791	cell_composition
+AA	AA3	Core	AA3_Core	Vascular	706	0.18826666666666667	3750	cell_composition
+AA	AA3	Edge	AA3_Edge	Vascular	354	0.16298342541436464	2172	cell_composition
+GBM	GBM1	Core	GBM1_Core	Vascular	259	0.036706349206349208	7056	cell_composition
+GBM	GBM1	Edge	GBM1_Edge	Vascular	719	0.16494608855242027	4359	cell_composition
+GBM	GBM10	Core	GBM10_Core	Vascular	465	0.038439282466727287	12097	cell_composition
+GBM	GBM10	Edge	GBM10_Edge	Vascular	223	0.11554404145077721	1930	cell_composition
+GBM	GBM2	Core	GBM2_Core	Vascular	45	0.0094458438287153661	4764	cell_composition
+GBM	GBM3	Core	GBM3_Core	Vascular	428	0.077648766328011612	5512	cell_composition
+GBM	GBM3	Edge	GBM3_Edge	Vascular	387	0.091381345926800472	4235	cell_composition
+GBM	GBM4	Core	GBM4_Core	Vascular	14	0.038567493112947659	363	cell_composition
+GBM	GBM4	Edge	GBM4_Edge	Vascular	213	0.043926582800577436	4849	cell_composition
+GBM	GBM5	Core	GBM5_Core	Vascular	570	0.070405138339920945	8096	cell_composition
+GBM	GBM5	Edge	GBM5_Edge	Vascular	774	0.17651083238312429	4385	cell_composition
+GBM	GBM6	Core	GBM6_Core	Vascular	16	0.0099009900990099011	1616	cell_composition
+GBM	GBM6	Edge	GBM6_Edge	Vascular	348	0.18049792531120332	1928	cell_composition
+GBM	GBM7	Core	GBM7_Core	Vascular	506	0.069899157342174334	7239	cell_composition
+GBM	GBM7	Edge	GBM7_Edge	Vascular	686	0.17039244908097367	4026	cell_composition
+GBM	GBM9	Core	GBM9_Core	Vascular	1113	0.26556907659269863	4191	cell_composition
+GBM	GBM9	Edge	GBM9_Edge	Vascular	224	0.044268774703557313	5060	cell_composition
+Oligo	AA4	Core	AA4_Core	Vascular	242	0.03118958628689264	7759	cell_composition
+Oligo	AA4	Edge	AA4_Edge	Vascular	252	0.066089693154996063	3813	cell_composition
+Oligo	Oligo1	Core	Oligo1_Core	Vascular	161	0.038562874251497008	4175	cell_composition
+Oligo	Oligo1	Edge	Oligo1_Edge	Vascular	126	0.038973090009279308	3233	cell_composition
+Oligo	Oligo2	Core	Oligo2_Core	Vascular	168	0.039381153305203941	4266	cell_composition
+Oligo	Oligo2	Edge	Oligo2_Edge	Vascular	160	0.041365046535677352	3868	cell_composition
+Oligo	Oligo3	Core	Oligo3_Core	Vascular	242	0.040672268907563022	5950	cell_composition
+Oligo	Oligo3	Edge	Oligo3_Edge	Vascular	340	0.065034429992348888	5228	cell_composition
+Oligo	Oligo4	Core	Oligo4_Core	Vascular	96	0.04930662557781202	1947	cell_composition
+Oligo	Oligo4	Edge	Oligo4_Edge	Vascular	246	0.055858310626702996	4404	cell_composition
+Oligo	Oligo5	Core	Oligo5_Core	Vascular	92	0.032705296836118024	2813	cell_composition
+Oligo	Oligo5	Edge	Oligo5_Edge	Vascular	61	0.025990626331487004	2347	cell_composition
+AA	AA1	Core	AA1_Core	Fibroblast/stromal	21	0.0056603773584905656	3710	cell_composition
+AA	AA1	Edge	AA1_Edge	Fibroblast/stromal	55	0.020849128127369221	2638	cell_composition
+AA	AA2	Core	AA2_Core	Fibroblast/stromal	0	0	1067	cell_composition
+AA	AA2	Edge	AA2_Edge	Fibroblast/stromal	0	0	791	cell_composition
+AA	AA3	Core	AA3_Core	Fibroblast/stromal	114	0.0304	3750	cell_composition
+AA	AA3	Edge	AA3_Edge	Fibroblast/stromal	1	0.00046040515653775324	2172	cell_composition
+GBM	GBM1	Core	GBM1_Core	Fibroblast/stromal	1	0.0001417233560090703	7056	cell_composition
+GBM	GBM1	Edge	GBM1_Edge	Fibroblast/stromal	57	0.01307639366827254	4359	cell_composition
+GBM	GBM10	Core	GBM10_Core	Fibroblast/stromal	0	0	12097	cell_composition
+GBM	GBM10	Edge	GBM10_Edge	Fibroblast/stromal	6	0.0031088082901554403	1930	cell_composition
+GBM	GBM2	Core	GBM2_Core	Fibroblast/stromal	629	0.13203190596137698	4764	cell_composition
+GBM	GBM3	Core	GBM3_Core	Fibroblast/stromal	0	0	5512	cell_composition
+GBM	GBM3	Edge	GBM3_Edge	Fibroblast/stromal	0	0	4235	cell_composition
+GBM	GBM4	Core	GBM4_Core	Fibroblast/stromal	1	0.0027548209366391185	363	cell_composition
+GBM	GBM4	Edge	GBM4_Edge	Fibroblast/stromal	0	0	4849	cell_composition
+GBM	GBM5	Core	GBM5_Core	Fibroblast/stromal	0	0	8096	cell_composition
+GBM	GBM5	Edge	GBM5_Edge	Fibroblast/stromal	0	0	4385	cell_composition
+GBM	GBM6	Core	GBM6_Core	Fibroblast/stromal	114	0.070544554455445538	1616	cell_composition
+GBM	GBM6	Edge	GBM6_Edge	Fibroblast/stromal	0	0	1928	cell_composition
+GBM	GBM7	Core	GBM7_Core	Fibroblast/stromal	13	0.0017958281530598148	7239	cell_composition
+GBM	GBM7	Edge	GBM7_Edge	Fibroblast/stromal	10	0.0024838549428713363	4026	cell_composition
+GBM	GBM9	Core	GBM9_Core	Fibroblast/stromal	244	0.058219995227869241	4191	cell_composition
+GBM	GBM9	Edge	GBM9_Edge	Fibroblast/stromal	0	0	5060	cell_composition
+Oligo	AA4	Core	AA4_Core	Fibroblast/stromal	22	0.0028354169351720582	7759	cell_composition
+Oligo	AA4	Edge	AA4_Edge	Fibroblast/stromal	65	0.017046944662995018	3813	cell_composition
+Oligo	Oligo1	Core	Oligo1_Core	Fibroblast/stromal	5	0.0011976047904191617	4175	cell_composition
+Oligo	Oligo1	Edge	Oligo1_Edge	Fibroblast/stromal	7	0.0021651716671821837	3233	cell_composition
+Oligo	Oligo2	Core	Oligo2_Core	Fibroblast/stromal	25	0.0058602906704172527	4266	cell_composition
+Oligo	Oligo2	Edge	Oligo2_Edge	Fibroblast/stromal	20	0.005170630816959669	3868	cell_composition
+Oligo	Oligo3	Core	Oligo3_Core	Fibroblast/stromal	31	0.0052100840336134456	5950	cell_composition
+Oligo	Oligo3	Edge	Oligo3_Edge	Fibroblast/stromal	123	0.023527161438408568	5228	cell_composition
+Oligo	Oligo4	Core	Oligo4_Core	Fibroblast/stromal	11	0.0056497175141242938	1947	cell_composition
+Oligo	Oligo4	Edge	Oligo4_Edge	Fibroblast/stromal	126	0.028610354223433242	4404	cell_composition
+Oligo	Oligo5	Core	Oligo5_Core	Fibroblast/stromal	8	0.0028439388553146107	2813	cell_composition
+Oligo	Oligo5	Edge	Oligo5_Edge	Fibroblast/stromal	8	0.0034086067319982955	2347	cell_composition
+AA	AA1	Core	AA1_Core	MES-like	1173	0.43834080717488788	2676	malignant_states
+AA	AA1	Edge	AA1_Edge	MES-like	1292	0.75116279069767444	1720	malignant_states
+AA	AA2	Core	AA2_Core	MES-like	13	0.12871287128712872	101	malignant_states
+AA	AA2	Edge	AA2_Edge	MES-like	10	0.076923076923076927	130	malignant_states
+AA	AA3	Core	AA3_Core	MES-like	300	0.26619343389529726	1127	malignant_states
+AA	AA3	Edge	AA3_Edge	MES-like	5	0.018518518518518517	270	malignant_states
+GBM	GBM1	Core	GBM1_Core	MES-like	2484	0.38203629652414639	6502	malignant_states
+GBM	GBM1	Edge	GBM1_Edge	MES-like	32	0.011695906432748537	2736	malignant_states
+GBM	GBM10	Core	GBM10_Core	MES-like	3356	0.30001787949222242	11186	malignant_states
+GBM	GBM10	Edge	GBM10_Edge	MES-like	1	0.013157894736842105	76	malignant_states
+GBM	GBM2	Core	GBM2_Core	MES-like	2983	0.98676811114786633	3023	malignant_states
+GBM	GBM3	Core	GBM3_Core	MES-like	1	0.00021668472372697725	4615	malignant_states
+GBM	GBM3	Edge	GBM3_Edge	MES-like	2	0.00059559261465157837	3358	malignant_states
+GBM	GBM4	Core	GBM4_Core	MES-like	254	0.86101694915254234	295	malignant_states
+GBM	GBM4	Edge	GBM4_Edge	MES-like	9	0.0027247956403269754	3303	malignant_states
+GBM	GBM5	Core	GBM5_Core	MES-like	15	0.0020180277142472758	7433	malignant_states
+GBM	GBM5	Edge	GBM5_Edge	MES-like	12	0.0044247787610619468	2712	malignant_states
+GBM	GBM6	Core	GBM6_Core	MES-like	1070	0.98799630655586335	1083	malignant_states
+GBM	GBM6	Edge	GBM6_Edge	MES-like	5	0.0044722719141323791	1118	malignant_states
+GBM	GBM7	Core	GBM7_Core	MES-like	1431	0.28557174216723208	5011	malignant_states
+GBM	GBM7	Edge	GBM7_Edge	MES-like	101	0.04605563155494756	2193	malignant_states
+GBM	GBM9	Core	GBM9_Core	MES-like	638	0.25684380032206117	2484	malignant_states
+GBM	GBM9	Edge	GBM9_Edge	MES-like	54	0.014036911879386535	3847	malignant_states
+Oligo	AA4	Core	AA4_Core	MES-like	38	0.0052442727021805137	7246	malignant_states
+Oligo	AA4	Edge	AA4_Edge	MES-like	143	0.049344375431331952	2898	malignant_states
+Oligo	Oligo1	Core	Oligo1_Core	MES-like	101	0.028016643550624134	3605	malignant_states
+Oligo	Oligo1	Edge	Oligo1_Edge	MES-like	185	0.10059815116911365	1839	malignant_states
+Oligo	Oligo2	Core	Oligo2_Core	MES-like	1431	0.56561264822134383	2530	malignant_states
+Oligo	Oligo2	Edge	Oligo2_Edge	MES-like	2056	0.714136853073984	2879	malignant_states
+Oligo	Oligo3	Core	Oligo3_Core	MES-like	13	0.0023360287511230908	5565	malignant_states
+Oligo	Oligo3	Edge	Oligo3_Edge	MES-like	278	0.13051643192488263	2130	malignant_states
+Oligo	Oligo4	Core	Oligo4_Core	MES-like	10	0.18518518518518517	54	malignant_states
+Oligo	Oligo4	Edge	Oligo4_Edge	MES-like	52	0.14814814814814814	351	malignant_states
+Oligo	Oligo5	Core	Oligo5_Core	MES-like	1337	0.62505843852267418	2139	malignant_states
+Oligo	Oligo5	Edge	Oligo5_Edge	MES-like	380	0.1941747572815534	1957	malignant_states
+AA	AA1	Core	AA1_Core	AC-like	1038	0.38789237668161436	2676	malignant_states
+AA	AA1	Edge	AA1_Edge	AC-like	107	0.062209302325581396	1720	malignant_states
+AA	AA2	Core	AA2_Core	AC-like	51	0.50495049504950495	101	malignant_states
+AA	AA2	Edge	AA2_Edge	AC-like	58	0.44615384615384618	130	malignant_states
+AA	AA3	Core	AA3_Core	AC-like	382	0.33895297249334516	1127	malignant_states
+AA	AA3	Edge	AA3_Edge	AC-like	163	0.60370370370370374	270	malignant_states
+GBM	GBM1	Core	GBM1_Core	AC-like	117	0.017994463242079359	6502	malignant_states
+GBM	GBM1	Edge	GBM1_Edge	AC-like	729	0.26644736842105265	2736	malignant_states
+GBM	GBM10	Core	GBM10_Core	AC-like	223	0.019935633827999285	11186	malignant_states
+GBM	GBM10	Edge	GBM10_Edge	AC-like	20	0.26315789473684209	76	malignant_states
+GBM	GBM2	Core	GBM2_Core	AC-like	3	0.00099239166391002311	3023	malignant_states
+GBM	GBM3	Core	GBM3_Core	AC-like	4560	0.98808234019501628	4615	malignant_states
+GBM	GBM3	Edge	GBM3_Edge	AC-like	3346	0.99642644431209049	3358	malignant_states
+GBM	GBM4	Core	GBM4_Core	AC-like	20	0.067796610169491525	295	malignant_states
+GBM	GBM4	Edge	GBM4_Edge	AC-like	123	0.037238873751135333	3303	malignant_states
+GBM	GBM5	Core	GBM5_Core	AC-like	6947	0.93461590205838829	7433	malignant_states
+GBM	GBM5	Edge	GBM5_Edge	AC-like	527	0.19432153392330384	2712	malignant_states
+GBM	GBM6	Core	GBM6_Core	AC-like	4	0.0036934441366574329	1083	malignant_states
+GBM	GBM6	Edge	GBM6_Edge	AC-like	801	0.71645796064400713	1118	malignant_states
+GBM	GBM7	Core	GBM7_Core	AC-like	3397	0.67790860107762918	5011	malignant_states
+GBM	GBM7	Edge	GBM7_Edge	AC-like	1824	0.83173734610123118	2193	malignant_states
+GBM	GBM9	Core	GBM9_Core	AC-like	1005	0.40458937198067635	2484	malignant_states
+GBM	GBM9	Edge	GBM9_Edge	AC-like	47	0.01221731219131791	3847	malignant_states
+Oligo	AA4	Core	AA4_Core	AC-like	659	0.090946729229919962	7246	malignant_states
+Oligo	AA4	Edge	AA4_Edge	AC-like	1976	0.68184955141476877	2898	malignant_states
+Oligo	Oligo1	Core	Oligo1_Core	AC-like	2239	0.62108183079056867	3605	malignant_states
+Oligo	Oligo1	Edge	Oligo1_Edge	AC-like	1154	0.62751495377922784	1839	malignant_states
+Oligo	Oligo2	Core	Oligo2_Core	AC-like	304	0.12015810276679842	2530	malignant_states
+Oligo	Oligo2	Edge	Oligo2_Edge	AC-like	318	0.11045501910385551	2879	malignant_states
+Oligo	Oligo3	Core	Oligo3_Core	AC-like	28	0.0050314465408805029	5565	malignant_states
+Oligo	Oligo3	Edge	Oligo3_Edge	AC-like	654	0.30704225352112674	2130	malignant_states
+Oligo	Oligo4	Core	Oligo4_Core	AC-like	11	0.20370370370370369	54	malignant_states
+Oligo	Oligo4	Edge	Oligo4_Edge	AC-like	82	0.23361823361823361	351	malignant_states
+Oligo	Oligo5	Core	Oligo5_Core	AC-like	156	0.072931276297335201	2139	malignant_states
+Oligo	Oligo5	Edge	Oligo5_Edge	AC-like	804	0.4108329075114972	1957	malignant_states
+AA	AA1	Core	AA1_Core	OPC-like	348	0.13004484304932734	2676	malignant_states
+AA	AA1	Edge	AA1_Edge	OPC-like	16	0.0093023255813953487	1720	malignant_states
+AA	AA2	Core	AA2_Core	OPC-like	7	0.069306930693069313	101	malignant_states
+AA	AA2	Edge	AA2_Edge	OPC-like	6	0.046153846153846156	130	malignant_states
+AA	AA3	Core	AA3_Core	OPC-like	303	0.26885536823425021	1127	malignant_states
+AA	AA3	Edge	AA3_Edge	OPC-like	26	0.096296296296296297	270	malignant_states
+GBM	GBM1	Core	GBM1_Core	OPC-like	3671	0.56459550907413103	6502	malignant_states
+GBM	GBM1	Edge	GBM1_Edge	OPC-like	1474	0.53874269005847952	2736	malignant_states
+GBM	GBM10	Core	GBM10_Core	OPC-like	4258	0.38065438941534058	11186	malignant_states
+GBM	GBM10	Edge	GBM10_Edge	OPC-like	30	0.39473684210526316	76	malignant_states
+GBM	GBM2	Core	GBM2_Core	OPC-like	1	0.00033079722130334107	3023	malignant_states
+GBM	GBM3	Core	GBM3_Core	OPC-like	17	0.0036836403033586131	4615	malignant_states
+GBM	GBM3	Edge	GBM3_Edge	OPC-like	3	0.00089338892197736745	3358	malignant_states
+GBM	GBM4	Core	GBM4_Core	OPC-like	2	0.0067796610169491523	295	malignant_states
+GBM	GBM4	Edge	GBM4_Edge	OPC-like	1002	0.30336058128973659	3303	malignant_states
+GBM	GBM5	Core	GBM5_Core	OPC-like	369	0.049643481770482979	7433	malignant_states
+GBM	GBM5	Edge	GBM5_Edge	OPC-like	1991	0.73414454277286134	2712	malignant_states
+GBM	GBM6	Core	GBM6_Core	OPC-like	3	0.0027700831024930748	1083	malignant_states
+GBM	GBM6	Edge	GBM6_Edge	OPC-like	274	0.24508050089445438	1118	malignant_states
+GBM	GBM7	Core	GBM7_Core	OPC-like	142	0.028337657154260627	5011	malignant_states
+GBM	GBM7	Edge	GBM7_Edge	OPC-like	53	0.024167806657546739	2193	malignant_states
+GBM	GBM9	Core	GBM9_Core	OPC-like	712	0.28663446054750402	2484	malignant_states
+GBM	GBM9	Edge	GBM9_Edge	OPC-like	132	0.034312451260722639	3847	malignant_states
+Oligo	AA4	Core	AA4_Core	OPC-like	181	0.024979298923544023	7246	malignant_states
+Oligo	AA4	Edge	AA4_Edge	OPC-like	138	0.047619047619047616	2898	malignant_states
+Oligo	Oligo1	Core	Oligo1_Core	OPC-like	944	0.26185852981969487	3605	malignant_states
+Oligo	Oligo1	Edge	Oligo1_Edge	OPC-like	305	0.1658510059815117	1839	malignant_states
+Oligo	Oligo2	Core	Oligo2_Core	OPC-like	336	0.13280632411067195	2530	malignant_states
+Oligo	Oligo2	Edge	Oligo2_Edge	OPC-like	304	0.1055922195206669	2879	malignant_states
+Oligo	Oligo3	Core	Oligo3_Core	OPC-like	995	0.17879604672057503	5565	malignant_states
+Oligo	Oligo3	Edge	Oligo3_Edge	OPC-like	389	0.18262910798122065	2130	malignant_states
+Oligo	Oligo4	Core	Oligo4_Core	OPC-like	20	0.37037037037037035	54	malignant_states
+Oligo	Oligo4	Edge	Oligo4_Edge	OPC-like	193	0.54985754985754987	351	malignant_states
+Oligo	Oligo5	Core	Oligo5_Core	OPC-like	536	0.25058438522674148	2139	malignant_states
+Oligo	Oligo5	Edge	Oligo5_Edge	OPC-like	526	0.26877874297393972	1957	malignant_states
+AA	AA1	Core	AA1_Core	NPC-like	117	0.043721973094170405	2676	malignant_states
+AA	AA1	Edge	AA1_Edge	NPC-like	305	0.17732558139534885	1720	malignant_states
+AA	AA2	Core	AA2_Core	NPC-like	30	0.29702970297029702	101	malignant_states
+AA	AA2	Edge	AA2_Edge	NPC-like	56	0.43076923076923079	130	malignant_states
+AA	AA3	Core	AA3_Core	NPC-like	142	0.12599822537710736	1127	malignant_states
+AA	AA3	Edge	AA3_Edge	NPC-like	76	0.2814814814814815	270	malignant_states
+GBM	GBM1	Core	GBM1_Core	NPC-like	230	0.035373731159643186	6502	malignant_states
+GBM	GBM1	Edge	GBM1_Edge	NPC-like	501	0.18311403508771928	2736	malignant_states
+GBM	GBM10	Core	GBM10_Core	NPC-like	3349	0.29939209726443772	11186	malignant_states
+GBM	GBM10	Edge	GBM10_Edge	NPC-like	25	0.32894736842105265	76	malignant_states
+GBM	GBM2	Core	GBM2_Core	NPC-like	36	0.011908699966920278	3023	malignant_states
+GBM	GBM3	Core	GBM3_Core	NPC-like	37	0.0080173347778981583	4615	malignant_states
+GBM	GBM3	Edge	GBM3_Edge	NPC-like	7	0.0020845741512805242	3358	malignant_states
+GBM	GBM4	Core	GBM4_Core	NPC-like	19	0.064406779661016947	295	malignant_states
+GBM	GBM4	Edge	GBM4_Edge	NPC-like	2169	0.65667574931880113	3303	malignant_states
+GBM	GBM5	Core	GBM5_Core	NPC-like	102	0.013722588456881474	7433	malignant_states
+GBM	GBM5	Edge	GBM5_Edge	NPC-like	182	0.067109144542772864	2712	malignant_states
+GBM	GBM6	Core	GBM6_Core	NPC-like	6	0.0055401662049861496	1083	malignant_states
+GBM	GBM6	Edge	GBM6_Edge	NPC-like	38	0.033989266547406083	1118	malignant_states
+GBM	GBM7	Core	GBM7_Core	NPC-like	41	0.0081819996008780684	5011	malignant_states
+GBM	GBM7	Edge	GBM7_Edge	NPC-like	215	0.098039215686274508	2193	malignant_states
+GBM	GBM9	Core	GBM9_Core	NPC-like	129	0.051932367149758456	2484	malignant_states
+GBM	GBM9	Edge	GBM9_Edge	NPC-like	3614	0.93943332466857288	3847	malignant_states
+Oligo	AA4	Core	AA4_Core	NPC-like	6368	0.87882969914435549	7246	malignant_states
+Oligo	AA4	Edge	AA4_Edge	NPC-like	641	0.22118702553485162	2898	malignant_states
+Oligo	Oligo1	Core	Oligo1_Core	NPC-like	321	0.089042995839112349	3605	malignant_states
+Oligo	Oligo1	Edge	Oligo1_Edge	NPC-like	195	0.10603588907014681	1839	malignant_states
+Oligo	Oligo2	Core	Oligo2_Core	NPC-like	459	0.18142292490118578	2530	malignant_states
+Oligo	Oligo2	Edge	Oligo2_Edge	NPC-like	201	0.069815908301493576	2879	malignant_states
+Oligo	Oligo3	Core	Oligo3_Core	NPC-like	4529	0.81383647798742142	5565	malignant_states
+Oligo	Oligo3	Edge	Oligo3_Edge	NPC-like	809	0.37981220657276993	2130	malignant_states
+Oligo	Oligo4	Core	Oligo4_Core	NPC-like	13	0.24074074074074073	54	malignant_states
+Oligo	Oligo4	Edge	Oligo4_Edge	NPC-like	24	0.068376068376068383	351	malignant_states
+Oligo	Oligo5	Core	Oligo5_Core	NPC-like	110	0.051425899953249185	2139	malignant_states
+Oligo	Oligo5	Edge	Oligo5_Edge	NPC-like	247	0.12621359223300971	1957	malignant_states

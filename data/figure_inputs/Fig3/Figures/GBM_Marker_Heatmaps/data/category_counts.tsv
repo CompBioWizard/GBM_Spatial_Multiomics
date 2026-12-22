@@ -1,0 +1,10 @@
+panel	cohort	category	n_cells	n_patients	library_counts_361
+c	GBM	AC-like	23693	9	5837044.0
+c	GBM	OPC-like	14134	9	2305360.0
+c	GBM	NPC-like	10700	9	1848788.0
+c	GBM	MES-like	12448	9	2320534.0
+c	GBM	Vascular	6990	9	1254672.0
+c	GBM	Immune	9466	9	1854311.0
+d	GBM	Microglia-like	2476	7	452213.0
+d	GBM	Macrophage-like	6374	9	1309409.0
+d	GBM	T-like	616	9	92689.0

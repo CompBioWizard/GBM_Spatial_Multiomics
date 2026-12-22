@@ -1,0 +1,29 @@
+{
+  "written_before_discovery": "2026-10-08T18:06:12.515214",
+  "scope": "GBM frozen v1 only; no MSI, HE, IMC, expression program or Core/Edge labels in feature matrix.",
+  "source": "<PROJECT_ROOT>/gbm/pipeline/annotate/output/v1/gbm_annotated.h5ad",
+  "primary_features": [
+    "tumor",
+    "macrophage",
+    "microglia",
+    "T",
+    "vascular",
+    "stromal",
+    "brain"
+  ],
+  "malignant_states": "Collapsed into tumor during discovery; state composition characterized afterward.",
+  "units": "25 um square lattice at global coordinates; primary radius 50 um. Centers inside the convex hull of all retained/QC cells and within 25 um of any cell.",
+  "primary_eligible": "At least 10 non-QC cells in the disk; QC cells <=20% of all disk cells. QC cells never assigned a lineage. Hull and nearest-cell support are proxies, not a true tissue mask.",
+  "ROI_adequacy": "At least 100 primary-eligible lattice centers and >=50% of basic supported centers (>=10 nonQC neighbors before QC filter) retained, required for discovery/primary regional comparison. Other ROIs projected/described only.",
+  "weights": "Equal total weight per discovery patient and equal weight per eligible ROI within each patient. Equal lattice weights within ROI; not one observation per RNA cell.",
+  "transform": "Square root of lineage fractions (Hellinger geometry), no rare-type z scoring and no pseudocount.",
+  "k_selection": "KMeans k=2..8, 20 initializations. Highest silhouette on a balanced evaluation sample (up to 200 lattice centers/ROI). Candidate clusters must each have >=2% of weighted training mass. Among candidates within 0.02 of best silhouette choose the smallest k. No core/edge/MSI criterion. If none pass mass criterion, report no selected partition.",
+  "cluster_caveat": "KMeans yields compositional partitions; silhouette or stability alone does not establish discrete biological niche types.",
+  "recurrence": "Substantial ROI presence: >=5% of eligible centers and >=20 centers. A recurrent candidate is substantial in >=3 patients; patient-restricted partitions retained and labeled, not erased.",
+  "stability": "Five alternate random seeds; refit leaving each entire patient out. Centroids matched by Hungarian assignment. Held-out label agreement is internal reproducibility, not external validation; coverage and distance also reported.",
+  "sensitivities": "Fixed selected k: radii 30/100 um; equal-center unweighted fitting; raw fractions vs sqrt; merge to original five lineages; remove QC restriction; 20-neighbor minimum; remove centers within 50 um of all-cell convex hull; cell-centered instead of grid. Each version is separately refit and matched by seven-lineage mean composition.",
+  "comparison": "Per-patient paired Edge-Core proportions and grid footprint share; no cells or windows treated as biological replicates. Core/Edge enriched descriptive direction, not unique. Any-region exclusivity only observed-sample language.",
+  "spatial_null": "Shuffle nonQC lineage labels within each ROI, preserving positions, counts, QC distribution and global composition; 20 permutations. Compare local excess concentration against expectation within ROI, rather than use silhouette as a spatial-organization test.",
+  "MSI_readiness": "Report connected components and inscribed support at 50/100 um erosion. Candidate patches area>=0.04 mm2 and inscribed diameter>=200 um; geometry screen only, not a registration acceptance threshold.",
+  "limitations": "Grid centers overlap; footprint covers supported centers, not total tissue area. Missing/low-quality regions are not zero niches. Do not use absent cluster as proof of biological absence. No naming hypoxic/proliferative/invasive without separate evidence."
+}

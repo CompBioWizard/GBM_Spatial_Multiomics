@@ -1,0 +1,477 @@
+metric	level	cohort	region	state	target	n_patients	median_log2r	n_pos	n_neg	consistent	shown	p_wilcoxon	patients	q_bh
+count	a_region	AA	All	AC-like	Astrocyte-lineage	3	0.24471532988407835	3	0	True	True		AA1;AA2;AA3	
+count	a_region	AA	All	AC-like	Fibroblast/stromal	2	-1.5619895842158438	0	2	False	False		AA1;AA3	
+count	a_region	AA	All	AC-like	Macrophage-like	2	-0.502070641835699	1	1	False	False		AA1;AA3	
+count	a_region	AA	All	AC-like	Microglia-like	3	0.02874277539757275	2	1	False	True		AA1;AA2;AA3	
+count	a_region	AA	All	AC-like	Neuron	2	0.15748332712226001	2	0	False	False		AA1;AA3	
+count	a_region	AA	All	AC-like	Oligodendrocyte	3	0.10789427048807117	3	0	True	True		AA1;AA2;AA3	
+count	a_region	AA	All	AC-like	Vascular	3	0.6464611246433699	2	1	False	True		AA1;AA2;AA3	
+count	a_region	AA	All	MES-like	Astrocyte-lineage	3	-0.7328114668771127	0	3	True	True		AA1;AA2;AA3	
+count	a_region	AA	All	MES-like	Fibroblast/stromal	2	2.07738354644015	2	0	False	False		AA1;AA3	
+count	a_region	AA	All	MES-like	Macrophage-like	2	0.9482284174623596	1	1	False	False		AA1;AA3	
+count	a_region	AA	All	MES-like	Microglia-like	3	0.3842998244019738	2	1	False	True		AA1;AA2;AA3	
+count	a_region	AA	All	MES-like	Neuron	2	-1.275163028307778	0	2	False	False		AA1;AA3	
+count	a_region	AA	All	MES-like	Oligodendrocyte	3	-0.05150417992269158	1	2	False	True		AA1;AA2;AA3	
+count	a_region	AA	All	MES-like	Vascular	3	-0.19425906989758612	0	3	True	True		AA1;AA2;AA3	
+count	a_region	AA	All	NPC-like	Astrocyte-lineage	3	0.11605490394047073	2	1	False	True		AA1;AA2;AA3	
+count	a_region	AA	All	NPC-like	Fibroblast/stromal	2	-0.5394297268066528	1	1	False	False		AA1;AA3	
+count	a_region	AA	All	NPC-like	Macrophage-like	2	-0.6855282178300507	0	2	False	False		AA1;AA3	
+count	a_region	AA	All	NPC-like	Microglia-like	3	0.0726151152980592	2	1	False	True		AA1;AA2;AA3	
+count	a_region	AA	All	NPC-like	Neuron	2	0.578428519344404	2	0	False	False		AA1;AA3	
+count	a_region	AA	All	NPC-like	Oligodendrocyte	3	-0.05446036574485405	0	3	True	True		AA1;AA2;AA3	
+count	a_region	AA	All	NPC-like	Vascular	3	-0.14457375212460397	0	3	True	True		AA1;AA2;AA3	
+count	a_region	AA	All	OPC-like	Astrocyte-lineage	2	0.2969999709471479	2	0	False	False		AA1;AA3	
+count	a_region	AA	All	OPC-like	Fibroblast/stromal	2	-1.7050365663055234	0	2	False	False		AA1;AA3	
+count	a_region	AA	All	OPC-like	Macrophage-like	2	-0.26370997787407136	1	1	False	False		AA1;AA3	
+count	a_region	AA	All	OPC-like	Microglia-like	2	0.1325510249435796	1	1	False	False		AA1;AA3	
+count	a_region	AA	All	OPC-like	Neuron	2	-0.08914635685033259	1	1	False	False		AA1;AA3	
+count	a_region	AA	All	OPC-like	Oligodendrocyte	2	-0.002882341923321128	1	1	False	False		AA1;AA3	
+count	a_region	AA	All	OPC-like	Vascular	2	0.47767586371119286	2	0	False	False		AA1;AA3	
+count	a_region	GBM	All	AC-like	Astrocyte-lineage	2	1.9901583642524947	2	0	False	False		GBM10;GBM6	
+count	a_region	GBM	All	AC-like	Fibroblast/stromal	4	0.6320648288181254	2	2	False	True		GBM1;GBM6;GBM7;GBM9	
+count	a_region	GBM	All	AC-like	Macrophage-like	8	-0.11734573984385249	3	5	False	True	1.0	GBM1;GBM10;GBM3;GBM4;GBM5;GBM6;GBM7;GBM9	1.0
+count	a_region	GBM	All	AC-like	Microglia-like	7	0.5538421407918078	4	3	False	True	0.578125	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.7065972222222222
+count	a_region	GBM	All	AC-like	Neuron	5	1.7930422353390079	4	1	True	True	0.4375	GBM1;GBM10;GBM5;GBM6;GBM7	0.5661764705882353
+count	a_region	GBM	All	AC-like	Oligodendrocyte	6	-0.9365968468888585	3	3	False	True	0.4375	GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.5661764705882353
+count	a_region	GBM	All	AC-like	Vascular	8	0.1032761325035752	4	4	False	True	0.640625	GBM1;GBM10;GBM3;GBM4;GBM5;GBM6;GBM7;GBM9	0.7417763157894737
+count	a_region	GBM	All	MES-like	Astrocyte-lineage	2	-1.5586880181716214	0	2	False	False		GBM10;GBM6	
+count	a_region	GBM	All	MES-like	Fibroblast/stromal	5	0.9088128506768484	3	2	False	True	0.3125	GBM1;GBM2;GBM6;GBM7;GBM9	0.45833333333333337
+count	a_region	GBM	All	MES-like	Macrophage-like	8	0.6539044320784887	7	1	True	True	0.078125	GBM1;GBM10;GBM2;GBM4;GBM5;GBM6;GBM7;GBM9	0.28645833333333337
+count	a_region	GBM	All	MES-like	Microglia-like	7	-1.374657391625475	1	6	True	True	0.03125	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.275
+count	a_region	GBM	All	MES-like	Neuron	5	-1.295910836763033	1	4	True	True	0.125	GBM1;GBM10;GBM5;GBM6;GBM7	0.3125
+count	a_region	GBM	All	MES-like	Oligodendrocyte	7	-0.619511692017578	1	6	True	True	0.046875	GBM10;GBM2;GBM4;GBM5;GBM6;GBM7;GBM9	0.275
+count	a_region	GBM	All	MES-like	Vascular	8	-0.5927316245483727	3	5	False	True	0.109375	GBM1;GBM10;GBM2;GBM4;GBM5;GBM6;GBM7;GBM9	0.3125
+count	a_region	GBM	All	NPC-like	Astrocyte-lineage	2	0.1328763241745197	1	1	False	False		GBM10;GBM6	
+count	a_region	GBM	All	NPC-like	Fibroblast/stromal	5	-0.8537864058319292	0	5	True	True	0.0625	GBM1;GBM2;GBM6;GBM7;GBM9	0.275
+count	a_region	GBM	All	NPC-like	Macrophage-like	9	-0.4418161752801964	4	5	False	True	0.25	GBM1;GBM10;GBM2;GBM3;GBM4;GBM5;GBM6;GBM7;GBM9	0.4230769230769231
+count	a_region	GBM	All	NPC-like	Microglia-like	7	0.4151438636052639	5	2	False	True	0.15625	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.3125
+count	a_region	GBM	All	NPC-like	Neuron	5	0.45953608249181743	5	0	True	True	0.0625	GBM1;GBM10;GBM5;GBM6;GBM7	0.275
+count	a_region	GBM	All	NPC-like	Oligodendrocyte	7	0.3902729762184471	5	2	False	True	0.15625	GBM10;GBM2;GBM4;GBM5;GBM6;GBM7;GBM9	0.3125
+count	a_region	GBM	All	NPC-like	Vascular	9	0.06335362609755119	5	4	False	True	0.91015625	GBM1;GBM10;GBM2;GBM3;GBM4;GBM5;GBM6;GBM7;GBM9	0.9903273809523809
+count	a_region	GBM	All	OPC-like	Astrocyte-lineage	2	0.35058451696804344	1	1	False	False		GBM10;GBM6	
+count	a_region	GBM	All	OPC-like	Fibroblast/stromal	4	-0.5632514680679118	2	2	False	True		GBM1;GBM6;GBM7;GBM9	
+count	a_region	GBM	All	OPC-like	Macrophage-like	8	-0.029051382709425116	3	5	False	True	0.9453125	GBM1;GBM10;GBM3;GBM4;GBM5;GBM6;GBM7;GBM9	0.9903273809523809
+count	a_region	GBM	All	OPC-like	Microglia-like	7	0.5253110007888702	6	1	True	True	0.21875	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.4010416666666667
+count	a_region	GBM	All	OPC-like	Neuron	5	0.7852870706962831	5	0	True	True	0.0625	GBM1;GBM10;GBM5;GBM6;GBM7	0.275
+count	a_region	GBM	All	OPC-like	Oligodendrocyte	6	0.2892773332075037	5	1	True	True	0.3125	GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.45833333333333337
+count	a_region	GBM	All	OPC-like	Vascular	8	0.32033114605861146	6	2	False	True	0.1484375	GBM1;GBM10;GBM3;GBM4;GBM5;GBM6;GBM7;GBM9	0.3125
+count	a_region	Oligo	All	AC-like	Astrocyte-lineage	6	0.19140054569812798	4	2	False	True	0.15625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.4772727272727273
+count	a_region	Oligo	All	AC-like	Fibroblast/stromal	6	0.04915405891703679	3	3	False	True	1.0	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	1.0
+count	a_region	Oligo	All	AC-like	Macrophage-like	3	0.36528472936274275	3	0	False	True		AA4;Oligo3;Oligo4	
+count	a_region	Oligo	All	AC-like	Microglia-like	6	0.01094089865926874	3	3	False	True	0.84375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.9642857142857143
+count	a_region	Oligo	All	AC-like	Neuron	6	0.8829522104437626	6	0	True	True	0.03125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.4772727272727273
+count	a_region	Oligo	All	AC-like	Oligodendrocyte	6	-0.06703710225999174	2	4	False	True	1.0	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	1.0
+count	a_region	Oligo	All	AC-like	Vascular	6	-0.12845489672293087	2	4	False	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.65625
+count	a_region	Oligo	All	MES-like	Astrocyte-lineage	6	0.0418115579009843	3	3	False	True	0.5625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.7105263157894737
+count	a_region	Oligo	All	MES-like	Fibroblast/stromal	6	0.06500537888884943	4	2	False	True	0.84375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.9642857142857143
+count	a_region	Oligo	All	MES-like	Macrophage-like	3	0.5010270304896093	2	1	False	True		AA4;Oligo3;Oligo4	
+count	a_region	Oligo	All	MES-like	Microglia-like	6	0.21817643152379307	4	2	False	True	0.5625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.7105263157894737
+count	a_region	Oligo	All	MES-like	Neuron	6	0.7334506896967811	4	2	False	True	0.21875	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.4772727272727273
+count	a_region	Oligo	All	MES-like	Oligodendrocyte	6	0.7460178500733434	5	1	True	True	0.09375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.4772727272727273
+count	a_region	Oligo	All	MES-like	Vascular	6	-0.09307808624225862	2	4	False	True	0.21875	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.4772727272727273
+count	a_region	Oligo	All	NPC-like	Astrocyte-lineage	6	-0.3389232180080015	1	5	True	True	0.09375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.4772727272727273
+count	a_region	Oligo	All	NPC-like	Fibroblast/stromal	6	0.12151988338351014	3	3	False	True	1.0	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	1.0
+count	a_region	Oligo	All	NPC-like	Macrophage-like	3	-0.3607960356058916	0	3	False	True		AA4;Oligo3;Oligo4	
+count	a_region	Oligo	All	NPC-like	Microglia-like	6	-0.2963548793169276	1	5	True	True	0.21875	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.4772727272727273
+count	a_region	Oligo	All	NPC-like	Neuron	6	-0.3208058285276932	3	3	False	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.65625
+count	a_region	Oligo	All	NPC-like	Oligodendrocyte	6	-0.24102919651470475	2	4	False	True	0.3125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.576923076923077
+count	a_region	Oligo	All	NPC-like	Vascular	6	0.19436138734793904	4	2	False	True	0.5625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.7105263157894737
+count	a_region	Oligo	All	OPC-like	Astrocyte-lineage	6	0.1786143565843426	4	2	False	True	0.15625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.4772727272727273
+count	a_region	Oligo	All	OPC-like	Fibroblast/stromal	6	-0.08047312283903649	3	3	False	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.65625
+count	a_region	Oligo	All	OPC-like	Macrophage-like	3	-0.03317255793396742	1	2	False	True		AA4;Oligo3;Oligo4	
+count	a_region	Oligo	All	OPC-like	Microglia-like	6	0.04197293592188299	4	2	False	True	0.21875	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.4772727272727273
+count	a_region	Oligo	All	OPC-like	Neuron	6	-0.29349589258754244	2	4	False	True	0.21875	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.4772727272727273
+count	a_region	Oligo	All	OPC-like	Oligodendrocyte	6	0.1266151627188785	5	1	True	True	0.15625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.4772727272727273
+count	a_region	Oligo	All	OPC-like	Vascular	6	0.029698046857553555	5	1	True	True	0.3125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.576923076923077
+count	b_roi	AA	Core	AC-like	Astrocyte-lineage	1	0.3747307380805131	1	0	False	False		AA3	
+count	b_roi	AA	Core	AC-like	Fibroblast/stromal	2	-0.9227806172514644	0	2	False	False		AA1;AA3	
+count	b_roi	AA	Core	AC-like	Macrophage-like	2	-0.353416297707703	1	1	False	False		AA1;AA3	
+count	b_roi	AA	Core	AC-like	Microglia-like	3	-0.07583512385751243	1	2	False	True		AA1;AA2;AA3	
+count	b_roi	AA	Core	AC-like	Neuron	1	0.482967910100047	1	0	False	False		AA3	
+count	b_roi	AA	Core	AC-like	Oligodendrocyte	3	-0.04863661445056712	1	2	False	True		AA1;AA2;AA3	
+count	b_roi	AA	Core	AC-like	Vascular	3	0.8099821208420306	3	0	True	True		AA1;AA2;AA3	
+count	b_roi	AA	Core	MES-like	Astrocyte-lineage	1	-1.0052316981345304	0	1	False	False		AA3	
+count	b_roi	AA	Core	MES-like	Fibroblast/stromal	2	1.656787697251851	2	0	False	False		AA1;AA3	
+count	b_roi	AA	Core	MES-like	Macrophage-like	2	0.6068454091653469	1	1	False	False		AA1;AA3	
+count	b_roi	AA	Core	MES-like	Microglia-like	2	-0.2610988157229175	1	1	False	False		AA1;AA3	
+count	b_roi	AA	Core	MES-like	Neuron	1	-2.4406243222575377	0	1	False	False		AA3	
+count	b_roi	AA	Core	MES-like	Oligodendrocyte	2	-0.1975624018301096	1	1	False	False		AA1;AA3	
+count	b_roi	AA	Core	MES-like	Vascular	2	-0.6832281303636112	0	2	False	False		AA1;AA3	
+count	b_roi	AA	Core	NPC-like	Astrocyte-lineage	1	0.17633224724995172	1	0	False	False		AA3	
+count	b_roi	AA	Core	NPC-like	Fibroblast/stromal	2	-0.7322891077863034	1	1	False	False		AA1;AA3	
+count	b_roi	AA	Core	NPC-like	Macrophage-like	2	-0.2685573446062231	1	1	False	False		AA1;AA3	
+count	b_roi	AA	Core	NPC-like	Microglia-like	3	0.12321275462105223	2	1	False	True		AA1;AA2;AA3	
+count	b_roi	AA	Core	NPC-like	Neuron	1	0.6384402951107498	1	0	False	False		AA3	
+count	b_roi	AA	Core	NPC-like	Oligodendrocyte	3	0.17488007466959016	3	0	True	True		AA1;AA2;AA3	
+count	b_roi	AA	Core	NPC-like	Vascular	3	0.04448683295463595	2	1	False	True		AA1;AA2;AA3	
+count	b_roi	AA	Core	OPC-like	Astrocyte-lineage	1	0.27220877436694	1	0	False	False		AA3	
+count	b_roi	AA	Core	OPC-like	Fibroblast/stromal	2	-1.3997524441091942	0	2	False	False		AA1;AA3	
+count	b_roi	AA	Core	OPC-like	Macrophage-like	2	-0.4677937738825937	1	1	False	False		AA1;AA3	
+count	b_roi	AA	Core	OPC-like	Microglia-like	2	0.1521919514736726	1	1	False	False		AA1;AA3	
+count	b_roi	AA	Core	OPC-like	Neuron	1	0.4646179707889538	1	0	False	False		AA3	
+count	b_roi	AA	Core	OPC-like	Oligodendrocyte	2	-0.09321430367757233	1	1	False	False		AA1;AA3	
+count	b_roi	AA	Core	OPC-like	Vascular	2	0.294476370288267	2	0	False	False		AA1;AA3	
+count	b_roi	AA	Edge	AC-like	Astrocyte-lineage	3	0.3609814996232949	2	1	False	True		AA1;AA2;AA3	
+count	b_roi	AA	Edge	AC-like	Fibroblast/stromal	1	-1.3930629558593914	0	1	False	False		AA1	
+count	b_roi	AA	Edge	AC-like	Macrophage-like	2	-0.5042101452488721	0	2	False	False		AA1;AA3	
+count	b_roi	AA	Edge	AC-like	Microglia-like	3	0.11929892837234443	2	1	False	True		AA1;AA2;AA3	
+count	b_roi	AA	Edge	AC-like	Neuron	2	0.48025091653630103	1	1	False	False		AA1;AA3	
+count	b_roi	AA	Edge	AC-like	Oligodendrocyte	3	0.11251513935489324	2	1	False	True		AA1;AA2;AA3	
+count	b_roi	AA	Edge	AC-like	Vascular	3	-0.16780423035200007	1	2	False	True		AA1;AA2;AA3	
+count	b_roi	AA	Edge	MES-like	Astrocyte-lineage	1	-0.9057197616702751	0	1	False	False		AA1	
+count	b_roi	AA	Edge	MES-like	Fibroblast/stromal	1	0.5636971232464134	1	0	False	False		AA1	
+count	b_roi	AA	Edge	MES-like	Macrophage-like	1	0.45930857747495335	1	0	False	False		AA1	
+count	b_roi	AA	Edge	MES-like	Microglia-like	1	0.11646399246251934	1	0	False	False		AA1	
+count	b_roi	AA	Edge	MES-like	Neuron	1	-0.8054274734864898	0	1	False	False		AA1	
+count	b_roi	AA	Edge	MES-like	Oligodendrocyte	1	-0.009367088900756158	0	1	False	False		AA1	
+count	b_roi	AA	Edge	MES-like	Vascular	1	-0.281288581480814	0	1	False	False		AA1	
+count	b_roi	AA	Edge	NPC-like	Astrocyte-lineage	3	-0.1671653707918225	1	2	False	True		AA1;AA2;AA3	
+count	b_roi	AA	Edge	NPC-like	Fibroblast/stromal	1	-0.3007111038422856	0	1	False	False		AA1	
+count	b_roi	AA	Edge	NPC-like	Macrophage-like	2	-0.2328637710436864	0	2	False	False		AA1;AA3	
+count	b_roi	AA	Edge	NPC-like	Microglia-like	3	-0.3704910603255819	0	3	True	True		AA1;AA2;AA3	
+count	b_roi	AA	Edge	NPC-like	Neuron	2	0.4869005838206876	2	0	False	False		AA1;AA3	
+count	b_roi	AA	Edge	NPC-like	Oligodendrocyte	3	-0.11762264956480188	1	2	False	True		AA1;AA2;AA3	
+count	b_roi	AA	Edge	NPC-like	Vascular	3	-0.023422836268941257	1	2	False	True		AA1;AA2;AA3	
+count	b_roi	AA	Edge	OPC-like	Astrocyte-lineage	1	0.23490219186376793	1	0	False	False		AA3	
+count	b_roi	AA	Edge	OPC-like	Macrophage-like	1	1.2302976194217943	1	0	False	False		AA3	
+count	b_roi	AA	Edge	OPC-like	Microglia-like	1	-0.1800112783085934	0	1	False	False		AA3	
+count	b_roi	AA	Edge	OPC-like	Neuron	1	-0.0432925789908703	0	1	False	False		AA3	
+count	b_roi	AA	Edge	OPC-like	Oligodendrocyte	1	-0.37164564368325537	0	1	False	False		AA3	
+count	b_roi	AA	Edge	OPC-like	Vascular	1	0.692147028202464	1	0	False	False		AA3	
+count	b_roi	GBM	Core	AC-like	Fibroblast/stromal	2	-0.16958532409100166	0	2	False	False		GBM7;GBM9	
+count	b_roi	GBM	Core	AC-like	Macrophage-like	7	0.00972456395023677	5	2	False	True	0.578125	GBM1;GBM10;GBM3;GBM4;GBM5;GBM7;GBM9	0.98828125
+count	b_roi	GBM	Core	AC-like	Microglia-like	3	0.00974612671109618	2	1	False	True		GBM10;GBM5;GBM9	
+count	b_roi	GBM	Core	AC-like	Oligodendrocyte	1	0.2645927578788658	1	0	False	False		GBM7	
+count	b_roi	GBM	Core	AC-like	Vascular	7	0.05884030705696083	4	3	False	True	0.6875	GBM1;GBM10;GBM3;GBM4;GBM5;GBM7;GBM9	0.98828125
+count	b_roi	GBM	Core	MES-like	Fibroblast/stromal	3	0.6617339441029033	3	0	False	True		GBM2;GBM7;GBM9	
+count	b_roi	GBM	Core	MES-like	Macrophage-like	6	0.27354379030568987	4	2	False	True	0.3125	GBM1;GBM10;GBM2;GBM4;GBM7;GBM9	0.98828125
+count	b_roi	GBM	Core	MES-like	Microglia-like	2	-0.9018976146104053	0	2	False	False		GBM10;GBM9	
+count	b_roi	GBM	Core	MES-like	Oligodendrocyte	2	0.018434081088242738	1	1	False	False		GBM2;GBM7	
+count	b_roi	GBM	Core	MES-like	Vascular	6	-0.12042879289888908	3	3	False	True	0.84375	GBM1;GBM10;GBM2;GBM4;GBM7;GBM9	1.0
+count	b_roi	GBM	Core	NPC-like	Fibroblast/stromal	3	-0.7691161177699123	1	2	False	True		GBM2;GBM7;GBM9	
+count	b_roi	GBM	Core	NPC-like	Macrophage-like	7	0.1724448029050847	4	3	False	True	0.578125	GBM1;GBM10;GBM2;GBM3;GBM5;GBM7;GBM9	0.98828125
+count	b_roi	GBM	Core	NPC-like	Microglia-like	3	0.025075436979234048	2	1	False	True		GBM10;GBM5;GBM9	
+count	b_roi	GBM	Core	NPC-like	Oligodendrocyte	2	-0.4069327463089007	0	2	False	False		GBM2;GBM7	
+count	b_roi	GBM	Core	NPC-like	Vascular	7	0.06382972726834951	4	3	False	True	0.8125	GBM1;GBM10;GBM2;GBM3;GBM5;GBM7;GBM9	1.0
+count	b_roi	GBM	Core	OPC-like	Fibroblast/stromal	2	0.1786432999374809	1	1	False	False		GBM7;GBM9	
+count	b_roi	GBM	Core	OPC-like	Macrophage-like	5	-0.2188589826631095	1	4	True	True	0.4375	GBM1;GBM10;GBM5;GBM7;GBM9	0.98828125
+count	b_roi	GBM	Core	OPC-like	Microglia-like	3	0.5567344494154511	2	1	False	True		GBM10;GBM5;GBM9	
+count	b_roi	GBM	Core	OPC-like	Oligodendrocyte	1	-0.6166584664972233	0	1	False	False		GBM7	
+count	b_roi	GBM	Core	OPC-like	Vascular	5	-0.037644096274099724	2	3	False	True	1.0	GBM1;GBM10;GBM5;GBM7;GBM9	1.0
+count	b_roi	GBM	Edge	AC-like	Astrocyte-lineage	2	0.44137524687934127	2	0	False	False		GBM10;GBM6	
+count	b_roi	GBM	Edge	AC-like	Fibroblast/stromal	2	1.3300677328836286	2	0	False	False		GBM1;GBM7	
+count	b_roi	GBM	Edge	AC-like	Macrophage-like	7	0.42238236251889	6	1	True	True	0.078125	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.8385416666666667
+count	b_roi	GBM	Edge	AC-like	Microglia-like	7	0.05005007028838475	5	2	False	True	0.6875	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.98828125
+count	b_roi	GBM	Edge	AC-like	Neuron	5	0.22693992720059744	3	2	False	True	0.4375	GBM1;GBM10;GBM5;GBM6;GBM7	0.98828125
+count	b_roi	GBM	Edge	AC-like	Oligodendrocyte	6	0.07666387922868793	4	2	False	True	0.5625	GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.98828125
+count	b_roi	GBM	Edge	AC-like	Vascular	7	0.19756056835651237	6	1	True	True	0.296875	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.98828125
+count	b_roi	GBM	Edge	MES-like	Fibroblast/stromal	2	0.45087415217888205	1	1	False	False		GBM1;GBM7	
+count	b_roi	GBM	Edge	MES-like	Macrophage-like	3	0.43911830060847196	3	0	False	True		GBM1;GBM7;GBM9	
+count	b_roi	GBM	Edge	MES-like	Microglia-like	3	-1.0525824618712363	1	2	False	True		GBM1;GBM7;GBM9	
+count	b_roi	GBM	Edge	MES-like	Neuron	2	-1.429051117427813	0	2	False	False		GBM1;GBM7	
+count	b_roi	GBM	Edge	MES-like	Oligodendrocyte	2	-0.64088996140974	0	2	False	False		GBM7;GBM9	
+count	b_roi	GBM	Edge	MES-like	Vascular	3	0.5756664600479955	2	1	False	True		GBM1;GBM7;GBM9	
+count	b_roi	GBM	Edge	NPC-like	Astrocyte-lineage	2	-0.40422197154959927	0	2	False	False		GBM10;GBM6	
+count	b_roi	GBM	Edge	NPC-like	Fibroblast/stromal	2	-1.0494532657620588	0	2	False	False		GBM1;GBM7	
+count	b_roi	GBM	Edge	NPC-like	Macrophage-like	7	-0.20577808782798787	1	6	True	True	0.109375	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.8385416666666667
+count	b_roi	GBM	Edge	NPC-like	Microglia-like	7	-0.026047158209087075	3	4	False	True	0.46875	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.98828125
+count	b_roi	GBM	Edge	NPC-like	Neuron	5	-0.3354264067887768	2	3	False	True	0.3125	GBM1;GBM10;GBM5;GBM6;GBM7	0.98828125
+count	b_roi	GBM	Edge	NPC-like	Oligodendrocyte	6	0.02247859429997028	3	3	False	True	1.0	GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	1.0
+count	b_roi	GBM	Edge	NPC-like	Vascular	7	-0.13742017484736874	2	5	False	True	0.078125	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.8385416666666667
+count	b_roi	GBM	Edge	OPC-like	Astrocyte-lineage	2	-0.15010168964333548	0	2	False	False		GBM10;GBM6	
+count	b_roi	GBM	Edge	OPC-like	Fibroblast/stromal	2	-0.6477083825008664	1	1	False	False		GBM1;GBM7	
+count	b_roi	GBM	Edge	OPC-like	Macrophage-like	7	-0.056733517850256036	2	5	False	True	0.9375	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	1.0
+count	b_roi	GBM	Edge	OPC-like	Microglia-like	7	0.0035380048155040063	4	3	False	True	1.0	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	1.0
+count	b_roi	GBM	Edge	OPC-like	Neuron	5	0.10402958357168328	3	2	False	True	0.625	GBM1;GBM10;GBM5;GBM6;GBM7	0.98828125
+count	b_roi	GBM	Edge	OPC-like	Oligodendrocyte	6	-0.03924720429580373	2	4	False	True	0.84375	GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	1.0
+count	b_roi	GBM	Edge	OPC-like	Vascular	7	0.04269942310677313	5	2	False	True	0.6875	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.98828125
+count	b_roi	Oligo	Core	AC-like	Astrocyte-lineage	5	0.10966652040901025	3	2	False	True	0.3125	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.529891304347826
+count	b_roi	Oligo	Core	AC-like	Fibroblast/stromal	5	-0.2762508782932424	0	5	True	True	0.0625	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.24375000000000002
+count	b_roi	Oligo	Core	AC-like	Microglia-like	5	0.007966971459936823	3	2	False	True	0.8125	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.8893581081081081
+count	b_roi	Oligo	Core	AC-like	Neuron	5	0.10657533167726453	5	0	True	True	0.0625	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.24375000000000002
+count	b_roi	Oligo	Core	AC-like	Oligodendrocyte	3	-0.04308298568006245	1	2	False	True		Oligo1;Oligo2;Oligo5	
+count	b_roi	Oligo	Core	AC-like	Vascular	5	0.05436926670462299	4	1	True	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.6319444444444444
+count	b_roi	Oligo	Core	MES-like	Astrocyte-lineage	4	0.11843785551403349	3	1	False	True		AA4;Oligo1;Oligo2;Oligo5	
+count	b_roi	Oligo	Core	MES-like	Fibroblast/stromal	4	0.44082133365139553	3	1	False	True		AA4;Oligo1;Oligo2;Oligo5	
+count	b_roi	Oligo	Core	MES-like	Microglia-like	4	0.07387549800534826	4	0	False	True		AA4;Oligo1;Oligo2;Oligo5	
+count	b_roi	Oligo	Core	MES-like	Neuron	4	0.16887858774065911	3	1	False	True		AA4;Oligo1;Oligo2;Oligo5	
+count	b_roi	Oligo	Core	MES-like	Oligodendrocyte	3	-0.04377506038201493	1	2	False	True		Oligo1;Oligo2;Oligo5	
+count	b_roi	Oligo	Core	MES-like	Vascular	4	-0.0917260629399129	1	3	False	True		AA4;Oligo1;Oligo2;Oligo5	
+count	b_roi	Oligo	Core	NPC-like	Astrocyte-lineage	5	-0.05138297830044487	1	4	True	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.6319444444444444
+count	b_roi	Oligo	Core	NPC-like	Fibroblast/stromal	5	0.18540546727539176	3	2	False	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.6319444444444444
+count	b_roi	Oligo	Core	NPC-like	Microglia-like	5	-0.02664257972806003	1	4	True	True	0.625	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.76171875
+count	b_roi	Oligo	Core	NPC-like	Neuron	5	-0.08125442502658875	1	4	True	True	0.125	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.3584558823529412
+count	b_roi	Oligo	Core	NPC-like	Oligodendrocyte	3	-0.02592715576629195	1	2	False	True		Oligo1;Oligo2;Oligo5	
+count	b_roi	Oligo	Core	NPC-like	Vascular	5	0.1473298039289661	3	2	False	True	0.625	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.76171875
+count	b_roi	Oligo	Core	OPC-like	Astrocyte-lineage	6	-0.058288921723304965	2	4	False	True	0.5625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.73125
+count	b_roi	Oligo	Core	OPC-like	Fibroblast/stromal	5	-0.19540933075745673	1	4	True	True	0.1875	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.40625
+count	b_roi	Oligo	Core	OPC-like	Microglia-like	6	-0.10038003831385449	2	4	False	True	0.15625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.3584558823529412
+count	b_roi	Oligo	Core	OPC-like	Neuron	5	0.04800786202522505	3	2	False	True	1.0	AA4;Oligo1;Oligo2;Oligo3;Oligo5	1.0
+count	b_roi	Oligo	Core	OPC-like	Oligodendrocyte	4	0.2762492250383005	4	0	False	True		Oligo1;Oligo2;Oligo4;Oligo5	
+count	b_roi	Oligo	Core	OPC-like	Vascular	6	-0.12769689634236325	1	5	True	True	0.0625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.24375000000000002
+count	b_roi	Oligo	Edge	AC-like	Astrocyte-lineage	6	0.09950134083237944	5	1	True	True	0.3125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.529891304347826
+count	b_roi	Oligo	Edge	AC-like	Fibroblast/stromal	6	0.1017654704202009	3	3	False	True	0.84375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.8893581081081081
+count	b_roi	Oligo	Edge	AC-like	Macrophage-like	3	0.16925026319796044	3	0	False	True		AA4;Oligo3;Oligo4	
+count	b_roi	Oligo	Edge	AC-like	Microglia-like	6	-0.006483488460827299	3	3	False	True	1.0	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	1.0
+count	b_roi	Oligo	Edge	AC-like	Neuron	6	0.39116841682146064	6	0	True	True	0.03125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.24375000000000002
+count	b_roi	Oligo	Edge	AC-like	Oligodendrocyte	6	-0.030345371666200605	2	4	False	True	0.84375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.8893581081081081
+count	b_roi	Oligo	Edge	AC-like	Vascular	6	0.035929988261401764	4	2	False	True	0.5625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.73125
+count	b_roi	Oligo	Edge	MES-like	Astrocyte-lineage	6	0.10194474942803097	4	2	False	True	0.3125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.529891304347826
+count	b_roi	Oligo	Edge	MES-like	Fibroblast/stromal	6	-0.3601455306624771	1	5	True	True	0.15625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.3584558823529412
+count	b_roi	Oligo	Edge	MES-like	Macrophage-like	3	0.29590962440515567	2	1	False	True		AA4;Oligo3;Oligo4	
+count	b_roi	Oligo	Edge	MES-like	Microglia-like	6	0.060826177413501326	6	0	True	True	0.03125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.24375000000000002
+count	b_roi	Oligo	Edge	MES-like	Neuron	6	0.14714123521042097	3	3	False	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.6319444444444444
+count	b_roi	Oligo	Edge	MES-like	Oligodendrocyte	6	0.25642373073082636	6	0	True	True	0.03125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.24375000000000002
+count	b_roi	Oligo	Edge	MES-like	Vascular	6	-0.05156657261192844	3	3	False	True	0.5625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.73125
+count	b_roi	Oligo	Edge	NPC-like	Astrocyte-lineage	6	-0.25844495441914933	0	6	True	True	0.03125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.24375000000000002
+count	b_roi	Oligo	Edge	NPC-like	Fibroblast/stromal	6	0.11842933456507763	4	2	False	True	0.21875	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.4265625
+count	b_roi	Oligo	Edge	NPC-like	Macrophage-like	3	-0.15392700777036122	1	2	False	True		AA4;Oligo3;Oligo4	
+count	b_roi	Oligo	Edge	NPC-like	Microglia-like	6	-0.15585759568140775	1	5	True	True	0.09375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.33238636363636365
+count	b_roi	Oligo	Edge	NPC-like	Neuron	6	-0.22324720409897916	2	4	False	True	0.21875	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.4265625
+count	b_roi	Oligo	Edge	NPC-like	Oligodendrocyte	6	-0.11155691919263486	1	5	True	True	0.15625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.3584558823529412
+count	b_roi	Oligo	Edge	NPC-like	Vascular	6	0.06586224912359662	3	3	False	True	0.84375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.8893581081081081
+count	b_roi	Oligo	Edge	OPC-like	Astrocyte-lineage	6	0.17421405915417898	5	1	True	True	0.0625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.24375000000000002
+count	b_roi	Oligo	Edge	OPC-like	Fibroblast/stromal	6	-0.005743773794905906	3	3	False	True	0.84375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.8893581081081081
+count	b_roi	Oligo	Edge	OPC-like	Macrophage-like	3	-0.14652390511792393	0	3	False	True		AA4;Oligo3;Oligo4	
+count	b_roi	Oligo	Edge	OPC-like	Microglia-like	6	0.15102197304129508	4	2	False	True	0.15625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.3584558823529412
+count	b_roi	Oligo	Edge	OPC-like	Neuron	6	-0.19130090438027142	1	5	True	True	0.0625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.24375000000000002
+count	b_roi	Oligo	Edge	OPC-like	Oligodendrocyte	6	0.12831383102647279	5	1	True	True	0.15625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.3584558823529412
+count	b_roi	Oligo	Edge	OPC-like	Vascular	6	0.18498357408323507	5	1	True	True	0.0625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.24375000000000002
+share	a_region	AA	All	AC-like	Astrocyte-lineage	3	0.2733758680814715	3	0	True	True		AA1;AA2;AA3	
+share	a_region	AA	All	AC-like	Fibroblast/stromal	2	-1.6791748906774682	0	2	False	False		AA1;AA3	
+share	a_region	AA	All	AC-like	Macrophage-like	2	-0.5149893298590869	1	1	False	False		AA1;AA3	
+share	a_region	AA	All	AC-like	Microglia-like	3	0.00896145779070241	2	1	False	True		AA1;AA2;AA3	
+share	a_region	AA	All	AC-like	Neuron	2	0.4244805112130535	2	0	False	False		AA1;AA3	
+share	a_region	AA	All	AC-like	Oligodendrocyte	3	-0.003228780367819118	1	2	False	True		AA1;AA2;AA3	
+share	a_region	AA	All	AC-like	Vascular	3	0.7451283815827947	3	0	True	True		AA1;AA2;AA3	
+share	a_region	AA	All	MES-like	Astrocyte-lineage	3	-0.95661531025921	0	3	True	True		AA1;AA2;AA3	
+share	a_region	AA	All	MES-like	Fibroblast/stromal	2	2.2580906949309063	2	0	False	False		AA1;AA3	
+share	a_region	AA	All	MES-like	Macrophage-like	2	1.0018195476601488	1	1	False	False		AA1;AA3	
+share	a_region	AA	All	MES-like	Microglia-like	3	0.22825392279937542	2	1	False	True		AA1;AA2;AA3	
+share	a_region	AA	All	MES-like	Neuron	2	-1.569678364420595	0	2	False	False		AA1;AA3	
+share	a_region	AA	All	MES-like	Oligodendrocyte	3	-0.05185758260776339	1	2	False	True		AA1;AA2;AA3	
+share	a_region	AA	All	MES-like	Vascular	3	-0.4122158530039938	0	3	True	True		AA1;AA2;AA3	
+share	a_region	AA	All	NPC-like	Astrocyte-lineage	3	0.23619375132889633	2	1	False	True		AA1;AA2;AA3	
+share	a_region	AA	All	NPC-like	Fibroblast/stromal	2	-0.6581723725278031	1	1	False	False		AA1;AA3	
+share	a_region	AA	All	NPC-like	Macrophage-like	2	-0.8007802761116991	0	2	False	False		AA1;AA3	
+share	a_region	AA	All	NPC-like	Microglia-like	3	0.03233169800491133	2	1	False	True		AA1;AA2;AA3	
+share	a_region	AA	All	NPC-like	Neuron	2	0.8458682496117419	2	0	False	False		AA1;AA3	
+share	a_region	AA	All	NPC-like	Oligodendrocyte	3	-0.042146393276085124	1	2	False	True		AA1;AA2;AA3	
+share	a_region	AA	All	NPC-like	Vascular	3	-0.26270635607610754	1	2	False	True		AA1;AA2;AA3	
+share	a_region	AA	All	OPC-like	Astrocyte-lineage	2	-0.06986882989346188	1	1	False	False		AA1;AA3	
+share	a_region	AA	All	OPC-like	Fibroblast/stromal	2	-1.9827998669949096	0	2	False	False		AA1;AA3	
+share	a_region	AA	All	OPC-like	Macrophage-like	2	-0.2776508301630248	1	1	False	False		AA1;AA3	
+share	a_region	AA	All	OPC-like	Microglia-like	2	0.15422799833441075	1	1	False	False		AA1;AA3	
+share	a_region	AA	All	OPC-like	Neuron	2	-0.5838949552118007	0	2	False	False		AA1;AA3	
+share	a_region	AA	All	OPC-like	Oligodendrocyte	2	-0.051124059137491934	1	1	False	False		AA1;AA3	
+share	a_region	AA	All	OPC-like	Vascular	2	0.4529011697814307	2	0	False	False		AA1;AA3	
+share	a_region	GBM	All	AC-like	Astrocyte-lineage	2	2.6327672417306984	2	0	False	False		GBM10;GBM6	
+share	a_region	GBM	All	AC-like	Fibroblast/stromal	4	0.750482931018157	3	1	False	True		GBM1;GBM6;GBM7;GBM9	
+share	a_region	GBM	All	AC-like	Macrophage-like	8	-0.006575552211083292	4	4	False	True	1.0	GBM1;GBM10;GBM3;GBM4;GBM5;GBM6;GBM7;GBM9	1.0
+share	a_region	GBM	All	AC-like	Microglia-like	7	0.6613477468240454	4	3	False	True	0.578125	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.6694078947368421
+share	a_region	GBM	All	AC-like	Neuron	5	1.7455320203183298	4	1	True	True	0.4375	GBM1;GBM10;GBM5;GBM6;GBM7	0.5661764705882353
+share	a_region	GBM	All	AC-like	Oligodendrocyte	6	-0.8563209870555314	3	3	False	True	0.4375	GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.5661764705882353
+share	a_region	GBM	All	AC-like	Vascular	8	0.15137038739149217	4	4	False	True	0.546875	GBM1;GBM10;GBM3;GBM4;GBM5;GBM6;GBM7;GBM9	0.6684027777777778
+share	a_region	GBM	All	MES-like	Astrocyte-lineage	2	-2.2613430095809806	0	2	False	False		GBM10;GBM6	
+share	a_region	GBM	All	MES-like	Fibroblast/stromal	5	0.74434888345136	3	2	False	True	0.4375	GBM1;GBM2;GBM6;GBM7;GBM9	0.5661764705882353
+share	a_region	GBM	All	MES-like	Macrophage-like	8	0.6133573103104242	5	3	False	True	0.25	GBM1;GBM10;GBM2;GBM4;GBM5;GBM6;GBM7;GBM9	0.4230769230769231
+share	a_region	GBM	All	MES-like	Microglia-like	7	-1.576589159106785	1	6	True	True	0.046875	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.21484375
+share	a_region	GBM	All	MES-like	Neuron	5	-2.2077746722445437	1	4	True	True	0.125	GBM1;GBM10;GBM5;GBM6;GBM7	0.3055555555555555
+share	a_region	GBM	All	MES-like	Oligodendrocyte	7	-0.7494057656840687	0	7	True	True	0.015625	GBM10;GBM2;GBM4;GBM5;GBM6;GBM7;GBM9	0.21484375
+share	a_region	GBM	All	MES-like	Vascular	8	-0.7653751786988308	2	6	False	True	0.078125	GBM1;GBM10;GBM2;GBM4;GBM5;GBM6;GBM7;GBM9	0.21484375
+share	a_region	GBM	All	NPC-like	Astrocyte-lineage	2	0.17518676390403704	1	1	False	False		GBM10;GBM6	
+share	a_region	GBM	All	NPC-like	Fibroblast/stromal	5	-0.6981718737346897	0	5	True	True	0.0625	GBM1;GBM2;GBM6;GBM7;GBM9	0.21484375
+share	a_region	GBM	All	NPC-like	Macrophage-like	9	-0.04878487563458193	4	5	False	True	0.65234375	GBM1;GBM10;GBM2;GBM3;GBM4;GBM5;GBM6;GBM7;GBM9	0.7175781250000001
+share	a_region	GBM	All	NPC-like	Microglia-like	7	0.39746451188855053	6	1	True	True	0.078125	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.21484375
+share	a_region	GBM	All	NPC-like	Neuron	5	0.6729357277598458	5	0	True	True	0.0625	GBM1;GBM10;GBM5;GBM6;GBM7	0.21484375
+share	a_region	GBM	All	NPC-like	Oligodendrocyte	7	0.31557517206227953	6	1	True	True	0.078125	GBM10;GBM2;GBM4;GBM5;GBM6;GBM7;GBM9	0.21484375
+share	a_region	GBM	All	NPC-like	Vascular	9	0.111403684987872	7	2	False	True	0.203125	GBM1;GBM10;GBM2;GBM3;GBM4;GBM5;GBM6;GBM7;GBM9	0.4010416666666667
+share	a_region	GBM	All	OPC-like	Astrocyte-lineage	2	0.41367679022694037	1	1	False	False		GBM10;GBM6	
+share	a_region	GBM	All	OPC-like	Fibroblast/stromal	4	-0.4981537525984758	2	2	False	True		GBM1;GBM6;GBM7;GBM9	
+share	a_region	GBM	All	OPC-like	Macrophage-like	8	-0.03834514415305934	3	5	False	True	0.7421875	GBM1;GBM10;GBM3;GBM4;GBM5;GBM6;GBM7;GBM9	0.7775297619047619
+share	a_region	GBM	All	OPC-like	Microglia-like	7	0.4194438611600763	6	1	True	True	0.21875	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.4010416666666667
+share	a_region	GBM	All	OPC-like	Neuron	5	0.7668910980424514	5	0	True	True	0.0625	GBM1;GBM10;GBM5;GBM6;GBM7	0.21484375
+share	a_region	GBM	All	OPC-like	Oligodendrocyte	6	0.3892506680300065	4	2	False	True	0.4375	GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.5661764705882353
+share	a_region	GBM	All	OPC-like	Vascular	8	0.3964814625577492	6	2	False	True	0.1484375	GBM1;GBM10;GBM3;GBM4;GBM5;GBM6;GBM7;GBM9	0.32656250000000003
+share	a_region	Oligo	All	AC-like	Astrocyte-lineage	6	0.18054659203888393	5	1	True	True	0.0625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5
+share	a_region	Oligo	All	AC-like	Fibroblast/stromal	6	0.07706092466582903	3	3	False	True	0.6875	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.75
+share	a_region	Oligo	All	AC-like	Macrophage-like	3	0.6001833919076363	2	1	False	True		AA4;Oligo3;Oligo4	
+share	a_region	Oligo	All	AC-like	Microglia-like	6	0.004112642983527474	3	3	False	True	0.6875	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.75
+share	a_region	Oligo	All	AC-like	Neuron	6	0.9571182216218888	6	0	True	True	0.03125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5
+share	a_region	Oligo	All	AC-like	Oligodendrocyte	6	-0.09042265367142387	2	4	False	True	1.0	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	1.0
+share	a_region	Oligo	All	AC-like	Vascular	6	0.1556894603475198	4	2	False	True	0.3125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5357142857142857
+share	a_region	Oligo	All	MES-like	Astrocyte-lineage	6	0.13517037243004817	4	2	False	True	0.3125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5357142857142857
+share	a_region	Oligo	All	MES-like	Fibroblast/stromal	6	0.12994596405392916	4	2	False	True	0.5625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.6749999999999999
+share	a_region	Oligo	All	MES-like	Macrophage-like	3	0.7126149097131378	2	1	False	True		AA4;Oligo3;Oligo4	
+share	a_region	Oligo	All	MES-like	Microglia-like	6	0.16117905402611452	4	2	False	True	0.3125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5357142857142857
+share	a_region	Oligo	All	MES-like	Neuron	6	0.8791808493932336	4	2	False	True	0.21875	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5357142857142857
+share	a_region	Oligo	All	MES-like	Oligodendrocyte	6	0.7658149799487959	5	1	True	True	0.0625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5
+share	a_region	Oligo	All	MES-like	Vascular	6	0.008204577537211502	3	3	False	True	0.5625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.6749999999999999
+share	a_region	Oligo	All	NPC-like	Astrocyte-lineage	6	-0.21909443128913547	1	5	True	True	0.09375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5357142857142857
+share	a_region	Oligo	All	NPC-like	Fibroblast/stromal	6	0.20502261961952153	3	3	False	True	0.84375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.8804347826086956
+share	a_region	Oligo	All	NPC-like	Macrophage-like	3	-0.5930381389701519	1	2	False	True		AA4;Oligo3;Oligo4	
+share	a_region	Oligo	All	NPC-like	Microglia-like	6	-0.2539544851549662	1	5	True	True	0.21875	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5357142857142857
+share	a_region	Oligo	All	NPC-like	Neuron	6	-0.5648854337070595	3	3	False	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.6176470588235293
+share	a_region	Oligo	All	NPC-like	Oligodendrocyte	6	-0.2302670696363709	2	4	False	True	0.3125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5357142857142857
+share	a_region	Oligo	All	NPC-like	Vascular	6	-0.26967106464173174	2	4	False	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.6176470588235293
+share	a_region	Oligo	All	OPC-like	Astrocyte-lineage	6	0.14378303993657365	4	2	False	True	0.3125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5357142857142857
+share	a_region	Oligo	All	OPC-like	Fibroblast/stromal	6	-0.22002264320522566	2	4	False	True	0.3125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5357142857142857
+share	a_region	Oligo	All	OPC-like	Macrophage-like	3	-0.09661161556052991	1	2	False	True		AA4;Oligo3;Oligo4	
+share	a_region	Oligo	All	OPC-like	Microglia-like	6	0.06229326527236447	4	2	False	True	0.15625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5357142857142857
+share	a_region	Oligo	All	OPC-like	Neuron	6	-0.3077114804360642	2	4	False	True	0.21875	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5357142857142857
+share	a_region	Oligo	All	OPC-like	Oligodendrocyte	6	0.08449891825791285	4	2	False	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.6176470588235293
+share	a_region	Oligo	All	OPC-like	Vascular	6	0.05640020810303728	4	2	False	True	0.5625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.6749999999999999
+share	b_roi	AA	Core	AC-like	Astrocyte-lineage	1	0.35522723237658627	1	0	False	False		AA3	
+share	b_roi	AA	Core	AC-like	Fibroblast/stromal	2	-1.0570637314058628	0	2	False	False		AA1;AA3	
+share	b_roi	AA	Core	AC-like	Macrophage-like	2	-0.38713351834861054	1	1	False	False		AA1;AA3	
+share	b_roi	AA	Core	AC-like	Microglia-like	3	-0.16260782329806764	1	2	False	True		AA1;AA2;AA3	
+share	b_roi	AA	Core	AC-like	Neuron	1	0.48270345805624465	1	0	False	False		AA3	
+share	b_roi	AA	Core	AC-like	Oligodendrocyte	3	0.01177101879032982	2	1	False	True		AA1;AA2;AA3	
+share	b_roi	AA	Core	AC-like	Vascular	3	0.7069162727374811	3	0	True	True		AA1;AA2;AA3	
+share	b_roi	AA	Core	MES-like	Astrocyte-lineage	1	-0.8256226831764273	0	1	False	False		AA3	
+share	b_roi	AA	Core	MES-like	Fibroblast/stromal	2	1.901108295061551	2	0	False	False		AA1;AA3	
+share	b_roi	AA	Core	MES-like	Macrophage-like	2	0.6730167650311515	1	1	False	False		AA1;AA3	
+share	b_roi	AA	Core	MES-like	Microglia-like	2	-0.08492997214723919	1	1	False	False		AA1;AA3	
+share	b_roi	AA	Core	MES-like	Neuron	1	-2.2914053329234267	0	1	False	False		AA3	
+share	b_roi	AA	Core	MES-like	Oligodendrocyte	2	-0.04115112531535192	1	1	False	False		AA1;AA3	
+share	b_roi	AA	Core	MES-like	Vascular	2	-0.6544215573501279	0	2	False	False		AA1;AA3	
+share	b_roi	AA	Core	NPC-like	Astrocyte-lineage	1	0.11166573933910963	1	0	False	False		AA3	
+share	b_roi	AA	Core	NPC-like	Fibroblast/stromal	2	-1.0077203591289305	0	2	False	False		AA1;AA3	
+share	b_roi	AA	Core	NPC-like	Macrophage-like	2	-0.3852400016258357	1	1	False	False		AA1;AA3	
+share	b_roi	AA	Core	NPC-like	Microglia-like	3	0.03533898355761147	2	1	False	True		AA1;AA2;AA3	
+share	b_roi	AA	Core	NPC-like	Neuron	1	0.6481971090278977	1	0	False	False		AA3	
+share	b_roi	AA	Core	NPC-like	Oligodendrocyte	3	0.08227728143608187	2	1	False	True		AA1;AA2;AA3	
+share	b_roi	AA	Core	NPC-like	Vascular	3	-0.028240873725735346	1	2	False	True		AA1;AA2;AA3	
+share	b_roi	AA	Core	OPC-like	Astrocyte-lineage	1	0.21616126883281975	1	0	False	False		AA3	
+share	b_roi	AA	Core	OPC-like	Fibroblast/stromal	2	-1.6664878332309625	0	2	False	False		AA1;AA3	
+share	b_roi	AA	Core	OPC-like	Macrophage-like	2	-0.48063158390527994	1	1	False	False		AA1;AA3	
+share	b_roi	AA	Core	OPC-like	Microglia-like	2	0.15236237876454	1	1	False	False		AA1;AA3	
+share	b_roi	AA	Core	OPC-like	Neuron	1	0.4179433229854934	1	0	False	False		AA3	
+share	b_roi	AA	Core	OPC-like	Oligodendrocyte	2	-0.089076700509951	0	2	False	False		AA1;AA3	
+share	b_roi	AA	Core	OPC-like	Vascular	2	0.2995456598343299	2	0	False	False		AA1;AA3	
+share	b_roi	AA	Edge	AC-like	Astrocyte-lineage	3	0.31057230358551946	2	1	False	True		AA1;AA2;AA3	
+share	b_roi	AA	Edge	AC-like	Fibroblast/stromal	1	-1.3244235639615873	0	1	False	False		AA1	
+share	b_roi	AA	Edge	AC-like	Macrophage-like	2	-0.49926793811394055	0	2	False	False		AA1;AA3	
+share	b_roi	AA	Edge	AC-like	Microglia-like	3	0.14486499944910092	2	1	False	True		AA1;AA2;AA3	
+share	b_roi	AA	Edge	AC-like	Neuron	2	1.0887108671107635	1	1	False	False		AA1;AA3	
+share	b_roi	AA	Edge	AC-like	Oligodendrocyte	3	0.0013080849852763346	2	1	False	True		AA1;AA2;AA3	
+share	b_roi	AA	Edge	AC-like	Vascular	3	0.42201935816445	2	1	False	True		AA1;AA2;AA3	
+share	b_roi	AA	Edge	MES-like	Astrocyte-lineage	1	-1.7284529284750338	0	1	False	False		AA1	
+share	b_roi	AA	Edge	MES-like	Fibroblast/stromal	1	0.5725920913957131	1	0	False	False		AA1	
+share	b_roi	AA	Edge	MES-like	Macrophage-like	1	0.5065509823751779	1	0	False	False		AA1	
+share	b_roi	AA	Edge	MES-like	Microglia-like	1	0.15405727014692686	1	0	False	False		AA1	
+share	b_roi	AA	Edge	MES-like	Neuron	1	-1.7008001724147257	0	1	False	False		AA1	
+share	b_roi	AA	Edge	MES-like	Oligodendrocyte	1	-0.01075845955170764	0	1	False	False		AA1	
+share	b_roi	AA	Edge	MES-like	Vascular	1	-0.3801330350812634	0	1	False	False		AA1	
+share	b_roi	AA	Edge	NPC-like	Astrocyte-lineage	3	-0.07191638980311424	1	2	False	True		AA1;AA2;AA3	
+share	b_roi	AA	Edge	NPC-like	Fibroblast/stromal	1	-0.3194818158818061	0	1	False	False		AA1	
+share	b_roi	AA	Edge	NPC-like	Macrophage-like	2	-0.11199160716877427	1	1	False	False		AA1;AA3	
+share	b_roi	AA	Edge	NPC-like	Microglia-like	3	-0.2635447540703923	0	3	True	True		AA1;AA2;AA3	
+share	b_roi	AA	Edge	NPC-like	Neuron	2	0.4718972769296995	1	1	False	False		AA1;AA3	
+share	b_roi	AA	Edge	NPC-like	Oligodendrocyte	3	0.006862763696614249	2	1	False	True		AA1;AA2;AA3	
+share	b_roi	AA	Edge	NPC-like	Vascular	3	0.22481091374319712	2	1	False	True		AA1;AA2;AA3	
+share	b_roi	AA	Edge	OPC-like	Astrocyte-lineage	1	0.21508668799656538	1	0	False	False		AA3	
+share	b_roi	AA	Edge	OPC-like	Macrophage-like	1	1.0703349646550426	1	0	False	False		AA3	
+share	b_roi	AA	Edge	OPC-like	Microglia-like	1	-0.3123071111745468	0	1	False	False		AA3	
+share	b_roi	AA	Edge	OPC-like	Neuron	1	-0.12199035504002263	0	1	False	False		AA3	
+share	b_roi	AA	Edge	OPC-like	Oligodendrocyte	1	-0.5528771175759536	0	1	False	False		AA3	
+share	b_roi	AA	Edge	OPC-like	Vascular	1	0.7313615553665557	1	0	False	False		AA3	
+share	b_roi	GBM	Core	AC-like	Fibroblast/stromal	2	-0.14324566896445182	0	2	False	False		GBM7;GBM9	
+share	b_roi	GBM	Core	AC-like	Macrophage-like	7	0.0584446258966609	4	3	False	True	0.9375	GBM1;GBM10;GBM3;GBM4;GBM5;GBM7;GBM9	1.0
+share	b_roi	GBM	Core	AC-like	Microglia-like	3	-0.12459571360659423	1	2	False	True		GBM10;GBM5;GBM9	
+share	b_roi	GBM	Core	AC-like	Oligodendrocyte	1	0.23748175283170603	1	0	False	False		GBM7	
+share	b_roi	GBM	Core	AC-like	Vascular	7	0.032911763204939964	4	3	False	True	0.8125	GBM1;GBM10;GBM3;GBM4;GBM5;GBM7;GBM9	0.9703125
+share	b_roi	GBM	Core	MES-like	Fibroblast/stromal	3	0.6462353694732931	3	0	False	True		GBM2;GBM7;GBM9	
+share	b_roi	GBM	Core	MES-like	Macrophage-like	6	-0.21479852705460015	2	4	False	True	0.84375	GBM1;GBM10;GBM2;GBM4;GBM7;GBM9	0.9703125
+share	b_roi	GBM	Core	MES-like	Microglia-like	2	-0.9136688537239261	0	2	False	False		GBM10;GBM9	
+share	b_roi	GBM	Core	MES-like	Oligodendrocyte	2	-0.10128128354365257	0	2	False	False		GBM2;GBM7	
+share	b_roi	GBM	Core	MES-like	Vascular	6	-0.3638878121637967	2	4	False	True	0.4375	GBM1;GBM10;GBM2;GBM4;GBM7;GBM9	0.9147727272727273
+share	b_roi	GBM	Core	NPC-like	Fibroblast/stromal	3	-0.6981718737346897	1	2	False	True		GBM2;GBM7;GBM9	
+share	b_roi	GBM	Core	NPC-like	Macrophage-like	7	0.20602837614976288	5	2	False	True	0.078125	GBM1;GBM10;GBM2;GBM3;GBM5;GBM7;GBM9	0.8984375
+share	b_roi	GBM	Core	NPC-like	Microglia-like	3	-0.025195754360962417	1	2	False	True		GBM10;GBM5;GBM9	
+share	b_roi	GBM	Core	NPC-like	Oligodendrocyte	2	-0.24982368153925172	1	1	False	False		GBM2;GBM7	
+share	b_roi	GBM	Core	NPC-like	Vascular	7	0.23974321239054852	5	2	False	True	0.15625	GBM1;GBM10;GBM2;GBM3;GBM5;GBM7;GBM9	0.8984375
+share	b_roi	GBM	Core	OPC-like	Fibroblast/stromal	2	0.14403665432535495	1	1	False	False		GBM7;GBM9	
+share	b_roi	GBM	Core	OPC-like	Macrophage-like	5	-0.04261834687591786	1	4	True	True	0.4375	GBM1;GBM10;GBM5;GBM7;GBM9	0.9147727272727273
+share	b_roi	GBM	Core	OPC-like	Microglia-like	3	0.4952295492883099	3	0	False	True		GBM10;GBM5;GBM9	
+share	b_roi	GBM	Core	OPC-like	Oligodendrocyte	1	-0.5829758812249637	0	1	False	False		GBM7	
+share	b_roi	GBM	Core	OPC-like	Vascular	5	-0.0011929607456407693	2	3	False	True	1.0	GBM1;GBM10;GBM5;GBM7;GBM9	1.0
+share	b_roi	GBM	Edge	AC-like	Astrocyte-lineage	2	0.47571861790813275	2	0	False	False		GBM10;GBM6	
+share	b_roi	GBM	Edge	AC-like	Fibroblast/stromal	2	1.4238228864421647	2	0	False	False		GBM1;GBM7	
+share	b_roi	GBM	Edge	AC-like	Macrophage-like	7	0.3543770436712713	6	1	True	True	0.109375	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.8984375
+share	b_roi	GBM	Edge	AC-like	Microglia-like	7	0.04653455779424272	5	2	False	True	0.6875	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.9703125
+share	b_roi	GBM	Edge	AC-like	Neuron	5	0.22493813888277456	3	2	False	True	0.8125	GBM1;GBM10;GBM5;GBM6;GBM7	0.9703125
+share	b_roi	GBM	Edge	AC-like	Oligodendrocyte	6	0.1998464934042662	5	1	True	True	0.4375	GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.9147727272727273
+share	b_roi	GBM	Edge	AC-like	Vascular	7	0.19094260923148765	6	1	True	True	0.296875	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.8984375
+share	b_roi	GBM	Edge	MES-like	Fibroblast/stromal	2	0.24649663442623904	1	1	False	False		GBM1;GBM7	
+share	b_roi	GBM	Edge	MES-like	Macrophage-like	3	0.4768051222328455	2	1	False	True		GBM1;GBM7;GBM9	
+share	b_roi	GBM	Edge	MES-like	Microglia-like	3	-1.1514736513024615	1	2	False	True		GBM1;GBM7;GBM9	
+share	b_roi	GBM	Edge	MES-like	Neuron	2	-1.3760116822024557	0	2	False	False		GBM1;GBM7	
+share	b_roi	GBM	Edge	MES-like	Oligodendrocyte	2	-0.6724053985629789	0	2	False	False		GBM7;GBM9	
+share	b_roi	GBM	Edge	MES-like	Vascular	3	0.5168417336822402	2	1	False	True		GBM1;GBM7;GBM9	
+share	b_roi	GBM	Edge	NPC-like	Astrocyte-lineage	2	-0.4085491353571644	0	2	False	False		GBM10;GBM6	
+share	b_roi	GBM	Edge	NPC-like	Fibroblast/stromal	2	-1.1858029142085669	0	2	False	False		GBM1;GBM7	
+share	b_roi	GBM	Edge	NPC-like	Macrophage-like	7	-0.25435457380951737	2	5	False	True	0.296875	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.8984375
+share	b_roi	GBM	Edge	NPC-like	Microglia-like	7	-0.043507419804042706	3	4	False	True	0.6875	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.9703125
+share	b_roi	GBM	Edge	NPC-like	Neuron	5	-0.3111150779849437	2	3	False	True	0.3125	GBM1;GBM10;GBM5;GBM6;GBM7	0.8984375
+share	b_roi	GBM	Edge	NPC-like	Oligodendrocyte	6	-0.01516318066441219	2	4	False	True	0.6875	GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.9703125
+share	b_roi	GBM	Edge	NPC-like	Vascular	7	-0.12412513819033753	3	4	False	True	0.21875	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.8984375
+share	b_roi	GBM	Edge	OPC-like	Astrocyte-lineage	2	-0.15176176574465955	0	2	False	False		GBM10;GBM6	
+share	b_roi	GBM	Edge	OPC-like	Fibroblast/stromal	2	-0.6694894887571776	1	1	False	False		GBM1;GBM7	
+share	b_roi	GBM	Edge	OPC-like	Macrophage-like	7	-0.15745364626849018	3	4	False	True	0.8125	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.9703125
+share	b_roi	GBM	Edge	OPC-like	Microglia-like	7	0.0508215041100517	4	3	False	True	0.6875	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.9703125
+share	b_roi	GBM	Edge	OPC-like	Neuron	5	0.056940808600515834	4	1	True	True	0.3125	GBM1;GBM10;GBM5;GBM6;GBM7	0.8984375
+share	b_roi	GBM	Edge	OPC-like	Oligodendrocyte	6	-0.027854528619529473	3	3	False	True	1.0	GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	1.0
+share	b_roi	GBM	Edge	OPC-like	Vascular	7	-0.024336811110192452	3	4	False	True	0.8125	GBM1;GBM10;GBM4;GBM5;GBM6;GBM7;GBM9	0.9703125
+share	b_roi	Oligo	Core	AC-like	Astrocyte-lineage	5	0.06995721906929882	4	1	True	True	0.125	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.40625
+share	b_roi	Oligo	Core	AC-like	Fibroblast/stromal	5	-0.24511617946395656	1	4	True	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.6825
+share	b_roi	Oligo	Core	AC-like	Microglia-like	5	0.09108442703886672	4	1	True	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.6825
+share	b_roi	Oligo	Core	AC-like	Neuron	5	0.10448937295317277	5	0	True	True	0.0625	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.40625
+share	b_roi	Oligo	Core	AC-like	Oligodendrocyte	3	-0.02315817594376467	1	2	False	True		Oligo1;Oligo2;Oligo5	
+share	b_roi	Oligo	Core	AC-like	Vascular	5	0.049780916437781354	3	2	False	True	0.8125	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.865953947368421
+share	b_roi	Oligo	Core	MES-like	Astrocyte-lineage	4	0.10591909012859714	3	1	False	True		AA4;Oligo1;Oligo2;Oligo5	
+share	b_roi	Oligo	Core	MES-like	Fibroblast/stromal	4	0.4608124556683627	3	1	False	True		AA4;Oligo1;Oligo2;Oligo5	
+share	b_roi	Oligo	Core	MES-like	Microglia-like	4	0.10710705041726497	4	0	False	True		AA4;Oligo1;Oligo2;Oligo5	
+share	b_roi	Oligo	Core	MES-like	Neuron	4	0.20858002001500453	3	1	False	True		AA4;Oligo1;Oligo2;Oligo5	
+share	b_roi	Oligo	Core	MES-like	Oligodendrocyte	3	-0.053478255485974284	1	2	False	True		Oligo1;Oligo2;Oligo5	
+share	b_roi	Oligo	Core	MES-like	Vascular	4	-0.06207346595455955	1	3	False	True		AA4;Oligo1;Oligo2;Oligo5	
+share	b_roi	Oligo	Core	NPC-like	Astrocyte-lineage	5	-0.12203653290924256	1	4	True	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.6825
+share	b_roi	Oligo	Core	NPC-like	Fibroblast/stromal	5	0.3172748092572855	3	2	False	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.6825
+share	b_roi	Oligo	Core	NPC-like	Microglia-like	5	-0.0657684479760081	1	4	True	True	0.625	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.7862903225806452
+share	b_roi	Oligo	Core	NPC-like	Neuron	5	-0.04901289105346734	1	4	True	True	0.1875	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.45703125
+share	b_roi	Oligo	Core	NPC-like	Oligodendrocyte	3	-0.058170319894461586	1	2	False	True		Oligo1;Oligo2;Oligo5	
+share	b_roi	Oligo	Core	NPC-like	Vascular	5	0.1978958281025232	3	2	False	True	0.625	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.7862903225806452
+share	b_roi	Oligo	Core	OPC-like	Astrocyte-lineage	6	-0.039217600292881016	3	3	False	True	0.5625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.7564655172413793
+share	b_roi	Oligo	Core	OPC-like	Fibroblast/stromal	5	-0.32764129897445887	1	4	True	True	0.125	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.40625
+share	b_roi	Oligo	Core	OPC-like	Microglia-like	6	-0.12839123669274233	2	4	False	True	0.15625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.40625
+share	b_roi	Oligo	Core	OPC-like	Neuron	5	0.011854908598822747	3	2	False	True	0.8125	AA4;Oligo1;Oligo2;Oligo3;Oligo5	0.865953947368421
+share	b_roi	Oligo	Core	OPC-like	Oligodendrocyte	4	0.2299333096016203	4	0	False	True		Oligo1;Oligo2;Oligo4;Oligo5	
+share	b_roi	Oligo	Core	OPC-like	Vascular	6	-0.17798566593779547	1	5	True	True	0.09375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.40625
+share	b_roi	Oligo	Edge	AC-like	Astrocyte-lineage	6	0.07991170550967752	4	2	False	True	0.5625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.7564655172413793
+share	b_roi	Oligo	Edge	AC-like	Fibroblast/stromal	6	0.022071871377720167	3	3	False	True	1.0	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	1.0
+share	b_roi	Oligo	Edge	AC-like	Macrophage-like	3	0.07261744611395629	3	0	False	True		AA4;Oligo3;Oligo4	
+share	b_roi	Oligo	Edge	AC-like	Microglia-like	6	0.0017476814558672477	3	3	False	True	0.84375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.865953947368421
+share	b_roi	Oligo	Edge	AC-like	Neuron	6	0.4940436877786706	5	1	True	True	0.0625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.40625
+share	b_roi	Oligo	Edge	AC-like	Oligodendrocyte	6	-0.07031055053937904	2	4	False	True	0.84375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.865953947368421
+share	b_roi	Oligo	Edge	AC-like	Vascular	6	0.002236510175360709	3	3	False	True	0.6875	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.837890625
+share	b_roi	Oligo	Edge	MES-like	Astrocyte-lineage	6	0.10425549536851522	4	2	False	True	0.21875	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.5018382352941176
+share	b_roi	Oligo	Edge	MES-like	Fibroblast/stromal	6	-0.42869631772101247	1	5	True	True	0.3125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.609375
+share	b_roi	Oligo	Edge	MES-like	Macrophage-like	3	0.33916344782698377	3	0	False	True		AA4;Oligo3;Oligo4	
+share	b_roi	Oligo	Edge	MES-like	Microglia-like	6	0.04301031218765535	5	1	True	True	0.15625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.40625
+share	b_roi	Oligo	Edge	MES-like	Neuron	6	0.1443129476697646	3	3	False	True	0.5625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.7564655172413793
+share	b_roi	Oligo	Edge	MES-like	Oligodendrocyte	6	0.24071797451204402	6	0	True	True	0.03125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.40625
+share	b_roi	Oligo	Edge	MES-like	Vascular	6	-0.0848851456072782	2	4	False	True	0.5625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.7564655172413793
+share	b_roi	Oligo	Edge	NPC-like	Astrocyte-lineage	6	-0.24369500230192298	0	6	True	True	0.03125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.40625
+share	b_roi	Oligo	Edge	NPC-like	Fibroblast/stromal	6	0.21401956433048863	4	2	False	True	0.15625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.40625
+share	b_roi	Oligo	Edge	NPC-like	Macrophage-like	3	-0.04867363191165262	1	2	False	True		AA4;Oligo3;Oligo4	
+share	b_roi	Oligo	Edge	NPC-like	Microglia-like	6	-0.0853790109055291	2	4	False	True	0.3125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.609375
+share	b_roi	Oligo	Edge	NPC-like	Neuron	6	-0.21949926143490223	1	5	True	True	0.15625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.40625
+share	b_roi	Oligo	Edge	NPC-like	Oligodendrocyte	6	-0.1198879336508912	2	4	False	True	0.4375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.6825
+share	b_roi	Oligo	Edge	NPC-like	Vascular	6	0.07074731297495299	3	3	False	True	0.84375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.865953947368421
+share	b_roi	Oligo	Edge	OPC-like	Astrocyte-lineage	6	0.13519548047904076	5	1	True	True	0.0625	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.40625
+share	b_roi	Oligo	Edge	OPC-like	Fibroblast/stromal	6	0.02279531901781711	3	3	False	True	0.84375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.865953947368421
+share	b_roi	Oligo	Edge	OPC-like	Macrophage-like	3	-0.2345879084579726	0	3	False	True		AA4;Oligo3;Oligo4	
+share	b_roi	Oligo	Edge	OPC-like	Microglia-like	6	0.04502627226029009	5	1	True	True	0.09375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.40625
+share	b_roi	Oligo	Edge	OPC-like	Neuron	6	-0.21479834171383116	1	5	True	True	0.09375	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.40625
+share	b_roi	Oligo	Edge	OPC-like	Oligodendrocyte	6	0.12624334068170773	4	2	False	True	0.3125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.609375
+share	b_roi	Oligo	Edge	OPC-like	Vascular	6	0.14596746952029138	6	0	True	True	0.03125	AA4;Oligo1;Oligo2;Oligo3;Oligo4;Oligo5	0.40625

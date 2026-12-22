@@ -1,0 +1,9 @@
+{
+  "created": "2026-10-08T18:11:46.740194",
+  "status": "Exploratory after inspecting the primary k=2 result; primary frozen results are untouched.",
+  "motivation": "k=4 has the highest silhouette and k=2 mixes vascular and brain-rich environments; tumor substate composition was hidden by the broad lineage representation.",
+  "coarse_k4": "Same patient/ROI-balanced seven-lineage model and quality rules; k fixed to highest-silhouette resolution 4, not chosen from MSI or Core/Edge association.",
+  "state_view": "Split tumor into frozen AC, OPC, NPC, MES states; retain other six categories. No RNA expression or new state calling. Same k=2..8, .02 silhouette tolerance and >=2% mass rule.",
+  "interpretation": "These are alternative composition resolutions, not independent validations or new molecular programs. Primary Core/Edge pairs remain six.",
+  "validation": "Leave each patient out; exact four-state count sum must equal previously verified tumor counts; grid-level IDs preserved."
+}

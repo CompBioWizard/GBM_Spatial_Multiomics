@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or the data in it, please cite the paper below."
+title: "Spatial multi-omics of matched tumour core and infiltrating edge in diffuse glioma"
+authors:
+  - family-names: "<FAMILY NAME>"
+    given-names: "<GIVEN NAME>"
+license: MIT
+repository-code: "https://github.com/<ORG>/<REPO>"
+preferred-citation:
+  type: article
+  title: "<PAPER TITLE>"
+  journal: "Nature Cancer"
+  year: 2026
+  doi: "<DOI>"
+  authors:
+    - family-names: "<FAMILY NAME>"
+      given-names: "<GIVEN NAME>"

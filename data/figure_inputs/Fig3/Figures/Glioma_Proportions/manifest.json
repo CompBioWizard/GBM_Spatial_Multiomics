@@ -1,0 +1,119 @@
+{
+  "created_utc": "2026-10-05T19:36:04.939045+00:00",
+  "inputs": {
+    "aa/pipeline/annotate/output/v1/manifest.json": "b94d0edc4ec6a892789b26dfda80ec464ee7b3276084305b8562bb363cddf28d",
+    "aa/pipeline/annotate/output/v1/aa_annotated.h5ad": "be9b3991da3e176a4b70948ae3723955788746b958882f17cfed5bdcfa6dd81c",
+    "gbm/pipeline/annotate/output/v1/manifest.json": "b78e2dd01cefcc82a708cba8ad617c67c1885a69d6134c63fa9bc5914436d9f6",
+    "gbm/pipeline/annotate/output/v1/gbm_annotated.h5ad": "688644ba717c45f34b0055fdf557365b58e0ee185e275a62b21750216f7b6803",
+    "oligo/pipeline/annotate/output/v1/manifest.json": "2cc71bc247886a4df2c59a41316208b5fa7b449a456715f53e810ce58f129fda",
+    "oligo/pipeline/annotate/output/v1/oligo_annotated.h5ad": "06b738fed279fb6b91a47a76eef4bf00d77d3219936546cc80e6f3944991f701"
+  },
+  "script": "Figures/Glioma_Proportions/scripts/make_proportions.py",
+  "script_sha256": "8f09b87aff34943318a81ccb74441a999e8366c3061d19da1a6045f785536287",
+  "main_weighting": "Each patient's overall fraction is computed after pooling that patient's sampled regions; arithmetic mean of patient fractions within each cohort.",
+  "region_weighting": "Each region fraction computed within patient; equal-patient means among patients with both Core and Edge.",
+  "cell_composition_denominator": "malignant + non-malignant; Low-RNA (QC) excluded",
+  "state_denominator": "all working-identity malignant cells, retaining weak/ambiguous program states",
+  "paired_patients": {
+    "AA": [
+      "AA1",
+      "AA2",
+      "AA3"
+    ],
+    "GBM": [
+      "GBM1",
+      "GBM10",
+      "GBM3",
+      "GBM4",
+      "GBM5",
+      "GBM6",
+      "GBM7",
+      "GBM9"
+    ],
+    "Oligo": [
+      "AA4",
+      "Oligo1",
+      "Oligo2",
+      "Oligo3",
+      "Oligo4",
+      "Oligo5"
+    ]
+  },
+  "display_mapping": {
+    "macrophage-like": "Macrophage-like",
+    "microglia-like": "Microglia-like",
+    "myeloid (subtype by patient / undetermined)": "Other myeloid",
+    "T-like": "T-like",
+    "oligodendrocyte": "Oligodendrocyte",
+    "normal OPC": "OPC (non-malignant)",
+    "normal astrocyte": "Astrocyte-lineage",
+    "astrocyte (reactive-like / astrocyte-like)": "Astrocyte-lineage",
+    "astrocyte-like (normality undetermined)": "Astrocyte-lineage",
+    "neuron": "Neuron",
+    "vascular": "Vascular",
+    "fibroblast-like": "Fibroblast/stromal",
+    "fibroblast-like / perivascular stromal": "Fibroblast/stromal"
+  },
+  "palette": {
+    "MES-like": "#c44e52",
+    "AC-like": "#55a868",
+    "OPC-like": "#4c72b0",
+    "NPC-like": "#8172b2",
+    "Macrophage-like": "#dd8452",
+    "Microglia-like": "#f2b880",
+    "Other myeloid": "#f7dcbb",
+    "T-like": "#d992bd",
+    "Oligodendrocyte": "#a68a6d",
+    "OPC (non-malignant)": "#705a44",
+    "Astrocyte-lineage": "#d6c58f",
+    "Neuron": "#9e9e9e",
+    "Vascular": "#7fbfd6",
+    "Fibroblast/stromal": "#c3e1ec"
+  },
+  "label_sources": {
+    "AA": {
+      "identity": "review/frozen/v1 (units, calls, lineages, recheck list)",
+      "states": "state/output/v4 (plan v4: Johnson 2026 Supplementary Table 4 state programs x panel)"
+    },
+    "GBM": {
+      "identity": "review/frozen/v1 (units, calls, confidence, lineages, recheck list; best working identity, not independently validated)",
+      "states": "state/output/v1 (state plan v2: four-state z under reference A, empirical support + BH-FDR, method stability; companion programs MES1/MES2/PROLIF)"
+    },
+    "Oligo": {
+      "identity": "review/frozen/v1 (units, calls, lineages, recheck, identity_flag; best working identity, not independently validated)",
+      "states": "state/output/v1 (state plan v1.1: IDH-mutant state rule = Johnson 2026 Supplementary Table 4 state programs x panel; same rule as AA v4)"
+    }
+  },
+  "outputs": {
+    "data/cohort_patient_mean_proportions.tsv": "ed03dbadf1c65421e7a63539b25122f00e4191e8d457346c91d8d03628e5caa2",
+    "data/cohort_pooled_cell_proportions.tsv": "c8ace6d6c7ec09aa60f25eecad6cf03643b393250c7d568137b86e0d90052a9d",
+    "data/display_mapping.tsv": "05d1e3c16dff7a68d5e58d8820ed43d352a872d24c90de22e607996db9eafd1e",
+    "data/palette.tsv": "983e4d20ea466c16765166f9f51f697cc5f26c715846d1867756b3299d504f95",
+    "data/patient_inclusion.tsv": "dc1a662e8f7b9065d265add56c47872cd802cd5189d73386aa095f3a41a0f741",
+    "data/patient_overall_proportions.tsv": "8d81f11cd465bccc884d7e4d8491c506188ae9bf1b2b3044282fec6af5171135",
+    "data/patient_region_proportions.tsv": "83a3394e503b3fd3ab02202b161bf83c074d363fc7fdde5e4765688e333c2706",
+    "data/roi_proportions.tsv": "c3f8f84071a7856b16fa5de703947b2f3749a258aedced236e49b7ea83e1f6c4",
+    "data/sample_identity_counts.tsv": "8d1238122a542176cf51e482fc15fd1d3e4c19a66787fd272ed40506d7780682",
+    "data/state_support_counts.tsv": "16611a6eb2a970da72841f57a0e339efe058ffbeceaffc44756a0dd495022bf4",
+    "panels/Glioma_proportions_patient_mean.pdf": "c527387e1b0f2c6f603bdeb6ccd9c87f0b3b2602a0f51b120df8bb684ee05168",
+    "panels/Glioma_proportions_patient_mean.png": "090a046f39b625378df2dab2a7fe7a331a8836c8be52a55b7cbeec155dcc0cba",
+    "panels/Glioma_proportions_patient_mean.svg": "4137ac9ba79235a80349c0aef2204a350b46dc296b264864c309a3598dc92239",
+    "panels/Glioma_proportions_patient_mean_untitled.pdf": "38c0f03c8bd9bba9ca6516f70edfe780a4ffcb2debbe06f29adb91bd32aa7456",
+    "panels/Glioma_proportions_patient_mean_untitled.png": "70a6a7aa5f1ace069df0fba3f529c7ae829af8f3edb22cac57f95cc54c6f452a",
+    "panels/Glioma_proportions_per_ROI.pdf": "4c327a47987470896044e9d91fd1c23cc72a358127ad261868090c3786daf960",
+    "panels/Glioma_proportions_per_ROI.png": "8882ee29f1220a7ed96774c3a8980e22c71d3ac187278566722664dda73c38aa",
+    "panels/Glioma_proportions_per_ROI.svg": "772c53abc5dfc4a9a8a6d860e9111a8703a35ee0101d604578c24950afffa1a3",
+    "panels/Glioma_proportions_pooled_cells.pdf": "fea8f073737ea0316d1041301bc4a6ec532cb2fdc90ad76289bf5d43012b6e94",
+    "panels/Glioma_proportions_pooled_cells.png": "e1baa37bf646b89c0264654de3ab82b83c8a01113f2ac98e2951ceb5af8cbe40",
+    "panels/Glioma_proportions_pooled_cells.svg": "9bbedac909b02ebea8788e4af056543b81a995b749567c4efe669fdbbd6bb81e",
+    "panels/Glioma_proportions_pooled_cells_untitled.pdf": "1cecda00589dc452fb6a12b3ba3db12410dc7a31924746d63821eccc1e14c89b",
+    "panels/Glioma_proportions_pooled_cells_untitled.png": "f303e96451ae22fb6890226af2fcca2bedcf23b5213de0f95a0323099e86c017"
+  },
+  "checks": {
+    "source_hashes_match": true,
+    "no_shared_cell_ids": true,
+    "all_fractions_sum_to_one": true,
+    "independent_numerical_audit_match": true,
+    "input_files_unchanged": true
+  }
+}

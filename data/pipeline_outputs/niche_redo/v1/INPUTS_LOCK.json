@@ -1,0 +1,34 @@
+{
+  "created": "2026-10-08T18:06:13.600781",
+  "source_sha256": {
+    "<PROJECT_ROOT>/gbm/pipeline/annotate/output/v1/gbm_annotated.h5ad": "688644ba717c45f34b0055fdf557365b58e0ee185e275a62b21750216f7b6803",
+    "<PROJECT_ROOT>/gbm/pipeline/niche/output/v2_lineage/cells.tsv.gz": "6bac03f9d150df6b8ddf90dd6f551705ff8f553a178d2e1d0ed5821acd927255",
+    "<PROJECT_ROOT>/gbm/pipeline/niche/output/v3_global/cells.tsv.gz": "00e9f0f18b1d149a61f4433df622d5f380f9ce5952142a416116803fe32091ee",
+    "<PROJECT_ROOT>/gbm/pipeline/niche/output/v2_lineage/manifest.json": "443ad093c156a0ab9a5a322b6bc032996452c2dab6b34b8609cfe4e0032256f0",
+    "<PROJECT_ROOT>/gbm/pipeline/niche/output/v3_global/manifest.json": "725c3d397ecee4b459a2e7d18585ce5cf36002b2cdf0099b342ea0795491c2c5"
+  },
+  "output_sha256": {
+    "grid_features.parquet": "e99bc7117b7657910da0fdf15dc57e426cebc950c2f590035b1d49468a5036b9",
+    "cell_features.parquet": "8edfef7dc406fe5c6008825458e4ca8e49287860a6e76d321ccce5533357a260",
+    "METHODS.json": "c2bae3ddd64eb9efd101d6ea4625511181cb53f8d602febb61709d3cda43a1bf"
+  },
+  "old_counts_exact": true,
+  "old_fractions_agree_to_saved_rounding": true,
+  "direct_distance_checks": 340,
+  "original_global_cell_set_exact": true,
+  "radii": [
+    30,
+    50,
+    100
+  ],
+  "grid_um": 25,
+  "types": [
+    "tumor",
+    "macrophage",
+    "microglia",
+    "T",
+    "vascular",
+    "stromal",
+    "brain"
+  ]
+}

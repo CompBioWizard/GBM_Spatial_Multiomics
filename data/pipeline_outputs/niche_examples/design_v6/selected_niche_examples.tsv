@@ -1,0 +1,6 @@
+roi	patient	region	gx	gy	x_um	y_um	ok50	primary_adequate	niche	n50	patch_coverage	patch_class_fraction	profile_distance	grid_index	substantial	selectable	eligible_candidates	eligible_ROIs
+GBM5_Edge	GBM5	Edge	299	117	7475.0	2925.0	True	True	1	58	0.9795918367346939	1.0	0.06086255048868387	11019	True	True	2707	6
+GBM7_Core	GBM7	Core	223	523	5575.0	13075.0	True	True	2	63	1.0	1.0	0.028430745924392688	16034	True	True	4452	8
+GBM4_Edge	GBM4	Edge	331	278	8275.0	6950.0	True	True	3	69	1.0	1.0	0.022535211910003503	8843	True	True	1891	3
+GBM2_Core	GBM2	Core	318	493	7950.0	12325.0	True	True	4	57	1.0	1.0	0.09012139862687821	3737	True	True	1656	5
+GBM10_Edge	GBM10	Edge	218	121	5450.0	3025.0	True	True	5	26	0.9591836734693877	1.0	0.06753552405575992	21920	True	True	704	5

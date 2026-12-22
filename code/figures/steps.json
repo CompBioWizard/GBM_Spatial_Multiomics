@@ -1,0 +1,175 @@
+{
+ "Fig1": [
+  {
+   "run": "code/figures/Fig1/panel_a_overview_v4.py",
+   "args": []
+  },
+  {
+   "run": "code/figures/Fig1/panel_d_he_metric_v84.py",
+   "args": []
+  },
+  {
+   "run": "code/figures/Fig1/panel_h_pairwise_all_v86.py",
+   "args": []
+  },
+  {
+   "run": "code/figures/Fig1/assemble_figure1_v87.py",
+   "args": []
+  },
+  {
+   "run": "code/tools/run_vector.py",
+   "args": [
+    "code/figures/Fig1/panel_a_overview_v4.py"
+   ]
+  },
+  {
+   "run": "code/tools/run_vector.py",
+   "args": [
+    "code/figures/Fig1/panel_d_he_metric_v84.py"
+   ]
+  },
+  {
+   "run": "code/tools/run_vector.py",
+   "args": [
+    "code/figures/Fig1/panel_h_pairwise_all_v86.py"
+   ]
+  },
+  {
+   "run": "code/figures/Fig1/assemble_vector.py",
+   "args": [
+    "fig1"
+   ],
+   "requires": [
+    "pypdf"
+   ]
+  }
+ ],
+ "Fig2": [
+  {
+   "run": "code/figures/Fig2/assemble_figure2_revised.py",
+   "args": []
+  }
+ ],
+ "Fig3": [
+  {
+   "run": "code/figures/Fig3/make_proportions_v11.py",
+   "args": []
+  },
+  {
+   "run": "code/figures/Fig3/05_dumbbell_v12.py",
+   "args": []
+  },
+  {
+   "run": "code/figures/Fig3/assemble_figure3_v17.py",
+   "args": []
+  },
+  {
+   "run": "code/tools/run_vector.py",
+   "args": [
+    "code/figures/Fig3/make_proportions_v11.py"
+   ]
+  },
+  {
+   "run": "code/tools/run_vector.py",
+   "args": [
+    "code/figures/Fig3/05_dumbbell_v12.py"
+   ]
+  },
+  {
+   "run": "code/figures/Fig3/assemble_vector.py",
+   "args": [
+    "fig3_v17"
+   ],
+   "requires": [
+    "pypdf"
+   ]
+  }
+ ],
+ "Fig4": [
+  {
+   "run": "code/figures/Fig4/figure4_v31.py",
+   "args": []
+  },
+  {
+   "run": "code/tools/run_vector.py",
+   "args": [
+    "code/figures/Fig4/figure4_v31.py"
+   ]
+  },
+  {
+   "run": "code/tools/pdf14.py",
+   "args": [
+    "figures/Fig4/vector/figure4_v31.pdf",
+    "figures/Fig4/vector/figure4_v31_vector.pdf"
+   ],
+   "requires": [
+    "pypdf"
+   ]
+  }
+ ],
+ "Fig5": [
+  {
+   "run": "code/figures/Fig5/figure5_v23.py",
+   "args": []
+  },
+  {
+   "run": "code/tools/run_vector.py",
+   "args": [
+    "code/figures/Fig5/figure5_v23.py"
+   ]
+  },
+  {
+   "run": "code/tools/pdf14.py",
+   "args": [
+    "figures/Fig5/vector/figure5_v23.pdf",
+    "figures/Fig5/vector/figure5_v23_vector.pdf"
+   ],
+   "requires": [
+    "pypdf"
+   ]
+  }
+ ],
+ "Fig6": [
+  {
+   "run": "code/figures/Fig6/figure6_v42.py",
+   "args": []
+  },
+  {
+   "run": "code/tools/run_vector.py",
+   "args": [
+    "--sub",
+    "CFG.drafts(\"Fig6\")=>CFG.drafts(\"Fig6\", \"vector\")",
+    "--sub",
+    "OUTD = \"drafts/\"=>OUTD = \"drafts/vector/\"",
+    "code/figures/Fig6/figure6_v42.py"
+   ]
+  },
+  {
+   "run": "code/figures/Fig6/place_fig6_schematic.py",
+   "args": [
+    "figures/Fig6/vector",
+    "figure6_v42"
+   ],
+   "requires": [
+    "pypdf"
+   ]
+  }
+ ],
+ "Fig7": [
+  {
+   "run": "code/figures/Fig7/assemble_figure7.py",
+   "args": [
+    "--layout",
+    "grid",
+    "--variant",
+    "tam_bmdm"
+   ]
+  }
+ ],
+ "Fig8": [
+  {
+   "run": "code/figures/Fig8/figure8.py",
+   "args": []
+  }
+ ]
+}

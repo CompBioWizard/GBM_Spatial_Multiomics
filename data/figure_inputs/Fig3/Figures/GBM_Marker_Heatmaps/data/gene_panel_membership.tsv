@@ -1,0 +1,58 @@
+panel	group	gene	used_in_gbm_state_panel	source
+c	AC-like	MLC1	True	GBM formal four_state JSON
+c	AC-like	AQP4	True	GBM formal four_state JSON
+c	AC-like	PON2	True	GBM formal four_state JSON
+c	AC-like	HEPACAM	True	GBM formal four_state JSON
+c	AC-like	TTYH1	True	GBM formal four_state JSON
+c	AC-like	SOX9	True	GBM formal four_state JSON
+c	AC-like	HTRA1	True	GBM formal four_state JSON
+c	OPC-like	OLIG2	True	GBM formal four_state JSON
+c	OPC-like	OLIG1	True	GBM formal four_state JSON
+c	OPC-like	PDGFRA	True	GBM formal four_state JSON
+c	OPC-like	BCAN	True	GBM formal four_state JSON
+c	OPC-like	PTPRZ1	True	GBM formal four_state JSON
+c	OPC-like	VCAN	True	GBM formal four_state JSON
+c	OPC-like	THY1	True	GBM formal four_state JSON
+c	OPC-like	SEMA5A	True	GBM formal four_state JSON
+c	OPC-like	TSPAN7	True	GBM formal four_state JSON
+c	OPC-like	GPR37L1	True	GBM formal four_state JSON
+c	NPC-like	SOX4	True	GBM formal four_state JSON
+c	NPC-like	SOX11	True	GBM formal four_state JSON
+c	NPC-like	MEIS2	True	GBM formal four_state JSON
+c	NPC-like	PROX1	True	GBM formal four_state JSON
+c	MES-like	HILPDA	True	GBM formal four_state JSON
+c	MES-like	CAV1	True	GBM formal four_state JSON
+c	MES-like	IGFBP5	True	GBM formal four_state JSON
+c	MES-like	CD44	True	GBM formal four_state JSON
+c	MES-like	IGFBP3	True	GBM formal four_state JSON
+c	MES-like	LOX	True	GBM formal four_state JSON
+c	MES-like	FGFR1	True	GBM formal four_state JSON
+c	MES-like	MGST1	True	GBM formal four_state JSON
+c	Vascular	PECAM1	False	existing identity/admixture markers
+c	Vascular	FLT1	False	existing identity/admixture markers
+c	Vascular	KDR	False	existing identity/admixture markers
+c	Vascular	ESAM	False	existing identity/admixture markers
+c	Vascular	RGS5	False	existing identity/admixture markers
+c	Vascular	PDGFRB	False	existing identity/admixture markers
+c	Vascular	ACTA2	False	existing identity/admixture markers
+c	Vascular	TAGLN	False	existing identity/admixture markers
+c	Immune	AIF1	False	existing identity/admixture markers
+c	Immune	FCER1G	False	existing identity/admixture markers
+c	Immune	CD68	False	existing identity/admixture markers
+c	Immune	CD163	False	existing identity/admixture markers
+c	Immune	TRAC	False	existing identity/admixture markers
+c	Immune	CD3G	False	existing identity/admixture markers
+c	Immune	CD2	False	existing identity/admixture markers
+d	Microglia-like	P2RY12	False	existing identity/review markers
+d	Microglia-like	CX3CR1	False	existing identity/review markers
+d	Microglia-like	GPR34	False	existing identity/review markers
+d	Macrophage-like	CD163	False	existing identity/review markers
+d	Macrophage-like	TGFBI	False	existing identity/review markers
+d	Macrophage-like	GPNMB	False	existing identity/review markers
+d	Shared myeloid	AIF1	False	existing identity/review markers
+d	Shared myeloid	FCER1G	False	existing identity/review markers
+d	Shared myeloid	CD68	False	existing identity/review markers
+d	Shared myeloid	CD14	False	existing identity/review markers
+d	T-like	TRAC	False	existing identity/review markers
+d	T-like	CD3G	False	existing identity/review markers
+d	T-like	CD2	False	existing identity/review markers

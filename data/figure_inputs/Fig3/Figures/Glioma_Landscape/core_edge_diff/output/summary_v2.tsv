@@ -1,0 +1,42 @@
+category	c_lower	c_effect	c_upper	c_FDR	c_R_k_hat	c_n_eff	level	cohort	n_pairs	c_lower_noout	c_effect_noout	c_upper_noout	c_FDR_noout	c_R_k_hat_noout	c_n_eff_noout	n_pairs_noout	mean_pp	n	n_dir	n_zero	main	noout	same_sign	robust
+Astrocyte	-0.4443	1.2747	3.2199	0.0286	0.9997	4298.6783	celltypes	Glioblastoma	8	-0.3467	1.6646	3.8604	0.0148	1.0000	4116.2570	8	1.4991	8	3	5	False	False	True	False
+Fibroblast	-3.4004	-1.6355	0.1326	0.0149	1.0000	2848.7446	celltypes	Glioblastoma	8	-3.2367	-1.1690	1.0133	0.0703	1.0033	2206.4656	8	-1.4349	8	3	2	False	False	True	False
+Macrophage	-2.5286	-1.6892	-0.8695	0.0001	1.0072	1000.9547	celltypes	Glioblastoma	8	-2.4111	-1.5519	-0.6345	0.0011	1.0027	1291.2861	8	-2.5903	8	5	0	True	True	True	True
+Microglia	0.1865	1.2743	2.3726	0.0062	1.0015	1374.6107	celltypes	Glioblastoma	8	0.3025	1.3484	2.4825	0.0040	0.9997	3016.9909	8	7.6460	8	7	1	True	True	True	True
+Neuron	0.8628	2.2112	3.5359	0.0011	1.0009	2819.2919	celltypes	Glioblastoma	8	0.9879	2.4534	3.8758	0.0005	1.0006	3423.5258	8	8.3284	8	7	1	True	True	True	True
+OPC	-0.8679	0.8536	2.9509	0.0747	1.0018	1666.6352	celltypes	Glioblastoma	8	-0.7644	1.0685	3.3651	0.0536	1.0001	3146.8035	8	0.4728	8	4	4	False	False	True	False
+Oligodendrocyte	-0.4781	0.6458	1.8148	0.0537	1.0000	2776.3810	celltypes	Glioblastoma	8	-0.4885	0.5879	1.8520	0.0890	1.0017	2499.1493	8	3.7760	8	6	1	False	False	True	False
+T cell	-2.7839	-1.8105	-0.8313	0.0004	1.0001	2946.6627	celltypes	Glioblastoma	8	-2.9704	-2.0517	-0.9979	0.0007	0.9995	3060.6639	8	-0.8906	8	4	0	True	True	True	True
+Tumour	-1.9025	-1.3713	-0.8760	0.0000	1.0015	2247.9833	celltypes	Glioblastoma	8	-2.6181	-1.7974	-1.0497	0.0000	1.0100	614.7234	8	-21.5606	8	7	0	True	True	True	True
+Vascular	-0.6065	0.1302	0.8565	0.1250	1.0026	2039.3083	celltypes	Glioblastoma	8	-1.6104	-0.7072	0.2466	0.0346	1.0054	1098.2120	8	4.7542	8	7	0	False	False	False	False
+Astrocyte	0.4073	1.1290	1.9007	0.0042	1.0000	3017.2299	celltypes	Astrocytoma	3	0.4073	1.1290	1.9007	0.0042	1.0000	3017.2299	3	4.2192	3	3	0	True	True	True	True
+Fibroblast	-1.6028	-0.1649	1.3055	0.2118	0.9993	4155.9784	celltypes	Astrocytoma	3	-1.6028	-0.1649	1.3055	0.2118	0.9993	4155.9784	3	-0.4917	3	1	1	False	False	True	False
+Macrophage	-2.2806	-1.2990	-0.1132	0.0112	1.0013	3534.8363	celltypes	Astrocytoma	3	-2.2806	-1.2990	-0.1132	0.0112	1.0013	3534.8363	3	-5.2248	3	2	0	True	True	True	True
+Microglia	-0.8601	-0.3693	0.1118	0.0649	1.0007	2806.6120	celltypes	Astrocytoma	3	-0.8601	-0.3693	0.1118	0.0649	1.0007	2806.6120	3	-2.8273	3	3	0	False	False	True	False
+Neuron	1.8289	2.6096	3.4608	0.0000	1.0020	2576.7405	celltypes	Astrocytoma	3	1.8289	2.6096	3.4608	0.0000	1.0020	2576.7405	3	16.1186	3	3	0	True	True	True	True
+Oligodendrocyte	-1.2717	-0.8109	-0.3526	0.0026	1.0005	2587.3464	celltypes	Astrocytoma	3	-1.2717	-0.8109	-0.3526	0.0026	1.0005	2587.3464	3	-5.1201	3	3	0	True	True	True	True
+Other myeloid	-1.3891	-0.3942	0.7155	0.1356	1.0000	3187.6183	celltypes	Astrocytoma	3	-1.3891	-0.3942	0.7155	0.1356	1.0000	3187.6183	3	-0.6929	3	1	0	False	False	True	False
+T cell	-2.2959	-0.5783	1.2668	0.1047	1.0015	1757.8209	celltypes	Astrocytoma	3	-2.2959	-0.5783	1.2668	0.1047	1.0015	1757.8209	3	-0.5131	3	2	0	False	False	True	False
+Tumour	-0.7429	-0.4011	-0.0728	0.0327	0.9999	2757.3858	celltypes	Astrocytoma	3	-0.7429	-0.4011	-0.0728	0.0327	0.9999	2757.3858	3	-5.8606	3	2	0	True	True	True	True
+Vascular	-0.4101	0.1890	0.7500	0.1778	0.9997	3415.5741	celltypes	Astrocytoma	3	-0.4101	0.1890	0.7500	0.1778	0.9997	3415.5741	3	0.3926	3	1	0	False	False	True	False
+Astrocyte	-1.0200	-0.6294	-0.2431	0.0073	1.0007	3275.3008	celltypes	Oligodendroglioma	6	-0.8318	-0.2587	0.3106	0.1669	1.0034	2432.9519	6	3.3214	6	2	0	True	False	False	False
+Fibroblast	-0.1155	0.5706	1.2747	0.0402	0.9997	3057.0098	celltypes	Oligodendroglioma	6	-0.2183	0.5992	1.3767	0.0829	0.9999	2978.9875	6	0.9389	6	5	0	False	False	True	False
+Macrophage	-1.3496	-0.2480	1.0338	0.1970	1.0009	3374.2550	celltypes	Oligodendroglioma	6	-1.4788	-0.2683	1.2022	0.2903	0.9999	2606.4943	6	0.0414	6	2	1	False	False	False	False
+Microglia	-1.0017	-0.4182	0.1321	0.0760	1.0018	2795.7804	celltypes	Oligodendroglioma	6	-0.8597	-0.2286	0.4225	0.3118	0.9999	3402.0944	6	0.5529	6	3	0	False	False	False	False
+Neuron	1.0917	2.0000	2.8475	0.0003	1.0004	2569.0980	celltypes	Oligodendroglioma	6	-0.1339	0.9785	2.1212	0.0493	1.0032	2652.4193	6	2.3182	6	5	0	True	False	True	False
+Oligodendrocyte	-0.6930	-0.0109	0.7057	0.2540	1.0001	2567.3076	celltypes	Oligodendroglioma	6	-0.5030	0.2509	1.0579	0.2228	1.0001	3480.3157	6	3.7542	6	2	0	False	False	False	False
+T cell	-1.3711	-0.3516	0.9300	0.1585	1.0004	2483.1788	celltypes	Oligodendroglioma	6	-1.5021	-0.2623	1.1544	0.2618	1.0015	1907.8774	6	0.0436	6	0	1	False	False	False	False
+Tumour	-1.0637	-0.6770	-0.3084	0.0030	1.0015	2837.6567	celltypes	Oligodendroglioma	6	-1.1994	-0.7010	-0.2418	0.0160	1.0013	2705.9519	6	-11.9954	6	3	0	True	True	True	True
+Vascular	-0.7042	-0.2824	0.1720	0.1207	0.9998	3391.2232	celltypes	Oligodendroglioma	6	-0.6725	-0.1820	0.3890	0.3363	1.0009	3130.8450	6	1.0249	6	1	0	False	False	False	False
+AC-like	-0.3078	0.5235	1.4345	0.0589	1.0209	308.8418	states	Glioblastoma	8	-0.3078	0.5235	1.4345	0.0589	1.0209	308.8418	8	2.5424	8	5	0	False	False	True	False
+MES-like	-4.0581	-3.3110	-2.3550	0.0000	1.0016	2515.1424	states	Glioblastoma	8	-4.0581	-3.3110	-2.3550	0.0000	1.0016	2515.1424	8	-37.2319	8	6	0	True	True	True	True
+NPC-like	0.8159	1.7364	2.5664	0.0000	1.0247	360.9415	states	Glioblastoma	8	0.8159	1.7364	2.5664	0.0000	1.0247	360.9415	8	22.7853	8	7	0	True	True	True	True
+OPC-like	0.3183	1.0249	1.7328	0.0039	1.0034	2359.0233	states	Glioblastoma	8	0.3183	1.0249	1.7328	0.0039	1.0034	2359.0233	8	11.9043	8	4	0	True	True	True	True
+AC-like	-0.6739	-0.0192	0.5140	0.3212	0.9991	2914.2567	states	Astrocytoma	3	-0.6739	-0.0192	0.5140	0.3212	0.9991	2914.2567	3	-3.9909	3	2	0	False	False	True	False
+MES-like	-0.5165	0.1979	0.9200	0.1860	1.0021	2088.6667	states	Astrocytoma	3	-0.5165	0.1979	0.9200	0.1860	1.0021	2088.6667	3	0.4453	3	1	0	False	False	True	False
+NPC-like	0.2665	0.8208	1.2963	0.0163	0.9998	2794.6170	states	Astrocytoma	3	0.2665	0.8208	1.2963	0.0163	0.9998	2794.6170	3	14.0942	3	3	0	True	True	True	True
+OPC-like	-1.7109	-0.9965	-0.1048	0.0278	0.9998	2262.3406	states	Astrocytoma	3	-1.7109	-0.9965	-0.1048	0.0278	0.9998	2262.3406	3	-10.5485	3	3	0	True	True	True	True
+AC-like	0.4703	0.9359	1.3946	0.0009	1.0012	2126.9278	states	Oligodendroglioma	6	0.4703	0.9359	1.3946	0.0009	1.0012	2126.9278	6	20.9577	6	5	0	True	True	True	True
+MES-like	-0.4392	0.0431	0.5635	0.3514	1.0006	3182.9401	states	Oligodendroglioma	6	-0.4392	0.0431	0.5635	0.3514	1.0006	3182.9401	6	-1.2423	6	4	0	False	False	False	False
+NPC-like	-1.6363	-1.0876	-0.6465	0.0000	1.0020	1481.3537	states	Oligodendroglioma	6	-1.6363	-1.0876	-0.6465	0.0000	1.0020	1481.3537	6	-21.3976	6	4	0	True	True	True	True
+OPC-like	-0.2714	0.1102	0.5392	0.2240	1.0000	2622.5345	states	Oligodendroglioma	6	-0.2714	0.1102	0.5392	0.2240	1.0000	2622.5345	6	1.6822	6	4	0	False	False	True	False

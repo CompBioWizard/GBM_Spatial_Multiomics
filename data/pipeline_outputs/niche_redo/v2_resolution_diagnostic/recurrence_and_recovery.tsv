@@ -1,0 +1,13 @@
+resolution	niche	substantial_patients	heldout_Jaccard_median	heldout_Jaccard_min	patients_recovered_Jaccard_ge_half	Jaccard_half_is	patient_values
+k5	1	5	0.8147368421052632	0.2828685258964143	4	descriptive diagnostic cutoff, not prevalidated biological acceptance	GBM1:0.815; GBM10:0.959; GBM5:0.772; GBM6:0.283; GBM9:0.878
+k5	2	6	0.8871346535101994	0.3857142857142857	5	descriptive diagnostic cutoff, not prevalidated biological acceptance	GBM1:0.648; GBM3:1.000; GBM5:0.997; GBM6:0.386; GBM7:0.942; GBM9:0.832
+k5	3	4	0.6847754754264788	0.2112676056338028	2	descriptive diagnostic cutoff, not prevalidated biological acceptance	GBM1:0.463; GBM10:0.211; GBM4:0.907; GBM9:1.000
+k5	4	5	0.90234375	0.7891061452513967	5	descriptive diagnostic cutoff, not prevalidated biological acceptance	GBM1:0.789; GBM10:0.902; GBM2:0.984; GBM7:0.896; GBM9:0.908
+k5	5	5	0.5947368421052631	0.2324324324324324	4	descriptive diagnostic cutoff, not prevalidated biological acceptance	GBM10:0.829; GBM5:0.500; GBM6:0.232; GBM7:0.595; GBM9:0.805
+k7	1	4	0.7941334733250214	0.2942708333333333	3	descriptive diagnostic cutoff, not prevalidated biological acceptance	GBM1:0.865; GBM10:0.862; GBM5:0.294; GBM9:0.727
+k7	2	5	0.8983420593368238	0.7263513513513513	5	descriptive diagnostic cutoff, not prevalidated biological acceptance	GBM1:0.784; GBM3:0.998; GBM5:0.941; GBM7:0.898; GBM9:0.726
+k7	3	5	0.9113924050632912	0.4891304347826087	4	descriptive diagnostic cutoff, not prevalidated biological acceptance	GBM1:0.762; GBM10:0.911; GBM2:0.977; GBM7:0.913; GBM9:0.489
+k7	4	3	0.9217462932454696	0.865979381443299	3	descriptive diagnostic cutoff, not prevalidated biological acceptance	GBM1:0.866; GBM4:0.922; GBM9:0.993
+k7	5	4	0.4760047281323877	0.3187250996015936	2	descriptive diagnostic cutoff, not prevalidated biological acceptance	GBM1:0.430; GBM5:0.648; GBM6:0.319; GBM7:0.522
+k7	6	3	0.4615384615384615	0.035234899328859	1	descriptive diagnostic cutoff, not prevalidated biological acceptance	GBM1:0.740; GBM7:0.462; GBM9:0.035
+k7	7	1	0.0	0.0	0	descriptive diagnostic cutoff, not prevalidated biological acceptance	GBM10:0.000

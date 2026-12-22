@@ -1,0 +1,242 @@
+{
+ "description": "Single configuration of the GBM pipeline. Every step reads its inputs, cohort and seed from here. Paths are relative to the project root.",
+ "inputs": {
+  "xenium_40core_h5ad": "HE_Xenium_Dissections/Xenium_Dissections/xenium_40core_dissected_raw_counts.h5ad",
+  "xenium_40core_script": "HE_Xenium_Dissections/Xenium_Dissections/00_reproduce_xenium_40core_dissection.py",
+  "xenium_raw_dir": "Xenium Dataset",
+  "legacy_annotation_h5ad": "gbm/outputs/annotation_v3_20261001/GBM_0923_reviewed_annotated_v3.h5ad",
+  "gene_set": "State/GENE_SET_v1.1.json",
+  "he_cell_pool": "embeddings/cell_pool_16um.parquet",
+  "he_image_dir": "HE_Xenium_Dissections/HE_Dissections/highres_ome_tiff",
+  "legacy_anchor_dir": "Anchor/gbm"
+ },
+ "cohort": {
+  "tumor_prefix": "GBM",
+  "spot_column": "spot_id",
+  "excluded_patients": {
+   "GBM8": {
+    "reason": "IDH2-mutant without 1p/19q codeletion (manuscript Table 1): Astrocytoma, IDH-mutant, CNS WHO grade 4 under WHO CNS5 (2021), not IDH-wildtype glioblastoma.",
+    "decision": "Excluded from all analyses (neither in the glioblastoma nor in the astrocytoma group)."
+   }
+  },
+  "excluded_spots": {
+   "GBM2_Edge": {
+    "reason": "Low RNA quality: median 11 transcripts per cell, 74% of cells below 20 transcripts (other GBM cores: median 70-312). Excluded as a whole core; 2,198 of its 3,773 cells would pass the cell-level QC.",
+    "decision": "Excluded as a whole core before the annotation."
+   }
+  }
+ },
+ "seed": 20261001,
+ "qc": {
+  "features": "Gene Expression",
+  "min_total_counts": 10,
+  "min_genes": 6,
+  "source": "Annotation_Final/GBM_pre_reclustering_run_manifest.json (low_total_counts 10, low_detected_genes 6)"
+ },
+ "clustering": {
+  "normalize_target_sum": 10000,
+  "log1p": true,
+  "scale_max_value": 10,
+  "n_pcs": 50,
+  "pca_svd_solver": "arpack",
+  "n_neighbors": 15,
+  "leiden_resolutions": [
+   0.5,
+   1.0,
+   1.5,
+   2.0
+  ],
+  "leiden_parameters": {
+   "flavor": "leidenalg",
+   "directed": true,
+   "n_iterations": -1,
+   "use_weights": true
+  },
+  "random_state": 123,
+  "harmony": false,
+  "highly_variable_genes": "not used (all 361 panel genes)",
+  "source": "same steps and parameters as Annotation_Final/GBM_PreReclustering_Reproducible.ipynb (no attempt to reproduce its exact clusters)",
+  "main_resolution": 1.5,
+  "main_resolution_note": "First-round review on the r1.5 partition; the final partition is frozen after review (sub-clustering where needed)."
+ },
+ "screen": {
+  "display_cutoff_share": 0.1,
+  "note": "Display cut-off only (which patients / r2 pieces are listed in the main table and drawn in the piece dot plot); full data are always written."
+ },
+ "subclustering": {
+  "status": "Main partition: this pipeline's parameters with local scaling; sensitivity variants are reported as ARI only.",
+  "start": "raw counts (layers['counts']) of the parent's QC-passed cells",
+  "features": "all 361 panel genes; genes with zero counts in the parent are dropped",
+  "normalize_target_sum": 10000,
+  "log1p": true,
+  "scale_max_value": 10,
+  "n_pcs": 50,
+  "n_pcs_rule": "min(50, n_cells - 1, n_genes - 1)",
+  "pca_svd_solver": "arpack",
+  "n_neighbors": 15,
+  "candidate_resolutions": [
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "leiden_parameters": {
+   "flavor": "leidenalg",
+   "directed": true,
+   "n_iterations": -1,
+   "use_weights": true
+  },
+  "random_state": 123,
+  "one_graph_per_parent": "PCA and neighbour graph built once per parent and reused for all four resolutions",
+  "coverage_rule": "A parent that is not sub-clustered stays one final unit; a sub-clustered parent is replaced completely by its chosen children; every QC-passed cell belongs to exactly one final unit; QC exclusions are recorded separately.",
+  "neighbors_method": "exact Euclidean (scanpy neighbors with transformer='sklearn'); the global step used scanpy's default approximate neighbours",
+  "sensitivity": {
+   "use": "agreement only: ARI against the main partition at the chosen resolution, plus per-cell labels of every variant saved for tracing; not separate review objects",
+   "variants": [
+    {
+     "name": "scale_30pcs",
+     "scale": true,
+     "n_pcs": 30
+    },
+    {
+     "name": "noscale_50pcs",
+     "scale": false,
+     "n_pcs": 50
+    },
+    {
+     "name": "depth_regressed",
+     "scale": true,
+     "n_pcs": 50,
+     "regress_out": "log1p of the cell's 361-gene counts, before scaling"
+    }
+   ],
+   "depth_regressed_note": "perturbation diagnostic only: linear regression may also remove real programs, so a low ARI does not prove the main partition is technical and never changes a call automatically"
+  },
+  "depth_diagnostics": "Per parent and per sub-cluster: median counts / genes / top7_fraction, and Spearman |rho| between the first PCs and the cell's 361-gene counts. In most parents one of the first two local PCs correlates strongly with RNA total (C0 0.87, C1 0.94, C5 0.80, C2 PC2 0.71), but PC1 explains only ~2-5% of the variance; this may influence the partition and does not by itself prove technical clusters.",
+  "review_guidance": "Prefer the lowest resolution that separates clear multi-gene lineage or program differences; a split whose children differ only in depth or only in patient is not accepted and the parent stays whole.",
+  "previous_implementation": "0920/recluster_review.py (checked against the code): log1p centred but not scaled, locally variable genes, full SVD, <= 30 PCs, exact sklearn Euclidean neighbours, undirected Leiden, seed 920, stability perturbations (k 10 / 25, seed + 1, ARI)."
+ },
+ "review": {
+  "anchor_candidates": "gbm/pipeline/review/anchor_candidates.tsv",
+  "anchor_candidates_note": "23 candidate sub-clusters (12 tumor, 11 non-tumor) chosen from the local sub-clusters (subcluster/local/) by markers. Within one parent all candidates come from one resolution so that they are disjoint. Candidates only: each is confirmed or dropped after inspection of the H&E tiles; a candidate is not a final annotation unit.",
+  "tiles": {
+   "tiles_per_unit": 16,
+   "roi_min_share": 0.05,
+   "min_tiles_per_roi": 2,
+   "max_rois": 8,
+   "tile_px": 64,
+   "context_px": 256,
+   "um_per_px": 0.25,
+   "display_scale": 4,
+   "sampling": "Cells of the unit present in the H&E cell pool (matched CellViT nucleus <= 5 um, embeddings/CELL_POOL_MANIFEST.json). Stratified by ROI: every ROI holding >= roi_min_share of the unit's cells (all cells, not only pooled ones) and having pooled cells gets at least min_tiles_per_roi tiles (at most max_rois ROIs, largest first); the remaining tiles are allocated in proportion to the unit's cells per ROI (largest remainder), never more than the ROI's pooled cells; uniform random without replacement within an ROI. RNG per unit: numpy default_rng([seed, crc32(unit)]), so the draw does not depend on the order of the list.",
+   "tile": "64 x 64 px at 0.25 um/px = 16 um, centred on the matched H&E nucleus, white padding outside the image (as embeddings/scripts/extract_three.py); context 256 px = 64 um with a green box marking the 16 um tile; cyan ticks mark the matched nucleus centre on both"
+  },
+  "parent_review": {
+   "status": "Three ratios are read for each unit: lineage share relative to the observed tumor-anchor maximum, to the tumor-anchor median, and to the lineage anchor.",
+   "tumor_ceiling": "observed maximum lineage share among the confirmed tumor anchors (reported with its source anchor, the second highest and the tumor-anchor median); a ratio below 1 does not clear a unit; the full lineage gene set is always checked",
+   "normal_level_anchors": {
+    "normal_astro": [
+     "C11_r0.6_R3"
+    ],
+    "oligo": [
+     "C14_r0.8_R3"
+    ],
+    "neuron": [
+     "C11_r0.6_R4",
+     "C11_r0.6_R5"
+    ],
+    "myeloid": [
+     "C20_r0.8_R4",
+     "C12_r0.8_R4"
+    ],
+    "vascular": [
+     "C7_r0.8_R0",
+     "C7_r0.8_R4"
+    ],
+    "fibro": [
+     "C6_r0.8_R3"
+    ],
+    "T_cell": [
+     "C21_r0.8_R0"
+    ]
+   },
+   "key_genes": [
+    "EGFR",
+    "PTPRZ1",
+    "SOX2",
+    "NES",
+    "OLIG2",
+    "AQP4",
+    "WIF1",
+    "S100A1",
+    "SPON1",
+    "CXCL14",
+    "APOE",
+    "TSPAN7",
+    "GJA1",
+    "VCAN",
+    "IGFBP5",
+    "CCND2",
+    "PDGFRA",
+    "CSPG4",
+    "SOX10",
+    "SOX4",
+    "SOX11",
+    "CD24",
+    "MOBP",
+    "ERMN",
+    "UGT8",
+    "CLDN11",
+    "SLC17A7",
+    "CAMK2A",
+    "GAD1",
+    "GAD2",
+    "AIF1",
+    "CD68",
+    "P2RY12",
+    "PTPRC",
+    "PECAM1",
+    "RGS5",
+    "ACTA2",
+    "TAGLN",
+    "COL1A1",
+    "TRAC",
+    "CD3G",
+    "CD2",
+    "TOP2A",
+    "MKI67",
+    "HILPDA",
+    "CD44",
+    "COL3A1",
+    "DCN",
+    "PDGFRB",
+    "OLIG1",
+    "BCAN"
+   ],
+   "gene_references": {
+    "normal_OPC": {
+     "anchors": [
+      "C11_r0.6_R6"
+     ],
+     "genes": [
+      "PDGFRA",
+      "CSPG4",
+      "SOX10"
+     ]
+    }
+   },
+   "he_similarity_use": "descriptive only, to guide visual inspection; not evidence for a malignant or non-malignant call (no within-ROI evidence that normal-brain lineages and tumor are separable)"
+  }
+ },
+ "he_similarity": {
+  "models": [
+   "Phikon-v2",
+   "UNI2-h",
+   "Virchow2"
+  ],
+  "embedding_dir": "embeddings/{model}/16um/parts",
+  "min_cells": 20,
+  "min_cells_validation": 40,
+  "definitions": "centroid = mean of raw embeddings of the unit's pooled cells (no PCA, no scaling); similarity = raw cosine of two centroids; models never averaged; anchor centroids use only anchor cells not in the query unit; validation = nearest-centroid assignment with cross-fitted random halves within an ROI (no training, no AUROC)"
+ }
+}

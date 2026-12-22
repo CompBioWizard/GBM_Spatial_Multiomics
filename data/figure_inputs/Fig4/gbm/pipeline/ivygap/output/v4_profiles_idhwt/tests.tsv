@@ -1,0 +1,7 @@
+contrast	group	mean_diff_z	n_tumours	n_positive	pvalue	padj
+PAN vs CT	Tumour Core program	1.049	8	8	0.007812	0.01172
+PAN vs CT	Macrophage-only Core	-0.2828	8	1	0.1094	0.1094
+PAN vs CT	Edge	-1.013	8	0	0.007812	0.01172
+Edge-like vs Core-like	Tumour Core program	-1.083	7	0	0.01562	0.02344
+Edge-like vs Core-like	Macrophage-only Core	-0.9695	7	0	0.01562	0.02344
+Edge-like vs Core-like	Edge	0.1135	7	5	0.2188	0.2188

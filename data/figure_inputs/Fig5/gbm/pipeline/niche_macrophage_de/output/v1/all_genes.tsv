@@ -1,0 +1,362 @@
+gene	prefiltered_out	tested	baseMean	log2FC	lfcSE	stat	pvalue	padj	log2FC_shrunk_normal	n_patients	n_same_direction	lineage_marker	lineage_marker_flag	highest_type	fold_highest_vs_macrophage	expression_flag	possible_spillover	de_gene	direction
+ABCC9	False	True	50.06	0.3986	0.4326	0.9214	0.3569	0.6398	0.2571	4	3		False	normal astrocyte	3.376	False	False	False	S4-up
+ACTA2	False	True	197.6	0.5003	0.2969	1.685	0.09195	0.2886	0.4171	4	4	vascular	True	vascular	4.016	False	True	False	S4-up
+ADAMTS12	True	False								4			False	fibroblast-like	6.623	True	True	False	S1S2-up
+ADAMTS16	True	False								4			False	neuron	5.331	True	True	False	S1S2-up
+ADAMTS3	False	True	15.69	-0.3832	0.5216	-0.7346	0.4626		-0.2142	4	3		False	OPC-like	2.36	False	False	False	S1S2-up
+ADRA1A	False	True	24.65	-1.08	0.4153	-2.6	0.009324		-0.7561	4	4		False	AC-like	2.639	False	False	False	S1S2-up
+ADRA1B	True	False								4			False	neuron	8.833	True	True	False	S1S2-up
+AGER	True	False								4			False	NPC-like	1.576	False	False	False	S1S2-up
+AIF1	False	True	509.6	0.09178	0.2196	0.4179	0.676	0.8974	0.0814	4	3	myeloid	False	microglia-like	1.562	False	False	False	S4-up
+ALK	False	True	14.08	-0.4927	0.5088	-0.9684	0.3329		-0.27	4	4		False	AC-like	3.518	False	False	False	S1S2-up
+ANGPT1	False	True	33.11	0.1161	0.3819	0.3039	0.7612	0.9391	0.09261	4	3		False	NPC-like	2.773	False	False	False	S4-up
+ANK1	False	True	9.238	0.3259	0.5823	0.5596	0.5757		0.1916	4	3		False	neuron	8.055	True	True	False	S4-up
+ANKRD18A	True	False								4			False	oligodendrocyte	11.19	True	True	False	S1S2-up
+ANO3	True	False								4			False	neuron	5.363	True	True	False	S1S2-up
+ANPEP	True	False								4			False	fibroblast-like	2.964	False	False	False	S1S2-up
+ANXA1	False	True	641.1	0.7054	0.2273	3.103	0.001916	0.02338	0.6248	4	4		False	MES-like	1.257	False	False	True	S4-up
+APOE	False	True	1333	-0.05223	0.2216	-0.2356	0.8137	0.9544	-0.04527	4	3		False	microglia-like	1.534	False	False	False	S1S2-up
+APP	False	True	585	0.3723	0.2689	1.384	0.1663	0.4007	0.3165	4	3		False	neuron	2.97	False	False	False	S4-up
+AQP4	False	True	1094	-0.864	0.3341	-2.586	0.009704	0.06342	-0.6729	4	3		False	normal astrocyte	3.381	False	False	False	S1S2-up
+ARHGAP24	False	True	56.58	0.1987	0.3172	0.6265	0.531	0.7689	0.1579	4	3		False	microglia-like	1.951	False	False	False	S4-up
+ATP2C2	True	False								4			False	normal OPC	18.18	True	True	False	S1S2-up
+AXL	False	True	123.9	-0.04983	0.2726	-0.1828	0.855	0.9607	-0.03595	4	3		False	microglia-like	2.1	False	False	False	S1S2-up
+B4GALNT1	False	True	44.35	-0.1044	0.37	-0.2821	0.7778	0.9427	-0.07185	4	2		False	NPC-like	19	True	True	False	S1S2-up
+BCAN	False	True	239	-1.735	0.387	-4.483	7.355e-06	0.0001496	-1.255	4	4		False	normal OPC	5.394	True	True	True	S1S2-up
+BGN	False	True	52.36	0.7906	0.3586	2.205	0.02748	0.1201	0.6029	4	3		False	fibroblast-like	8.626	True	True	False	S4-up
+BMI1	False	True	138.6	0.1948	0.2707	0.7193	0.4719	0.7302	0.1793	4	3		False	neuron	1.727	False	False	False	S4-up
+BRINP3	False	True	40.95	-0.5221	0.4379	-1.192	0.2331	0.4884	-0.3571	4	2		False	normal OPC	4.876	False	False	False	S1S2-up
+BTBD11	False	True	34.5	-0.3291	0.4647	-0.7082	0.4788	0.7302	-0.1571	4	3		False	neuron	1.331	False	False	False	S1S2-up
+C1QL3	True	False								4			False	neuron	56.04	True	True	False	S1S2-up
+C1orf162	False	True	274.8	0.3235	0.2357	1.373	0.1699	0.4007	0.2861	4	3		False	macrophage-like	1	False	False	False	S4-up
+CALCRL	False	True	36.95	-0.05352	0.3582	-0.1494	0.8812	0.9685	-0.04057	4	3		False	vascular	7.976	True	True	False	S1S2-up
+CAMK2A	False	True	11.62	-0.3594	0.7104	-0.5059	0.6129		-0.05895	4	3	neuron	True	neuron	61.31	True	True	False	S1S2-up
+CAMK2D	False	True	170.6	0.2705	0.2773	0.9757	0.3292	0.6125	0.2398	4	3		False	MES-like	1.482	False	False	False	S4-up
+CAPG	False	True	134.6	0.1674	0.3109	0.5385	0.5902	0.8263	0.1475	4	3		False	microglia-like	1.22	False	False	False	S4-up
+CAPN3	False	True	10.42	0.0414	0.5352	0.07736	0.9383		0.01963	4	3		False	oligodendrocyte	23.58	True	True	False	S4-up
+CAV1	False	True	256.2	2.045	0.3229	6.334	2.391e-10	8.75e-09	1.603	4	4		False	MES-like	2.155	False	False	True	S4-up
+CCK	True	False								4			False	neuron	145.1	True	True	False	S1S2-up
+CCKBR	True	False								4			False	neuron	16.76	True	True	False	S1S2-up
+CCL4	False	True	153.8	-0.02667	0.2684	-0.09936	0.9208	0.9685	-0.02311	4	2		False	T-like	2.057	False	False	False	S1S2-up
+CCL5	True	False								4			False	T-like	37.53	True	True	False	S1S2-up
+CCNA1	True	False								4			False	neuron	4.685	False	False	False	S1S2-up
+CCNB2	False	True	20.94	-0.7671	0.451	-1.701	0.08899		-0.4927	4	4		False	NPC-like	1.483	False	False	False	S1S2-up
+CCND1	False	True	82.55	-0.1841	0.296	-0.6219	0.534	0.7689	-0.1478	4	2		False	normal OPC	2.71	False	False	False	S1S2-up
+CCND2	False	True	879.6	0.007294	0.2503	0.02914	0.9768	0.9915	0.005937	4	2		False	NPC-like	2.396	False	False	False	S4-up
+CCNE1	False	True	12.4	-0.5228	0.5323	-0.9821	0.3261		-0.2953	4	3		False	AC-like	1.86	False	False	False	S1S2-up
+CD14	False	True	135.8	0.2602	0.3287	0.7918	0.4285	0.676	0.2202	4	3	myeloid	False	macrophage-like	1	False	False	False	S4-up
+CD163	False	True	534.6	0.1928	0.2999	0.643	0.5202	0.7677	0.1677	4	2	myeloid	False	macrophage-like	1	False	False	False	S4-up
+CD2	True	False								4		T_cell	True	T-like	45.8	True	True	False	S1S2-up
+CD24	False	True	149.1	0.1369	0.2791	0.4906	0.6237	0.8455	0.1177	4	2		False	NPC-like	4.001	False	False	False	S4-up
+CD36	False	True	7.568	0.5938	0.6996	0.8489	0.396		0.2654	4	3		False	vascular	3.123	False	False	False	S4-up
+CD3G	True	False								4		T_cell	True	T-like	42.72	True	True	False	S1S2-up
+CD4	False	True	168.6	-0.003931	0.2737	-0.01436	0.9885	0.9915	-0.003892	4	2		False	microglia-like	1.272	False	False	False	S1S2-up
+CD44	False	True	914.4	1.007	0.2295	4.386	1.153e-05	0.0002111	0.8936	4	4		False	MES-like	1.408	False	False	True	S4-up
+CD47	False	True	213.2	0.4267	0.2278	1.873	0.06108	0.2105	0.3785	4	4		False	oligodendrocyte	2.347	False	False	False	S4-up
+CD48	False	True	36.92	0.3129	0.3664	0.8541	0.3931	0.6422	0.245	4	3		False	T-like	5.521	True	True	False	S4-up
+CD52	True	False								4			False	T-like	13.97	True	True	False	S1S2-up
+CD68	False	True	241.7	0.579	0.2739	2.114	0.03449	0.1421	0.4896	4	4	myeloid	False	macrophage-like	1	False	False	False	S4-up
+CD83	False	True	51.4	-0.3198	0.3897	-0.8208	0.4117	0.661	-0.2142	4	2		False	macrophage-like	0.9999	False	False	False	S1S2-up
+CD86	False	True	116.1	0.3281	0.2541	1.291	0.1966	0.4389	0.2831	4	4		False	microglia-like	1.28	False	False	False	S4-up
+CDH1	True	False								4			False	oligodendrocyte	4.001	False	False	False	S1S2-up
+CDH12	True	False								4			False	neuron	6.35	True	True	False	S1S2-up
+CDH4	False	True	25.52	-0.4442	0.4246	-1.046	0.2955		-0.3048	4	3		False	OPC-like	3.614	False	False	False	S1S2-up
+CDH6	False	True	26.13	-0.2295	0.486	-0.4723	0.6367		-0.1141	4	2		False	vascular	8.083	True	True	False	S1S2-up
+CDK1	False	True	29.72	-0.4729	0.4077	-1.16	0.2461		-0.3076	4	3		False	AC-like	1.312	False	False	False	S1S2-up
+CDK6	False	True	102	-0.2343	0.2693	-0.8702	0.3842	0.6422	-0.1983	4	4		False	OPC-like	3.292	False	False	False	S1S2-up
+CEMIP	False	True	41.88	0.06883	0.5708	0.1206	0.904	0.9685	0.239	4	1		False	fibroblast-like	7.849	True	True	False	S4-up
+CEMIP2	False	True	58.4	0.6258	0.3628	1.725	0.08454	0.2763	0.4899	4	3		False	vascular	3.484	False	False	False	S4-up
+CENPF	False	True	66.82	-0.8739	0.3676	-2.377	0.01745	0.09395	-0.6352	4	4		False	NPC-like	1.718	False	False	False	S1S2-up
+CHODL	True	False								4			False	neuron	1.621	False	False	False	S1S2-up
+CLDN11	False	True	63.96	0.1269	0.424	0.2992	0.7648	0.9391	0.06916	4	2	mature_oligodendrocyte	True	oligodendrocyte	19.94	True	True	False	S4-up
+CNDP1	True	False								4			False	oligodendrocyte	89.76	True	True	False	S1S2-up
+CNTN2	True	False								4			False	oligodendrocyte	54.35	True	True	False	S1S2-up
+CNTNAP3B	False	True	50.24	0.4898	0.3593	1.363	0.1729	0.4007	0.396	4	4		False	MES-like	4.503	False	False	False	S4-up
+COL12A1	False	True	24.32	-0.2915	0.4564	-0.6386	0.5231		-0.233	4	2		False	fibroblast-like	8.353	True	True	False	S1S2-up
+COL1A1	False	True	228.4	-0.9351	0.4657	-2.008	0.04464	0.1667	-0.3901	4	3	fibroblast	True	fibroblast-like	24.65	True	True	False	S1S2-up
+COL25A1	True	False								4			False	neuron	3.466	False	False	False	S1S2-up
+COL3A1	False	True	206.6	-0.5948	0.5411	-1.099	0.2716	0.5475	-0.08925	4	2	fibroblast	True	fibroblast-like	23.39	True	True	False	S1S2-up
+COL4A1	False	True	179.5	-0.01328	0.2368	-0.05608	0.9553	0.9866	-0.01197	4	3		False	vascular	13.36	True	True	False	S1S2-up
+CORO1A	False	True	91.79	0.06239	0.2873	0.2171	0.8281	0.9544	0.05155	4	2		False	T-like	2.572	False	False	False	S4-up
+CRHBP	True	False								4			False	neuron	9.772	True	True	False	S1S2-up
+CRYM	True	False								4			False	neuron	29.34	True	True	False	S1S2-up
+CSPG4	False	True	11.96	-0.1567	0.5037	-0.3111	0.7558		-0.1003	4	3		False	normal OPC	9.191	True	True	False	S1S2-up
+CTNNA3	True	False								4			False	oligodendrocyte	15.14	True	True	False	S1S2-up
+CTSH	False	True	155.9	-0.08015	0.2565	-0.3125	0.7546	0.9391	-0.06815	4	3		False	microglia-like	1.166	False	False	False	S1S2-up
+CTSS	False	True	201.7	0.12	0.2537	0.4731	0.6361	0.856	0.1029	4	3		False	microglia-like	1.323	False	False	False	S4-up
+CUX2	True	False								4			False	neuron	49.15	True	True	False	S1S2-up
+CX3CR1	False	True	120	-0.9677	0.3194	-3.03	0.002446	0.02785	-0.7669	4	4	myeloid	False	microglia-like	4.317	False	False	True	S1S2-up
+CXCL14	False	True	117	0.4174	0.318	1.312	0.1894	0.4279	0.3666	4	4		False	normal astrocyte	5.77	True	True	False	S4-up
+CXCR4	False	True	134.5	0.5755	0.3542	1.625	0.1043	0.3077	0.4433	4	3		False	T-like	2.769	False	False	False	S4-up
+CYTIP	False	True	55.53	1.249	0.3805	3.281	0.001033	0.0135	0.9118	4	4		False	T-like	3.811	False	False	True	S4-up
+DCN	False	True	213.5	-0.7582	0.529	-1.433	0.1518	0.3857	-0.1503	4	3	fibroblast	True	fibroblast-like	6.308	True	True	False	S1S2-up
+DDR2	False	True	43.38	0.6616	0.3399	1.946	0.0516	0.1872	0.5018	4	4		False	fibroblast-like	2.105	False	False	False	S4-up
+DNER	False	True	258	0.0634	0.3487	0.1819	0.8557	0.9607	0.05013	4	1		False	normal OPC	2.983	False	False	False	S4-up
+EFHD1	False	True	50.76	-0.3378	0.3158	-1.07	0.2847	0.5542	-0.2728	4	4		False	oligodendrocyte	9.812	True	True	False	S1S2-up
+EGFR	False	True	618.1	0.2597	0.3643	0.713	0.4759	0.7302	0.2108	4	2		False	OPC-like	6.478	True	True	False	S4-up
+ELOVL2	False	True	93.46	-0.6738	0.4565	-1.476	0.14	0.3857	-0.4469	4	3		False	AC-like	2.683	False	False	False	S1S2-up
+ENG	False	True	142	0.3306	0.2758	1.199	0.2307	0.4884	0.2801	4	3		False	vascular	3.731	False	False	False	S4-up
+ERBB2	False	True	54.06	-0.07145	0.3159	-0.2262	0.821	0.9544	-0.05346	4	2		False	normal astrocyte	1.596	False	False	False	S1S2-up
+ERBB3	False	True	28.82	-1.196	0.4833	-2.475	0.01331		-0.7648	4	4		False	normal OPC	19.55	True	True	False	S1S2-up
+ERMN	False	True	17.06	-0.4562	0.4621	-0.9872	0.3236		-0.3031	4	3	mature_oligodendrocyte	True	oligodendrocyte	59.23	True	True	False	S1S2-up
+ESAM	True	False								4		vascular	True	vascular	29.49	True	True	False	S1S2-up
+EYA4	False	True	21.8	0.4517	0.4306	1.049	0.2941		0.3245	4	4		False	MES-like	3.127	False	False	False	S4-up
+EZH2	False	True	82.06	-0.2841	0.3257	-0.8723	0.3831	0.6422	-0.2097	4	3		False	AC-like	1.534	False	False	False	S1S2-up
+FASLG	True	False								4			False	T-like	7.436	True	True	False	S1S2-up
+FBLN1	False	True	69.81	0.04765	0.3909	0.1219	0.903	0.9685	0.0921	4	1		False	fibroblast-like	4.156	False	False	False	S4-up
+FCER1G	False	True	676.7	0.2862	0.2335	1.226	0.2202	0.4741	0.2535	4	4	myeloid	False	macrophage-like	1	False	False	False	S4-up
+FCGR1A	False	True	271.6	-0.05308	0.24	-0.2212	0.825	0.9544	-0.04744	4	2		False	microglia-like	2.275	False	False	False	S1S2-up
+FCGR3A	False	True	572.4	0.08671	0.2136	0.406	0.6847	0.9015	0.0779	4	3		False	microglia-like	1.404	False	False	False	S4-up
+FGF13	False	True	14.07	0.213	0.5893	0.3615	0.7177		0.08734	4	2		False	neuron	23.66	True	True	False	S4-up
+FGFR1	False	True	104.9	0.7488	0.279	2.684	0.007276	0.04932	0.6284	4	4		False	normal OPC	3.448	False	False	True	S4-up
+FGFR2	False	True	51.54	-0.1264	0.3356	-0.3766	0.7065	0.9169	-0.0924	4	2		False	normal astrocyte	13.22	True	True	False	S1S2-up
+FGFR3	False	True	68.55	-0.5366	0.4044	-1.327	0.1845	0.4221	-0.3796	4	3		False	normal astrocyte	8.998	True	True	False	S1S2-up
+FGFR4	True	False								4			False	MES-like	2.443	False	False	False	S1S2-up
+FILIP1	False	True	7.948	0.2067	0.6222	0.3322	0.7397		0.1156	4	3		False	vascular	4.002	False	False	False	S4-up
+FLT1	False	True	38.57	0.366	0.3472	1.054	0.2917	0.5619	0.2891	4	4	vascular	True	vascular	13.2	True	True	False	S4-up
+FLT4	True	False								4			False	vascular	38.32	True	True	False	S1S2-up
+FRAS1	True	False								4			False	neuron	6.479	True	True	False	S1S2-up
+FREM1	True	False								4			False	NPC-like	3.153	False	False	False	S1S2-up
+FREM2	False	True	48.33	0.5442	0.4581	1.188	0.2348	0.4884	0.3577	4	3		False	AC-like	3.127	False	False	False	S4-up
+FRZB	True	False								4			False	vascular	8.236	True	True	False	S1S2-up
+FSTL4	True	False								4			False	neuron	28.37	True	True	False	S1S2-up
+GAD1	False	True	14.6	0.2419	0.5051	0.479	0.632		0.1365	4	3	neuron	True	neuron	29.93	True	True	False	S4-up
+GAD2	True	False								4		neuron	True	neuron	80.86	True	True	False	S1S2-up
+GAS2L3	False	True	31.91	-0.2078	0.38	-0.5469	0.5845		-0.1509	4	3		False	OPC-like	1.241	False	False	False	S1S2-up
+GATA4	True	False								4			False	NPC-like	2.742	False	False	False	S1S2-up
+GATA6	True	False								4			False	fibroblast-like	3.836	False	False	False	S1S2-up
+GJA1	False	True	511.6	0.05598	0.3572	0.1567	0.8755	0.9685	0.02714	4	2		False	normal astrocyte	5.434	True	True	False	S4-up
+GLI1	False	True	10.75	0.8475	0.6476	1.309	0.1907		0.4881	4	3		False	NPC-like	3.891	False	False	False	S4-up
+GNLY	True	False								4			False	T-like	10.25	True	True	False	S1S2-up
+GPNMB	False	True	330	2.483	0.3475	7.147	8.87e-13	5.411e-11	1.885	4	4		False	normal OPC	1.422	False	False	True	S4-up
+GPR183	False	True	168.1	0.8025	0.317	2.531	0.01137	0.06709	0.6445	4	3		False	macrophage-like	1	False	False	False	S4-up
+GPR34	False	True	363.5	-0.3067	0.2455	-1.249	0.2116	0.4609	-0.2647	4	3	myeloid	False	microglia-like	2.471	False	False	False	S1S2-up
+GPR37L1	False	True	123.5	-1.029	0.3454	-2.979	0.002891	0.02785	-0.7987	4	4		False	normal astrocyte	6.079	True	True	True	S1S2-up
+GRAP	False	True	12.36	-0.3183	0.5346	-0.5954	0.5515		-0.1697	4	3		False	vascular	5.176	True	True	False	S1S2-up
+GRAPL	False	True	8.33	-0.7388	0.6454	-1.145	0.2524		-0.3359	4	3		False	vascular	8.676	True	True	False	S1S2-up
+GZMA	True	False								4			False	T-like	76.86	True	True	False	S1S2-up
+HEPACAM	False	True	310	-0.4118	0.2817	-1.462	0.1437	0.3857	-0.3475	4	3		False	normal astrocyte	2.881	False	False	False	S1S2-up
+HES1	False	True	84.93	0.174	0.3536	0.492	0.6227	0.8455	0.1438	4	3		False	normal astrocyte	1.845	False	False	False	S4-up
+HHATL	True	False								4			False	normal astrocyte	43.13	True	True	False	S1S2-up
+HHIP	True	False								4			False	oligodendrocyte	40.25	True	True	False	S1S2-up
+HIF1A	False	True	802	-0.3602	0.2393	-1.505	0.1323	0.3783	-0.3151	4	4		False	AC-like	1.196	False	False	False	S1S2-up
+HIGD1B	True	False								4			False	vascular	13.54	True	True	False	S1S2-up
+HILPDA	False	True	463.9	2.725	0.2682	10.16	3.029e-24	5.543e-22	2.309	4	4		False	MES-like	2.745	False	False	True	S4-up
+HLA-DMB	False	True	234.7	-0.502	0.238	-2.109	0.03494	0.1421	-0.441	4	4		False	microglia-like	1.348	False	False	False	S1S2-up
+HLA-DQA1	False	True	90.6	-0.1721	0.2991	-0.5753	0.5651	0.8016	-0.13	4	2		False	microglia-like	1.426	False	False	False	S1S2-up
+HS3ST2	True	False								4			False	neuron	20.36	True	True	False	S1S2-up
+HS3ST4	True	False								4			False	neuron	12.14	True	True	False	S1S2-up
+HTR2A	True	False								4			False	neuron	19.65	True	True	False	S1S2-up
+HTR2C	True	False								4			False	neuron	4.65	False	False	False	S1S2-up
+HTRA1	False	True	902	-0.04917	0.243	-0.2023	0.8397	0.9544	-0.04233	4	3		False	normal astrocyte	1.744	False	False	False	S1S2-up
+IDH1	False	True	236.5	-0.06667	0.2532	-0.2633	0.7923	0.944	-0.05587	4	2		False	macrophage-like	1	False	False	False	S1S2-up
+IDH2	False	True	212.8	-0.2285	0.2474	-0.9236	0.3557	0.6398	-0.2004	4	3		False	normal astrocyte	1.59	False	False	False	S1S2-up
+IDO1	True	False								4			False	T-like	1.37	False	False	False	S1S2-up
+IFITM3	False	True	211.8	0.01874	0.3707	0.05057	0.9597	0.9866	0.0473	4	2		False	vascular	3.629	False	False	False	S4-up
+IGFBP3	False	True	105.6	1.246	0.507	2.458	0.01395	0.07738	0.711	4	3		False	MES-like	3.972	False	False	False	S4-up
+IGFBP4	False	True	89.33	-0.00524	0.4455	-0.01176	0.9906	0.9915	0.08493	4	2		False	fibroblast-like	7.907	True	True	False	S1S2-up
+IGFBP5	False	True	2831	1.503	0.2969	5.062	4.141e-07	9.474e-06	1.219	4	4		False	MES-like	3.402	False	False	True	S4-up
+IL7R	False	True	20.91	0.04143	0.4243	0.09764	0.9222		0.03106	4	3		False	T-like	26.35	True	True	False	S4-up
+ITGA5	False	True	117.3	0.6927	0.339	2.044	0.04099	0.1631	0.5394	4	4		False	fibroblast-like	3.002	False	False	False	S4-up
+ITGA7	False	True	62.82	0.05507	0.3296	0.1671	0.8673	0.9678	0.06869	4	2		False	AC-like	2.256	False	False	False	S4-up
+ITGA8	True	False								4			False	normal OPC	7.39	True	True	False	S1S2-up
+ITGAM	False	True	146.2	0.4733	0.2537	1.865	0.06213	0.2105	0.4087	4	4	myeloid	False	microglia-like	1.183	False	False	False	S4-up
+ITGAX	False	True	161.4	0.5121	0.2524	2.029	0.0425	0.1655	0.444	4	4		False	microglia-like	1.809	False	False	False	S4-up
+ITGB2	False	True	298.5	0.5166	0.2731	1.892	0.0585	0.2059	0.4361	4	3		False	microglia-like	1.107	False	False	False	S4-up
+KCNH5	True	False								4			False	neuron	9.437	True	True	False	S1S2-up
+KCNJ16	False	True	39.9	-1.048	0.4434	-2.363	0.01814	0.09484	-0.6846	4	4		False	normal OPC	2.702	False	False	False	S1S2-up
+KDR	True	False								4		vascular	True	vascular	21.88	True	True	False	S1S2-up
+KIT	False	True	7.119	-0.8594	0.7275	-1.181	0.2375		-0.3337	4	3		False	normal OPC	6.759	True	True	False	S1S2-up
+KLF2	False	True	23.3	-0.08496	0.3904	-0.2177	0.8277		-0.06092	4	3		False	vascular	3.097	False	False	False	S1S2-up
+KLF4	False	True	21.81	0.7388	0.4482	1.648	0.09927		0.5181	4	3		False	vascular	1.438	False	False	False	S4-up
+KLK6	True	False								4			False	oligodendrocyte	19.58	True	True	False	S1S2-up
+KLRB1	True	False								4			False	T-like	23.54	True	True	False	S1S2-up
+KRAS	False	True	112.8	0.05395	0.264	0.2043	0.8381	0.9544	0.04638	4	2		False	neuron	1.83	False	False	False	S4-up
+LAMA2	False	True	62.24	0.3366	0.3681	0.9143	0.3606	0.6398	0.2862	4	2		False	fibroblast-like	6.628	True	True	False	S4-up
+LAMP5	False	True	18.09	-0.8032	0.5385	-1.492	0.1358		-0.4279	4	4		False	neuron	11.85	True	True	False	S1S2-up
+LEF1	False	True	26.2	-0.09861	0.4238	-0.2327	0.816		-0.05997	4	2		False	vascular	5.221	True	True	False	S1S2-up
+LHX6	True	False								4			False	neuron	8.1	True	True	False	S1S2-up
+LOX	False	True	89.63	2.737	0.3869	7.074	1.506e-12	6.892e-11	1.995	4	4		False	fibroblast-like	3.489	False	False	True	S4-up
+LRRK1	False	True	22.2	-0.3572	0.4362	-0.819	0.4128		-0.2417	4	3		False	microglia-like	2.582	False	False	False	S1S2-up
+LRRK2	False	True	80.6	0.09689	0.3092	0.3134	0.754	0.9391	0.07971	4	3		False	macrophage-like	0.9999	False	False	False	S4-up
+LXN	False	True	12.1	-0.07873	0.5208	-0.1512	0.8799		-0.04051	4	1		False	vascular	6.154	True	True	False	S1S2-up
+LY86	False	True	83.19	-0.3557	0.2842	-1.252	0.2107	0.4609	-0.2947	4	4		False	microglia-like	1.908	False	False	False	S1S2-up
+LYPD6	False	True	25.43	-0.6532	0.4925	-1.326	0.1847		-0.3601	4	3		False	normal astrocyte	1.971	False	False	False	S1S2-up
+LYPD6B	True	False								4			False	microglia-like	1.869	False	False	False	S1S2-up
+LYVE1	False	True	209.7	1.01	0.4586	2.203	0.02757	0.1201	0.8119	4	3		False	macrophage-like	1	False	False	False	S4-up
+MAG	True	False								4		mature_oligodendrocyte	True	oligodendrocyte	70.4	True	True	False	S1S2-up
+MAL	True	False								4		mature_oligodendrocyte	True	oligodendrocyte	30.98	True	True	False	S1S2-up
+MARCO	True	False								4			False	macrophage-like	0.9999	False	False	False	S1S2-up
+MCTP2	False	True	11.48	-0.02638	0.5168	-0.05105	0.9593		-0.008245	4	2		False	fibroblast-like	3.375	False	False	False	S1S2-up
+MDM4	False	True	230.1	-0.2885	0.2678	-1.077	0.2814	0.5542	-0.2517	4	3		False	oligodendrocyte	3.763	False	False	False	S1S2-up
+MEIS2	False	True	54.81	0.0993	0.3392	0.2927	0.7697	0.9391	0.08891	4	2		False	normal astrocyte	3.06	False	False	False	S4-up
+MEPE	False	True	10.98	0.4003	0.5311	0.7536	0.4511		0.2654	4	4		False	neuron	7.386	True	True	False	S4-up
+MFSD2A	False	True	21.18	-0.2785	0.4139	-0.6729	0.501		-0.2001	4	3		False	vascular	8.569	True	True	False	S1S2-up
+MGMT	True	False								4			False	neuron	3.583	False	False	False	S1S2-up
+MGP	False	True	290.2	0.6399	0.2888	2.216	0.02669	0.1201	0.5374	4	4		False	fibroblast-like	5.226	True	True	False	S4-up
+MGST1	False	True	175.6	0.33	0.3728	0.8853	0.376	0.6422	0.2802	4	3		False	normal astrocyte	1.565	False	False	False	S4-up
+MKI67	False	True	48.67	-0.376	0.3634	-1.035	0.3009	0.5736	-0.2681	4	3		False	normal OPC	1.784	False	False	False	S1S2-up
+MLC1	False	True	233.6	-0.7551	0.3013	-2.506	0.01221	0.06983	-0.6133	4	4		False	AC-like	1.965	False	False	False	S1S2-up
+MOBP	True	False								4		mature_oligodendrocyte	True	oligodendrocyte	68.47	True	True	False	S1S2-up
+MOG	True	False								4		mature_oligodendrocyte	True	oligodendrocyte	91.68	True	True	False	S1S2-up
+MPO	True	False								4			False	normal OPC	2.424	False	False	False	S1S2-up
+MS4A6A	False	True	406.7	-0.4406	0.3067	-1.437	0.1508	0.3857	-0.3527	4	3		False	microglia-like	1.219	False	False	False	S1S2-up
+MSH6	False	True	61.7	-0.03309	0.312	-0.1061	0.9155	0.9685	-0.01994	4	2		False	oligodendrocyte	1.644	False	False	False	S1S2-up
+MYC	False	True	75	0.4317	0.3151	1.37	0.1707	0.4007	0.3466	4	3		False	fibroblast-like	1.922	False	False	False	S4-up
+MYCN	False	True	7.277	-0.4784	0.632	-0.757	0.4491		-0.2439	4	3		False	normal OPC	4.156	False	False	False	S1S2-up
+MYL9	False	True	35.47	0.6101	0.3706	1.646	0.09969	0.3028	0.4711	4	3		False	vascular	8.879	True	True	False	S4-up
+MYO16	False	True	23.6	-0.3471	0.4676	-0.7422	0.458		-0.2128	4	2		False	normal OPC	2.729	False	False	False	S1S2-up
+MYO5B	False	True	31.91	0.4943	0.428	1.155	0.2481		0.4112	4	3		False	MES-like	1.53	False	False	False	S4-up
+MYRF	True	False								4		mature_oligodendrocyte	True	oligodendrocyte	45.14	True	True	False	S1S2-up
+NCAM1	False	True	252.2	0.3474	0.2391	1.453	0.1461	0.3857	0.3046	4	3		False	normal OPC	5.054	True	True	False	S4-up
+NCSTN	False	True	89.85	0.3786	0.2676	1.415	0.1571	0.3886	0.322	4	4		False	MES-like	1.379	False	False	False	S4-up
+NDST4	True	False								4			False	NPC-like	3.188	False	False	False	S1S2-up
+NES	False	True	493.4	-0.4339	0.3184	-1.363	0.173	0.4007	-0.3238	4	2		False	OPC-like	1.388	False	False	False	S1S2-up
+NEUROG1	True	False								4			False	NPC-like	2.901	False	False	False	S1S2-up
+NKG7	True	False								4			False	T-like	22.16	True	True	False	S1S2-up
+NNAT	True	False								4			False	neuron	4.9	False	False	False	S1S2-up
+NODAL	True	False								4			False	vascular	9.055	True	True	False	S1S2-up
+NOTCH1	False	True	139	-0.4654	0.2771	-1.68	0.09304	0.2886	-0.3895	4	4		False	OPC-like	2.756	False	False	False	S1S2-up
+NPFFR2	True	False								4			False	T-like	2.154	False	False	False	S1S2-up
+NPNT	False	True	64.92	0.1264	0.3655	0.346	0.7294	0.9391	0.09857	4	3		False	OPC-like	2.272	False	False	False	S4-up
+NPY1R	True	False								4			False	neuron	5.795	True	True	False	S1S2-up
+NR2F2	False	True	24.56	-0.1378	0.5273	-0.2613	0.7939		-0.04805	4	3		False	vascular	6.728	True	True	False	S1S2-up
+NR4A2	False	True	32.88	-0.6377	0.3991	-1.598	0.1101	0.3199	-0.4543	4	3		False	macrophage-like	0.9999	False	False	False	S1S2-up
+NRP1	False	True	203.3	1.082	0.2984	3.625	0.0002894	0.004414	0.8839	4	4		False	vascular	1.148	False	False	True	S4-up
+NT5E	False	True	87.11	-0.329	0.3277	-1.004	0.3154	0.595	-0.2504	4	3		False	AC-like	3.677	False	False	False	S1S2-up
+NTNG1	False	True	30.99	-0.3696	0.4173	-0.8857	0.3758		-0.2528	4	4		False	normal OPC	1.7	False	False	False	S1S2-up
+NTNG2	False	True	16.37	0.202	0.5207	0.388	0.698		0.1156	4	2		False	neuron	3.201	False	False	False	S4-up
+NWD2	True	False								4			False	neuron	4.685	False	False	False	S1S2-up
+NXPH2	True	False								4			False	normal OPC	2.101	False	False	False	S1S2-up
+OLIG1	False	True	254.1	-2.416	0.2543	-9.501	2.087e-21	1.909e-19	-2.086	4	4		False	normal OPC	4.994	False	False	True	S1S2-up
+OLIG2	False	True	141.8	-1.587	0.2868	-5.533	3.154e-08	9.621e-07	-1.319	4	4		False	normal OPC	7.683	True	True	True	S1S2-up
+OPALIN	True	False								4		mature_oligodendrocyte	True	oligodendrocyte	26.03	True	True	False	S1S2-up
+OTOGL	True	False								4			False	normal OPC	5.625	True	True	False	S1S2-up
+P2RY12	False	True	84.61	-0.8508	0.2915	-2.919	0.003517	0.03065	-0.7	4	4	myeloid	False	microglia-like	9.53	False	False	True	S1S2-up
+P2RY13	False	True	52.39	-1.018	0.3535	-2.879	0.003985	0.03314	-0.7717	4	4		False	microglia-like	2.572	False	False	True	S1S2-up
+PAX6	False	True	49.6	-0.3571	0.3676	-0.9714	0.3314	0.6125	-0.248	4	3		False	normal astrocyte	3.284	False	False	False	S1S2-up
+PBRM1	False	True	68.49	0.003802	0.3091	0.0123	0.9902	0.9915	0.00384	4	2		False	normal OPC	1.722	False	False	False	S4-up
+PCNA	False	True	167.1	-0.6028	0.2718	-2.218	0.02658	0.1201	-0.5018	4	4		False	AC-like	1.31	False	False	False	S1S2-up
+PCSK1	True	False								4			False	neuron	5.996	True	True	False	S1S2-up
+PCSK6	False	True	9.909	0.2032	0.5437	0.3737	0.7087		0.1255	4	2		False	oligodendrocyte	24.06	True	True	False	S4-up
+PDGFD	False	True	26.62	-0.3402	0.4185	-0.8131	0.4162		-0.2125	4	3		False	vascular	2.631	False	False	False	S1S2-up
+PDGFRA	False	True	51.17	-0.7542	0.3306	-2.281	0.02254	0.1086	-0.6008	4	4		False	normal OPC	19.79	True	True	False	S1S2-up
+PDGFRB	False	True	25.05	-0.3429	0.4205	-0.8154	0.4149		-0.221	4	3	vascular	True	vascular	16.55	True	True	False	S1S2-up
+PECAM1	False	True	97.15	-0.265	0.2886	-0.9184	0.3584	0.6398	-0.2204	4	3	vascular	True	vascular	5.646	True	True	False	S1S2-up
+PHLDB2	False	True	23.61	0.7851	0.428	1.835	0.06657		0.5424	4	3		False	vascular	4.129	False	False	False	S4-up
+PLAC9	True	False								4			False	normal OPC	2.173	False	False	False	S1S2-up
+PLCE1	False	True	36.1	0.07974	0.393	0.2029	0.8392	0.9544	0.06198	4	2		False	vascular	3.012	False	False	False	S4-up
+PLCH1	True	False								4			False	normal astrocyte	5.588	True	True	False	S1S2-up
+PLD5	False	True	16.16	0.1767	0.4689	0.3768	0.7063		0.1079	4	2		False	oligodendrocyte	3.174	False	False	False	S4-up
+PON2	False	True	539.6	-0.7723	0.2817	-2.741	0.006119	0.04479	-0.6399	4	4		False	AC-like	2.262	False	False	True	S1S2-up
+POSTN	False	True	87.05	-0.3891	0.4718	-0.8247	0.4095	0.661	-0.2199	4	2		False	fibroblast-like	16.49	True	True	False	S1S2-up
+POU6F2	True	False								4			False	normal OPC	7.846	True	True	False	S1S2-up
+PRND	True	False								4			False	NPC-like	1.594	False	False	False	S1S2-up
+PROX1	False	True	54.92	0.1438	0.3449	0.4169	0.6768	0.8974	0.1393	4	3		False	oligodendrocyte	3.042	False	False	False	S4-up
+PSEN1	False	True	108.1	0.1386	0.2707	0.512	0.6086	0.8438	0.1209	4	3		False	oligodendrocyte	2.242	False	False	False	S4-up
+PSEN2	False	True	14.62	-0.2805	0.4871	-0.5759	0.5647		-0.1737	4	2		False	neuron	1.78	False	False	False	S1S2-up
+PSENEN	False	True	77.12	0.1018	0.3077	0.3309	0.7407	0.9391	0.08775	4	3		False	MES-like	1.254	False	False	False	S4-up
+PTCH1	False	True	53.4	0.02152	0.3643	0.05908	0.9529	0.9866	0.00985	4	1		False	NPC-like	4.933	False	False	False	S4-up
+PTCHD4	True	False								4			False	normal OPC	7.295	True	True	False	S1S2-up
+PTPN12	False	True	408.7	0.5799	0.2141	2.708	0.006765	0.04761	0.5223	4	4		False	MES-like	1.383	False	False	True	S4-up
+PTPRC	False	True	284.2	0.02368	0.2167	0.1093	0.913	0.9685	0.02138	4	2	myeloid	False	T-like	2.617	False	False	False	S4-up
+PTPRZ1	False	True	1954	-0.3441	0.2423	-1.42	0.1555	0.3886	-0.3034	4	3		False	OPC-like	1.979	False	False	False	S1S2-up
+PVALB	True	False								4			False	neuron	30.64	True	True	False	S1S2-up
+RASGRP1	False	True	27.44	0.1843	0.404	0.4563	0.6482		0.1561	4	3		False	T-like	4.405	False	False	False	S4-up
+RELN	True	False								4			False	neuron	7.048	True	True	False	S1S2-up
+RFTN1	False	True	98.34	0.2482	0.2845	0.8723	0.3831	0.6422	0.2169	4	3		False	T-like	1.979	False	False	False	S4-up
+RGS10	False	True	118	0.0134	0.2538	0.0528	0.9579	0.9866	0.01181	4	2		False	microglia-like	2.034	False	False	False	S4-up
+RGS16	False	True	89.94	0.1981	0.3215	0.6162	0.5378	0.7689	0.1646	4	3		False	microglia-like	1.139	False	False	False	S4-up
+RGS5	False	True	34.24	-0.7739	0.3986	-1.942	0.05218	0.1872	-0.5626	4	4	vascular	True	vascular	22.39	True	True	False	S1S2-up
+RIT2	False	True	10.76	-0.2359	0.574	-0.411	0.6811		-0.1046	4	3		False	NPC-like	5.846	True	True	False	S1S2-up
+RNASET2	False	True	787.3	0.4702	0.2213	2.125	0.03359	0.1421	0.4182	4	4		False	microglia-like	1.61	False	False	False	S4-up
+RNF144B	False	True	46.21	0.9493	0.3182	2.983	0.002854	0.02785	0.761	4	4		False	macrophage-like	0.9999	False	False	True	S4-up
+RORB	False	True	88.73	0.1682	0.3134	0.5367	0.5915	0.8263	0.1477	4	2		False	normal astrocyte	3.166	False	False	False	S4-up
+ROS1	True	False								4			False	normal OPC	3.369	False	False	False	S1S2-up
+RSPO2	True	False								4			False	neuron	7.282	True	True	False	S1S2-up
+RXFP1	True	False								4			False	neuron	3.314	False	False	False	S1S2-up
+RYK	False	True	56.04	0.08101	0.3097	0.2616	0.7936	0.944	0.06605	4	2		False	normal OPC	1.917	False	False	False	S4-up
+RYR1	False	True	34.12	-0.5959	0.3633	-1.64	0.1009	0.3028	-0.4493	4	4		False	microglia-like	2.544	False	False	False	S1S2-up
+RYR2	True	False								4			False	neuron	35.87	True	True	False	S1S2-up
+RYR3	False	True	41.7	-0.4289	0.5671	-0.7563	0.4495	0.703	-0.2408	4	3		False	normal astrocyte	4.361	False	False	False	S1S2-up
+S100A1	False	True	61.84	0.3401	0.4181	0.8133	0.416	0.662	0.2788	4	2	normal_astrocyte	True	normal astrocyte	10.31	True	True	False	S4-up
+S100A4	False	True	115.4	1.016	0.2854	3.559	0.0003725	0.005243	0.849	4	4		False	T-like	2.138	False	False	True	S4-up
+SAMD5	True	False								4			False	vascular	3.748	False	False	False	S1S2-up
+SCN5A	True	False								4			False	neuron	2.845	False	False	False	S1S2-up
+SCN8A	False	True	13.18	0.4677	0.5106	0.916	0.3597		0.3125	4	3		False	neuron	12.39	True	True	False	S4-up
+SDK1	False	True	18.96	0.3631	0.4462	0.8138	0.4158		0.2606	4	3		False	AC-like	1.492	False	False	False	S4-up
+SEMA5A	False	True	176.1	-0.003872	0.3614	-0.01071	0.9915	0.9915	0.007122	4	3		False	normal OPC	4.223	False	False	False	S1S2-up
+SERPINA3	False	True	710.7	0.3238	0.2949	1.098	0.2723	0.5475	0.2578	4	3		False	AC-like	1.186	False	False	False	S4-up
+SETD2	False	True	107.7	0.1079	0.2714	0.3976	0.6909	0.9031	0.09089	4	3		False	neuron	2.201	False	False	False	S4-up
+SFRP2	False	True	10	-0.548	0.6642	-0.825	0.4094		-0.252	4	3		False	fibroblast-like	17.69	True	True	False	S1S2-up
+SLC17A6	True	False								4		neuron	True	neuron	6.943	True	True	False	S1S2-up
+SLC17A7	True	False								4		neuron	True	neuron	176.9	True	True	False	S1S2-up
+SLC24A3	False	True	20.21	-0.3475	0.4737	-0.7337	0.4631		-0.2499	4	2		False	neuron	4.34	False	False	False	S1S2-up
+SLC26A4	True	False								4			False	neuron	3.181	False	False	False	S1S2-up
+SLIT3	True	False								4			False	neuron	10.58	True	True	False	S1S2-up
+SMARCB1	False	True	102.8	0.03047	0.287	0.1062	0.9155	0.9685	0.02574	4	2		False	neuron	1.561	False	False	False	S4-up
+SNAI1	True	False								4			False	fibroblast-like	1.039	False	False	False	S1S2-up
+SNCG	True	False								4			False	neuron	74.33	True	True	False	S1S2-up
+SNTB2	False	True	37.77	0.1975	0.3914	0.5045	0.6139	0.8447	0.1536	4	2		False	neuron	4.248	False	False	False	S4-up
+SORCS1	True	False								4			False	normal OPC	26.15	True	True	False	S1S2-up
+SOX10	False	True	35.2	-0.9912	0.4252	-2.331	0.01973	0.1003	-0.6778	4	4		False	normal OPC	34.63	True	True	False	S1S2-up
+SOX11	False	True	133.7	-0.09227	0.2789	-0.3308	0.7408	0.9391	-0.08618	4	3		False	NPC-like	5.134	True	True	False	S1S2-up
+SOX2	False	True	198.6	-0.2092	0.2375	-0.8809	0.3784	0.6422	-0.1818	4	4		False	AC-like	2.026	False	False	False	S1S2-up
+SOX4	False	True	194.5	-0.489	0.3335	-1.466	0.1426	0.3857	-0.3863	4	3		False	NPC-like	6.769	True	True	False	S1S2-up
+SOX9	False	True	380.3	-0.06959	0.2253	-0.3088	0.7574	0.9391	-0.06078	4	2		False	normal astrocyte	2.418	False	False	False	S1S2-up
+SPHKAP	True	False								4			False	neuron	5.459	True	True	False	S1S2-up
+SPI1	False	True	123.8	0.1795	0.2698	0.6654	0.5058	0.7525	0.1511	4	2		False	microglia-like	1.467	False	False	False	S4-up
+SPON1	False	True	76.08	-1.001	0.3923	-2.551	0.01076	0.06561	-0.701	4	4	normal_astrocyte	True	normal astrocyte	10.87	True	True	False	S1S2-up
+SST	True	False								4			False	neuron	59.55	True	True	False	S1S2-up
+ST18	False	True	11.69	0.08094	0.5182	0.1562	0.8759		0.05315	4	1		False	oligodendrocyte	16.89	True	True	False	S4-up
+STAT3	False	True	262.3	0.4319	0.2332	1.852	0.06396	0.2128	0.3828	4	4		False	MES-like	1.309	False	False	False	S4-up
+STK32B	False	True	32.29	-0.01465	0.4777	-0.03067	0.9755		0.0409	4	2		False	normal OPC	6.636	True	True	False	S1S2-up
+STXBP2	False	True	102.9	0.02728	0.2543	0.1073	0.9146	0.9685	0.02382	4	2		False	microglia-like	1.2	False	False	False	S4-up
+SULF1	False	True	54.8	-0.378	0.416	-0.9086	0.3636	0.6398	-0.263	4	3		False	fibroblast-like	3.359	False	False	False	S1S2-up
+SYNPR	False	True	6.863	-0.104	0.6572	-0.1583	0.8742		-0.03101	4	3	neuron	True	neuron	17.47	True	True	False	S1S2-up
+TAC1	True	False								4			False	neuron	61.43	True	True	False	S1S2-up
+TACR1	True	False								4			False	neuron	3.226	False	False	False	S1S2-up
+TACR2	True	False								4			False	normal OPC	5.491	True	True	False	S1S2-up
+TACR3	True	False								4			False	neuron	3.046	False	False	False	S1S2-up
+TAGLN	False	True	174.6	1.172	0.3927	2.985	0.002838	0.02785	0.8581	4	3	vascular	True	vascular	4.305	False	True	True	S4-up
+TBXT	True	False								4			False	normal OPC	2.109	False	False	False	S1S2-up
+TENM1	False	True	28.4	0.4345	0.382	1.137	0.2555		0.3201	4	3		False	OPC-like	3.881	False	False	False	S4-up
+TERT	True	False								4			False	AC-like	3.147	False	False	False	S1S2-up
+TESPA1	True	False								4			False	neuron	16.89	True	True	False	S1S2-up
+TGFB1	False	True	250.3	0.1555	0.2455	0.6334	0.5265	0.7689	0.1363	4	3		False	microglia-like	1.183	False	False	False	S4-up
+TGFB2	False	True	172.4	0.2994	0.2782	1.077	0.2817	0.5542	0.25	4	3		False	AC-like	1.86	False	False	False	S4-up
+TGFBI	False	True	541.6	0.7178	0.2793	2.57	0.01016	0.06413	0.5981	4	4		False	fibroblast-like	1.143	False	False	False	S4-up
+THBS1	False	True	471.5	0.5581	0.3832	1.456	0.1453	0.3857	0.5044	4	3		False	fibroblast-like	2.073	False	False	False	S4-up
+THEMIS	True	False								4			False	T-like	30.08	True	True	False	S1S2-up
+THSD4	False	True	9.55	-0.4435	0.6911	-0.6417	0.5211		-0.1654	4	2		False	vascular	3.909	False	False	False	S1S2-up
+THSD7B	True	False								4			False	vascular	3.188	False	False	False	S1S2-up
+THY1	False	True	68.06	-0.7316	0.364	-2.01	0.04443	0.1667	-0.5454	4	3		False	neuron	15.44	True	True	False	S1S2-up
+TLR4	False	True	123.3	-0.08728	0.335	-0.2605	0.7944	0.944	-0.05299	4	3		False	normal astrocyte	2.019	False	False	False	S1S2-up
+TMEM132C	True	False								4			False	normal OPC	19.13	True	True	False	S1S2-up
+TMIGD3	False	True	221.4	-0.03527	0.2748	-0.1284	0.8978	0.9685	-0.01476	4	3		False	microglia-like	2.712	False	False	False	S1S2-up
+TOP2A	False	True	94.85	-0.713	0.3081	-2.314	0.02066	0.1022	-0.5692	4	4		False	NPC-like	2.027	False	False	False	S1S2-up
+TP53	False	True	108.9	-0.4677	0.2776	-1.685	0.09208	0.2886	-0.4009	4	4		False	OPC-like	1.706	False	False	False	S1S2-up
+TPH1	False	True	15.2	0.3368	0.5389	0.6251	0.5319		0.2267	4	2		False	normal OPC	1.364	False	False	False	S4-up
+TPH2	True	False								4			False	neuron	2.05	False	False	False	S1S2-up
+TPM2	False	True	117.7	0.8542	0.2922	2.924	0.003461	0.03065	0.7051	4	4		False	fibroblast-like	3.12	False	False	True	S4-up
+TRAC	True	False								4		T_cell	True	T-like	37.82	True	True	False	S1S2-up
+TREM2	False	True	115.5	-0.4003	0.2766	-1.447	0.1479	0.3857	-0.3358	4	3		False	microglia-like	2.374	False	False	False	S1S2-up
+TRHDE	True	False								4			False	neuron	18.02	True	True	False	S1S2-up
+TRIL	False	True	76.1	-1.381	0.3724	-3.708	0.0002088	0.003474	-1.022	4	4		False	normal astrocyte	4.966	False	False	True	S1S2-up
+TRPC5	True	False								4			False	neuron	4.857	False	False	False	S1S2-up
+TRPC6	False	True	15.57	0.08147	0.4799	0.1698	0.8652		0.05266	4	3		False	vascular	5.886	True	True	False	S4-up
+TSHZ2	False	True	36.62	0.2939	0.3419	0.8597	0.39	0.6422	0.2221	4	3		False	MES-like	4.595	False	False	False	S4-up
+TSPAN7	False	True	223.8	-0.2234	0.3336	-0.6696	0.5031	0.7525	-0.1879	4	2		False	neuron	5.276	True	True	False	S1S2-up
+TTYH1	False	True	199.3	-0.855	0.3058	-2.796	0.005178	0.03948	-0.7	4	4		False	normal astrocyte	3.033	False	False	True	S1S2-up
+TWIST1	True	False								4			False	fibroblast-like	12	True	True	False	S1S2-up
+UGT8	False	True	49.83	-0.4979	0.4265	-1.167	0.2431	0.4998	-0.348	4	3	mature_oligodendrocyte	True	oligodendrocyte	38.1	True	True	False	S1S2-up
+UNC5B	False	True	38.84	0.3412	0.3956	0.8625	0.3884	0.6422	0.2529	4	3		False	vascular	2.268	False	False	False	S4-up
+VCAM1	False	True	17.41	-0.5246	0.4676	-1.122	0.2619		-0.3136	4	4		False	AC-like	3.178	False	False	False	S1S2-up
+VCAN	False	True	251.9	0.6555	0.2308	2.84	0.004512	0.0359	0.5789	4	4		False	normal OPC	4.235	False	False	True	S4-up
+VCP	False	True	231.4	-0.1525	0.2244	-0.6798	0.4966	0.7511	-0.1355	4	4		False	neuron	1.533	False	False	False	S1S2-up
+VIM	False	True	4043	1.18	0.2284	5.165	2.409e-07	6.298e-06	1.041	4	4		False	MES-like	1.208	False	False	True	S4-up
+VIP	True	False								4			False	neuron	11.33	True	True	False	S1S2-up
+VWC2L	True	False								4			False	neuron	4.18	False	False	False	S1S2-up
+WIF1	True	False								4		normal_astrocyte	True	normal astrocyte	46.12	True	True	False	S1S2-up
+ZBBX	True	False								4			False	neuron	3.741	False	False	False	S1S2-up
+ZDHHC23	True	False								4			False	OPC-like	4.835	False	False	False	S1S2-up

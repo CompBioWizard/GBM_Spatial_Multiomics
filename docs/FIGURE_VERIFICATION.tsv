@@ -1,0 +1,9 @@
+figure	verdict	size_px	pixels_differing	differing_regions	reference
+Fig1	differs	4323x3990	65629 (0.38%)	962 regions, largest 5701 px	published (built on macOS)
+Fig2	identical	4323x5319	0	0	published revision
+Fig3	differs	4322x2692	46321 (0.40%)	2314 regions, largest 4279 px	published (built on macOS)
+Fig4	differs	4322x2314	45753 (0.46%)	2634 regions, largest 5002 px	published (built on macOS)
+Fig5	identical	4322x5335	0	0	published revision
+Fig6	identical	4322x5065	0	0	published revision
+Fig7	differs	4322x3330	356507 (2.48%)	966 regions, largest 6249 px	published (set in Liberation Sans; drawn here in Arial, so only text can differ; identical when drawn in Liberation Sans)
+Fig8	identical	4322x3708	0	0	published revision
