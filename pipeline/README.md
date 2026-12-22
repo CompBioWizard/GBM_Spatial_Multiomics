@@ -1,15 +1,10 @@
 # Pipeline: the analyses behind the main figures
 
-This directory holds the analysis code that produced the tables and images in `data/figure_inputs/`, which `code/make_figures.py`
-draws. Only code used for the eight main figures is included. The directory structure is the one the analyses were developed in, so the
-relative paths inside the scripts keep their meaning; a few folder names (for example `Figures/Figure2_Alignment/`) follow an earlier
-figure order.
+This directory is optional: redrawing the figures with `code/make_figures.py` needs none of it and no downloaded data.
 
-The scripts document what was done; they are not a one-command pipeline. Their starting point is the three annotated single-cell objects
-(one per glioma type) deposited at GEO, together with the intermediate results deposited at Zenodo (below). Several steps also need a
-GPU, gated model weights, or long Markov chain Monte Carlo runs. Each script states its method, inputs and outputs in its header. Most steps record the SHA-256 of
-their inputs and outputs and refuse to overwrite an existing output. The scripts find the project data through the environment variable
-`GBM_ROOT`:
+This directory holds the analysis code that produced the tables and images in `data/figure_inputs/`, which `code/make_figures.py` draws. Codes used for the eight main figures are included. The directory structure is the one the analyses were developed in, so the relative paths inside the scripts keep their meaning; a few folder names (for example `Figures/Figure2_Alignment/`) follow an earlier figure order.
+
+The scripts document what was done; they are not a one-command pipeline. Their starting point is the three annotated single-cell objects (one per glioma type) deposited at GEO, together with the intermediate results deposited at Zenodo (below). Several steps also need a GPU, gated model weights, or long Markov chain Monte Carlo runs. Each script states its method, inputs and outputs in its header. Most steps record the SHA-256 of their inputs and outputs and refuse to overwrite an existing output. The scripts find the project data through the environment variable `GBM_ROOT`:
 
 ```bash
 export GBM_ROOT=/path/to/project/data    # the tree the scripts read and write
@@ -28,15 +23,7 @@ The scripts read the deposited files under the names and folders of the original
 | Zenodo: `TMA_slide0006234_HE_post-Xenium.qptiff` | `Chiba_Data/High Resolution H&E staining/TMA_slide0006234_HE_post-Xenium.qptiff`, relative to the folder two levels above `IMC_HE_Alignment/imc_he_complete_pipeline.py` |
 | Zenodo: `TMA_intermediate_*.zip` (five archives) | unzip all five into `GBM_ROOT`: each file is stored under the path the scripts read |
 
-The intermediate archives at Zenodo hold the results of the steps that precede these scripts: the division of the slide into the 40
-cores, the per-core H&E crops with their CellViT nucleus segmentation and registration to the Xenium coordinates, the IMC arrays and
-registration, the decoded and registered MSI signal, and the records of the cell annotation. The
-annotation combined clustering with manual review of marker genes and H&E; its result is the annotated objects at GEO, and the
-structured review records (subclusters with their call and lineage, cell-to-subcluster assignment, anchor subclusters and the evidence
-for each anchor decision) are in the annotation archive. The methods of these steps are described in the paper. The UNI2-h embeddings
-of the matched H&E nuclei, which the morphology cross-check of Figure 2 (`gbm/pipeline/he_nucleus_embed/`) reads, are not deposited:
-they were computed from the deposited H&E crops, segmentation and cell matching with `idhm_he_nucleus_embed/scripts/gbm_extract_core.py`
-and the UNI2-h weights (gated access), and are available from the authors on request.
+The intermediate archives at Zenodo hold the results of the steps that precede these scripts: the division of the slide into the 40 cores, the per-core H&E crops with their CellViT nucleus segmentation and registration to the Xenium coordinates, the IMC arrays and registration, the decoded and registered MSI signal, and the records of the cell annotation. The annotation combined clustering with manual review of marker genes and H&E; its result is the annotated objects at GEO, and the structured review records (subclusters with their call and lineage, cell-to-subcluster assignment, anchor subclusters and the evidence for each anchor decision) are in the annotation archive. The methods of these steps are described in the paper. The UNI2-h embeddings of the matched H&E nuclei, which the morphology cross-check of Figure 2 (`gbm/pipeline/he_nucleus_embed/`) reads, are not deposited: they were computed from the deposited H&E crops, segmentation and cell matching with `idhm_he_nucleus_embed/scripts/gbm_extract_core.py` and the UNI2-h weights (gated access), and are available from the authors on request.
 
 ## Which code belongs to which figure
 
@@ -53,37 +40,21 @@ and the UNI2-h weights (gated access), and are available from the authors on req
 
 ## Methods in brief
 
-**Registration of H&E, IMC and MSI onto the Xenium cells.** H&E was stained on the Xenium section itself. Nuclei segmented with CellViT
-(SAM-H) were matched to Xenium nuclei per region by an affine transform refined with iterative closest point; mutual nearest neighbours
-within 5 µm count as matched (median residual 0.73 µm). IMC (adjacent section) was aligned with a global projective transform, then a
-per-region affine fit of nuclear density. MSI (separate section) was aligned with a slide-level similarity transform, then a per-region
-fit of the tissue outline maximising Dice overlap.
+**Registration of H&E, IMC and MSI onto the Xenium cells.** H&E was stained on the Xenium section itself. Nuclei segmented with CellViT (SAM-H) were matched to Xenium nuclei per region by an affine transform refined with iterative closest point; mutual nearest neighbours within 5 µm count as matched (median residual 0.73 µm). IMC (adjacent section) was aligned with a global projective transform, then a per-region affine fit of nuclear density. MSI (separate section) was aligned with a slide-level similarity transform, then a per-region fit of the tissue outline maximising Dice overlap.
 
-**Morphology cross-check of the annotation.** 53,194 glioblastoma nuclei with one-to-one matched segmentation were embedded with the
-pathology foundation model UNI2-h; each subcluster's embedding was scored for tumour-likeness against the anchor prototypes (cosine
-similarity), giving 86.3% balanced accuracy against the RNA calls in 115 non-anchor subclusters.
+**Morphology cross-check of the annotation.** 53,194 glioblastoma nuclei with one-to-one matched segmentation were embedded with the pathology foundation model UNI2-h; each subcluster's embedding was scored for tumour-likeness against the anchor prototypes (cosine similarity), giving 86.3% balanced accuracy against the RNA calls in 115 non-anchor subclusters.
 
-**Core versus Edge composition.** sccomp 1.6.0 (Bayesian compositional model; `~ region + patient`, variability `~ region`), run with and
-without outlier removal; a change is reported when FDR < 0.05 and the 95% credible interval excludes zero in both runs, in the same
-direction as the patient-mean difference.
+**Core versus Edge composition.** sccomp 1.6.0 (Bayesian compositional model; `~ region + patient`, variability `~ region`), run with and without outlier removal; a change is reported when FDR < 0.05 and the 95% credible interval excludes zero in both runs, in the same direction as the patient-mean difference.
 
-**Differential expression.** Patient-paired pseudobulk DESeq2 1.42.1 (`~ patient + region`), Wald test, Benjamini-Hochberg correction,
-adjusted P < 0.05 and |log2FC| ≥ 0.5, DESeq2's independent filtering.
+**Differential expression.** Patient-paired pseudobulk DESeq2 1.42.1 (`~ patient + region`), Wald test, Benjamini-Hochberg correction, adjusted P < 0.05 and |log2FC| ≥ 0.5, DESeq2's independent filtering.
 
-**Niches.** A 25 µm grid over each glioblastoma region; at every grid point the cells within 50 µm are counted in ten classes; the
-square-root class fractions are clustered by k-means with equal weight per patient; k = 5 is the smallest k whose silhouette score is
-within 0.02 of the maximum. Stability was checked by refits leaving out each patient.
+**Niches.** A 25 µm grid over each glioblastoma region; at every grid point the cells within 50 µm are counted in ten classes; the square-root class fractions are clustered by k-means with equal weight per patient; k = 5 is the smallest k whose silhouette score is within 0.02 of the maximum. Stability was checked by refits leaving out each patient.
 
-**Ligand exposure.** For each macrophage, the density of TGFB2 transcripts of tumour cells within 50 µm; models of macrophage TGFBI on
-exposure are fitted within each patient (total exposure, and exposure split by the tumour state of the source cell), and the
-within-patient coefficients are tested across patients.
+**Ligand exposure.** For each macrophage, the density of TGFB2 transcripts of tumour cells within 50 µm; models of macrophage TGFBI on exposure are fitted within each patient (total exposure, and exposure split by the tumour state of the source cell), and the within-patient coefficients are tested across patients.
 
-**Survival.** Multivariable Cox models adjusted for age and sex in each cohort (TCGA, CGGA), pooled by fixed-effect meta-analysis
-(I² reported), Benjamini-Hochberg across genes; proportional hazards checked with Schoenfeld residuals.
+**Survival.** Multivariable Cox models adjusted for age and sex in each cohort (TCGA, CGGA), pooled by fixed-effect meta-analysis (I² reported), Benjamini-Hochberg across genes; proportional hazards checked with Schoenfeld residuals.
 
-**Metabolite candidates.** MSI peaks evaluated on registered 100 µm and 200 µm grid squares against transcriptomic (Xenium MKI67+ tumour
-cells) and proteomic (IMC Ki67+ nuclei) proliferation density; candidates need AUC ≥ 0.80 for high-proliferation regions and a top-20
-rank at both resolutions; checked with patient hold-out.
+**Metabolite candidates.** MSI peaks evaluated on registered 100 µm and 200 µm grid squares against transcriptomic (Xenium MKI67+ tumour cells) and proteomic (IMC Ki67+ nuclei) proliferation density; candidates need AUC ≥ 0.80 for high-proliferation regions and a top-20 rank at both resolutions; checked with patient hold-out.
 
 ## External data
 
@@ -99,12 +70,8 @@ Not redistributed. Each is obtained under its own terms:
 
 ## Mouse experiment (Figure 7)
 
-The mouse single-cell data support a separate study in progress and are not deposited. The processed tables Figure 7 is drawn from are in
-`data/figure_inputs/Fig7/`; the raw sequencing data are available from the corresponding author on request.
+The mouse single-cell data support a separate study in progress and are not deposited. The processed tables Figure 7 is drawn from are in `data/figure_inputs/Fig7/`; the raw sequencing data are available from the corresponding author on request.
 
 ## Steps that involved judgement
 
-Three steps were decided by inspection and then fixed, so they can be examined but not recomputed: the identity of each subcluster
-(recorded in the annotated objects), the assignment of MSI acquisitions to cores (an automatic mapping corrected for a few cores, then
-locked; `multimodal_integration/00_prepare/01_msi_mapping.py`), and the choice of the example regions shown in Figures 1, 5 and 6, which
-affects no statistic.
+Three steps were decided by inspection and then fixed, so they can be examined but not recomputed: the identity of each subcluster (recorded in the annotated objects), the assignment of MSI acquisitions to cores (an automatic mapping corrected for a few cores, then locked; `multimodal_integration/00_prepare/01_msi_mapping.py`), and the choice of the example regions shown in Figures 1, 5 and 6, which affects no statistic.

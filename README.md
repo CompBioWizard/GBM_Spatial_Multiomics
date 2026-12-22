@@ -1,30 +1,30 @@
-# Spatial multi-omics of the tumour core and infiltrating edge in diffuse glioma
+# An integrated spatial multi-omic resource of paired core and edge in adult-type diffuse glioma
 
 Code and data to reproduce the main figures of
 
-> **\<PAPER TITLE\>**
-> \<AUTHORS\>. *Nature Cancer* (2026). doi:\<DOI\>
+> **An integrated spatial multi-omic resource of paired core and edge in adult-type diffuse glioma**
+> Qunzhi Xu†, Yanxia Ma†, Sanjay Singh, Nhat Nguyen, Ines Martin Barrio, Arpan De, Keziah E. Liebenberg, Anna Cassent, Yashu Vashishath, Cagri Ozdemir, Duncan Mak, Javier A. Gomez, Edgardo Aguilar, Luke Connell, Denae Neill, Sujit Prabhu, Sherise Ferguson, Jason T. Huse, Frederick F. Lang, Jared K. Burks, Serdar Bozdag, Emil Schuler, Jeffrey S. Weinberg, Livia S. Eberlin, Erin H. Seeley, Ye Zheng* & Chibawanye I. Ene*. bioRxiv (2026). https://doi.org/10.1101/2025.04.30.651361
+> †: co-first author; *: co-corresponding author
 
-Matched **tumour Core** and **Infiltrating Edge** regions from **18 patients** with diffuse glioma (glioblastoma IDH-wildtype, *n* = 9;
-astrocytoma IDH-mutant, *n* = 3; oligodendroglioma IDH-mutant and 1p/19q-codeleted, *n* = 6) were assembled into one tissue microarray and
-profiled with four spatial modalities on the same or adjacent sections: **Xenium** in situ transcriptomics (361 genes, 148,702 analysed
-cells), **H&E** whole-slide imaging, **imaging mass cytometry** (IMC) and **MALDI mass spectrometry imaging** (MSI). A mouse glioma
-experiment tests one of the resulting hypotheses.
+Matched **tumour Core** and **Infiltrating Edge** regions from **18 patients** with diffuse glioma (glioblastoma IDH-wildtype, *n* = 9; astrocytoma IDH-mutant, *n* = 3; oligodendroglioma IDH-mutant and 1p/19q-codeleted, *n* = 6) were assembled into one tissue microarray and profiled with four spatial modalities on the same or adjacent sections: **Xenium** in situ transcriptomics (361 genes, 148,702 analysed cells), **H&E** whole-slide imaging, **imaging mass cytometry** (IMC) and **mass spectrometry imaging** (MSI). A mouse glioma experiment tests one of the resulting hypotheses.
 
 ---
 
 ## Quick start
 
 ```bash
-git clone https://github.com/<ORG>/<REPO>.git
-cd <REPO>
+git clone https://github.com/CompBioWizard/GBM_Spatial_Multiomics.git
+cd GBM_Spatial_Multiomics
 conda env create -f env/environment.yml && conda activate glioma-spatial-multiomics   # or: pip install -r env/requirements.txt
 python code/make_figures.py          # redraws all eight main figures into figures/
 python code/make_figures.py Fig5     # or one of them
 ```
 
-Each figure is written to `figures/<Fig>/` as a 600-dpi PNG and PDF, with the individual panels beside it. Nothing is downloaded:
-the inputs each figure needs are in `data/figure_inputs/` (61 MB) and are only read.
+Each figure is written to `figures/<Fig>/` as a 600-dpi PNG and PDF, with the individual panels beside it. Nothing is downloaded: the inputs each figure needs are in `data/figure_inputs/` (61 MB) and are only read.
+
+### Do I need the GEO or Zenodo data?
+
+No, not to redraw the figures: everything they read is in this repository. The deposited data are needed only to re-run the upstream analyses in `pipeline/`, which is optional. To do that, download the GEO and Zenodo files into a separate folder outside this repository and point the scripts to it with the environment variable `GBM_ROOT` (see `pipeline/README.md`).
 
 ---
 
@@ -98,7 +98,6 @@ data/
 docs/
   published_figures/     the figures as published
   figure_previews/       the PNG previews shown above
-  FIGURE_VERIFICATION.tsv  this repository's output compared with the published figures
 env/                     environment files, and the R session the statistical models were run in
 pipeline/                the analyses that produced data/figure_inputs/ (see pipeline/README.md)
 figures/                 output, created when you run make_figures.py
@@ -106,8 +105,7 @@ figures/                 output, created when you run make_figures.py
 
 ## How the figures relate to the data
 
-The drawing scripts plot prepared tables and images and assert the numbers printed on them. The analyses upstream of them are in
-`pipeline/`, and their outputs are the files in `data/figure_inputs/`:
+The drawing scripts plot prepared tables and images and assert the numbers printed on them. The analyses upstream of them are in `pipeline/`, and their outputs are the files in `data/figure_inputs/`:
 
 ```
 Xenium run, annotated objects (GEO <GSE ACCESSION>)     H&E / IMC / MSI images (Zenodo <DOI>)
@@ -122,18 +120,6 @@ Xenium run, annotated objects (GEO <GSE ACCESSION>)     H&E / IMC / MSI images (
                               code/make_figures.py  ->  figures/
 ```
 
-## Reproducibility
-
-`docs/FIGURE_VERIFICATION.tsv` compares what this repository draws with the published figures, pixel by pixel:
-
-| Figure | Result |
-|---|---|
-| 2, 5, 6, 8 | **identical** to the published figures |
-| 1, 3, 4 | identical apart from 0.4–0.5% of pixels, spread over 1,000–2,600 small letter-sized regions: the text, which different FreeType versions rasterise slightly differently (these figures were built on macOS). No region is large enough to be a layout or data change |
-| 7 | the published figure was set in Liberation Sans: drawn with Liberation Sans in place of Arial it is **identical**; drawn in Arial, only the text differs |
-
-Random seeds are fixed in the scripts that use them. The compositional model (sccomp) and the niche clustering are run in `pipeline/`;
-the figures read their stored outputs, because the sccomp fit is not bit-for-bit reproducible across platforms.
 
 ## Data availability
 
@@ -148,14 +134,12 @@ the figures read their stored outputs, because the sccomp fit is not bit-for-bit
 
 No patient identifiers are present: samples are identified by study code only.
 
-Public datasets used for validation are not redistributed here; `pipeline/README.md` lists them: TCGA and CGGA (survival), Ivy GAP
-(anatomical structures), GBmap (reference cell states), MSigDB (gene sets) and the UNI2-h and CellViT model weights.
+Public datasets used for validation are not redistributed here; `pipeline/README.md` lists them: TCGA and CGGA (survival), Ivy GAP (anatomical structures), GBmap (reference cell states), MSigDB (gene sets) and the UNI2-h and CellViT model weights.
 
 ## Licence and citation
 
-Code is released under the **MIT Licence** (`LICENSE`); data files under **CC BY 4.0** (`LICENSE-DATA`). If you use either, please cite
-the paper (see `CITATION.cff`).
+Everything in this repository (code, data, figures and documentation) is released under **CC BY-ND 4.0** (`LICENSE`): you may use, copy and share it unchanged, with credit, but not distribute modified versions. The Servier Medical Art brain illustration in Figure 1a remains under its own CC BY licence. If you use this repository, please cite the paper (see `CITATION.cff`).
 
 ## Contact
 
-\<CORRESPONDING AUTHOR AND E-MAIL\>. Questions about the code: open an issue.
+Ye Zheng (yzheng8@mdanderson.org) & Chibawanye Ene (CEne@mdanderson.org). Questions about the code: open an issue.
