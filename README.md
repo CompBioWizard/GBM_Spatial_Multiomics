@@ -1,8 +1,8 @@
-# An integrated spatial multi-omic resource of paired core and edge in adult-type diffuse glioma
+# An integrated spatial multi-omic resource of paired tumor core and infiltrating edge in adult-type diffuse glioma
 
 Code and data to reproduce the main figures of
 
-> **An integrated spatial multi-omic resource of paired core and edge in adult-type diffuse glioma**
+> **An integrated spatial multi-omic resource of paired tumor core and infiltrating edge in adult-type diffuse glioma**
 > Qunzhi Xu†, Yanxia Ma†, Sanjay Singh, Nhat Nguyen, Ines Martin Barrio, Arpan De, Keziah E. Liebenberg, Anna Cassent, Yashu Vashishath, Cagri Ozdemir, Duncan Mak, Javier A. Gomez, Edgardo Aguilar, Luke Connell, Denae Neill, Sujit Prabhu, Sherise Ferguson, Jason T. Huse, Frederick F. Lang, Jared K. Burks, Serdar Bozdag, Emil Schuler, Jeffrey S. Weinberg, Livia S. Eberlin, Erin H. Seeley, Ye Zheng* & Chibawanye I. Ene*. bioRxiv (2026). https://doi.org/10.1101/2025.04.30.651361
 > †: co-first author; *: co-corresponding author
 
